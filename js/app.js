@@ -5,11 +5,14 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', 
 const view = $('#view');
 
 /* ---------- البيانات ---------- */
-const LEVELS = [['A0', 0, 400], ['A1', 400, 900], ['A2', 900, 1800], ['B1', 1800, 3902], ['B2', 3902, 7500], ['C1', 7500, 13000], ['C2', 13000, 20000]]
-  .map(([id, from, to]) => ({ id, from, to: Math.min(to, WORDS.length) })).filter(l => l.to > l.from);
-const LNAME = { A0: 'أساسيات البداية', A1: 'مبتدئ', A2: 'فوق المبتدئ', B1: 'متوسط', B2: 'فوق المتوسط', C1: 'متقدم', C2: 'إتقان' };
+// ترتيب التعلّم جاي من data/levels.js، ورقم الكلمة الثابت (w + مكانها في words.js) مابيتغيرش عشان التقدّم المحفوظ
+const LNAME = { A1: 'مبتدئ', A2: 'فوق المبتدئ', B1: 'متوسط', B2: 'فوق المتوسط', C1: 'متقدم', C2: 'إتقان', X: 'أسماء وكلمات أجنبية' };
+const LEVELS = Object.entries(LEVEL_ORDER).map(([id, ix]) => ({ id, ids: ix.map(i => 'w' + i) }));
+const MAIN = LEVELS.filter(l => l.id !== 'X');
 const ITEMS = new Map();
-WORDS.forEach((w, i) => ITEMS.set('w' + i, { id: 'w' + i, n: i + 1, it: w[0], ar: w[1], s: w[2], sa: w[3], lv: LEVELS.find(l => i < l.to).id }));
+const freqIds = LEVELS.flatMap(l => l.ids);
+freqIds.forEach((id, k) => { const w = WORDS[+id.slice(1)]; ITEMS.set(id, { id, n: k + 1, it: w[0], ar: w[1], s: w[2], sa: w[3] }); });
+LEVELS.forEach(l => l.ids.forEach(id => { ITEMS.get(id).lv = l.id; }));
 // رقم الدرس ثابت لأن تقدّم المستخدم محفوظ بيه
 UNITS.forEach((u, k) => {
   u.id = `${u.level}-${u.n}`.toLowerCase();
@@ -33,9 +36,8 @@ const box = id => db.p[id]?.[0] || 0;
 function put(id, b) { const old = db.p[id]; db.p[id] = [b, dayNo() + GAP[b], old?.[2] || 0]; }
 const dueIds = () => Object.keys(db.p).filter(id => ITEMS.has(id) && db.p[id][1] <= dayNo()).sort((a, b) => db.p[a][0] - db.p[b][0]);
 const fresh = ids => ids.filter(id => !db.p[id] && (db.set.extra || !EXTRA.test(ITEMS.get(id).ar)));
-const freqIds = WORDS.map((_, i) => 'w' + i);
 const shuffle = a => { for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
-const count = (from, to) => { let a = 0, m = 0; for (let i = from; i < to; i++) { const b = box('w' + i); if (b) a++; if (b >= MASTER) m++; } return { a, m }; };
+const count = ids => { let a = 0, m = 0; for (const id of ids) { const b = box(id); if (b) a++; if (b >= MASTER) m++; } return { a, m }; };
 function streak() { let t = dayNo(), n = 0; if (!db.days[t]) t--; while (db.days[t]) { n++; t--; } return n; }
 
 /* ---------- أدوات العرض ---------- */
@@ -57,7 +59,7 @@ const mix = s => esc(s).replace(/[A-Za-zÀ-ÿ][A-Za-zÀ-ÿ']*(?:(?:&#39;| )[A-Za
 const it = (t, c = '') => `<span lang="it" class="${c}">${t}</span>`;
 const say = t => Speech.say(t, +db.set.rate);
 const STATE = b => !b ? 'جديدة' : b < 3 ? 'بتتعلمها' : b < MASTER ? 'قربت تثبت' : 'محفوظة';
-const bars = (from, to) => { const c = count(from, to), n = to - from; return `<div class="bar" role="img" aria-label="محفوظة ${c.m}، بتتعلمها ${c.a - c.m}"><i style="width:${c.m / n * 100}%"></i><i style="width:${(c.a - c.m) / n * 100}%"></i></div>`; };
+const bars = ids => { const c = count(ids), n = ids.length; return `<div class="bar" role="img" aria-label="محفوظة ${c.m}، بتتعلمها ${c.a - c.m}"><i style="width:${c.m / n * 100}%"></i><i style="width:${(c.a - c.m) / n * 100}%"></i></div>`; };
 
 document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) say(b.dataset.say); });
 
@@ -79,8 +81,8 @@ function home() {
   <div class="stack"><h2>كلمة اليوم</h2><div class="say">${play(x.it, true)}${it(esc(x.it), 'w')}</div><p class="pron">${pron(x)}</p></div>
   <div class="stack"><h3>${esc(x.ar)}</h3><div class="say">${play(x.s)}${it(marked(x), 's')}</div><p>${esc(x.sa)}</p></div>
 </div></section>
-<section class="wrap"><h2>الكلمات مرتبة من الأكثر استخدامًا</h2>
-  <div class="lv">${LEVELS.map(l => `<a href="#words-${l.id.toLowerCase()}">${it('<b>' + l.id + '</b>')}<strong>${LNAME[l.id]}</strong><br><span class="soft">${l.to - l.from} كلمة</span>${bars(l.from, l.to)}</a>`).join('')}</div>
+<section class="wrap"><h2>الكلمات مرتبة من أول مستوى لآخر مستوى</h2>
+  <div class="lv">${MAIN.map(l => `<a href="#words-${l.id.toLowerCase()}">${it('<b>' + l.id + '</b>')}<strong>${LNAME[l.id]}</strong><br><span class="soft">${l.ids.length} كلمة</span>${bars(l.ids)}</a>`).join('')}</div>
 </section>`;
   $('#go').onclick = () => start(daily());
 }
@@ -260,16 +262,16 @@ function unit(id) {
 /* ---------- قائمة الكلمات ---------- */
 function row(id) {
   const x = ITEMS.get(id);
-  return `<article class="item" data-id="${id}">${play(x.it)}<div>${it(esc(x.it), 'w')} <span class="pron">${pron(x)}</span><br><strong>${esc(x.ar)}</strong><br><span class="st">${x.n ? x.n + ' · ' + x.lv + ' · ' : ''}${STATE(box(id))}</span></div><div class="sen say">${play(x.s)}<span>${it(marked(x), 's')}<br><span class="soft">${esc(x.sa)}</span></span></div></article>`;
+  return `<article class="item" data-id="${id}">${play(x.it)}<div>${it(esc(x.it), 'w')} <span class="pron">${pron(x)}</span><br><strong>${esc(x.ar)}</strong><br><span class="st">${x.n ? x.n + ' · ' + (x.lv === 'X' ? LNAME.X : x.lv) + ' · ' : ''}${STATE(box(id))}</span></div><div class="sen say">${play(x.s)}<span>${it(marked(x), 's')}<br><span class="soft">${esc(x.sa)}</span></span></div></article>`;
 }
 const F = { q: '', lv: '', st: '', n: 40 };
 const plainAr = s => s.replace(/[\u064b-\u0652]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
 function words(lv) {
   if (lv !== undefined) { F.lv = lv; F.n = 40; }
   view.innerHTML = `<section class="wrap"><h1>كل الكلمات</h1><div class="find"><div><label class="sr" for="q">بحث</label><input id="q" type="search" placeholder="ابحث بالعربي أو الإيطالي" value="${esc(F.q)}"></div>
-<div><label class="sr" for="lv">المستوى</label><select id="lv"><option value="">كل المستويات</option>${LEVELS.map(l => `<option ${F.lv === l.id ? 'selected' : ''}>${l.id}</option>`).join('')}</select></div>
+<div><label class="sr" for="lv">المستوى</label><select id="lv"><option value="">كل المستويات</option>${LEVELS.map(l => `<option value="${l.id}" ${F.lv === l.id ? 'selected' : ''}>${l.id === 'X' ? '' : l.id + ' · '}${LNAME[l.id]}</option>`).join('')}</select></div>
 <div><label class="sr" for="st">الحالة</label><select id="st">${[['', 'كل الحالات'], ['0', 'جديدة'], ['1', 'بتتعلمها'], ['2', 'محفوظة'], ['3', 'صعبة عليك']].map(([v, t]) => `<option value="${v}" ${F.st === v ? 'selected' : ''}>${t}</option>`).join('')}</select></div></div>
-<div class="row"><button class="btn main" id="listen">اسمع القايمة ورا بعض</button><span class="soft" id="cnt"></span></div><div id="list"></div><p style="text-align:center;margin-top:24px"><button class="btn" id="more">اعرض كمان</button></p></section>`;
+<div class="row"><button class="btn main" id="listen">اسمع القايمة ورا بعض</button><button class="btn" id="learn">احفظ كلمات جديدة من هنا</button><span class="soft" id="cnt"></span></div><div id="list"></div><p style="text-align:center;margin-top:24px"><button class="btn" id="more">اعرض كمان</button></p></section>`;
   let ids = [], playing = false;
   const btn = $('#listen');
   const halt = () => { playing = false; Speech.stop(); btn.textContent = 'اسمع القايمة ورا بعض'; $('.item.on')?.classList.remove('on'); };
@@ -285,8 +287,9 @@ function words(lv) {
     if (q) ids.sort((p, r) => { const g = id => { const x = ITEMS.get(id), t = ital ? norm(x.it) : plainAr(x.ar), k = ital ? n : a; return t === k ? 0 : t.startsWith(k) ? 1 : 2; }; return g(p) - g(r); });
     $('#cnt').textContent = ids.length + ' كلمة';
     $('#list').innerHTML = ids.slice(0, F.n).map(row).join('') || '<p style="padding:32px 0">مفيش كلمات بالاختيارات دي. جرّب تغيّر البحث أو الحالة.</p>';
-    $('#more').hidden = ids.length <= F.n; btn.disabled = !ids.length;
+    $('#more').hidden = ids.length <= F.n; btn.disabled = !ids.length; $('#learn').disabled = !ids.some(id => !box(id));
   };
+  $('#learn').onclick = () => { halt(); start(queue(ids.filter(id => !box(id)).slice(0, db.set.goal), [])); };
   $('#q').oninput = e => { halt(); F.q = e.target.value; F.n = 40; draw(); };
   $('#lv').onchange = e => { halt(); F.lv = e.target.value; F.n = 40; draw(); };
   $('#st').onchange = e => { halt(); F.st = e.target.value; F.n = 40; draw(); };
@@ -307,7 +310,7 @@ function words(lv) {
 function progress() {
   const all = Object.keys(db.p), m = all.filter(id => box(id) >= MASTER).length, t = dayNo();
   view.innerHTML = `<section class="wrap"><h1>تقدّمي</h1><div class="big3"><span><b>${all.length}</b>كلمة بدأتها</span><span><b>${m}</b>محفوظة</span><span><b>${streak()}</b>أيام ورا بعض</span></div>
-<div class="two"><div><h2>المستويات</h2>${LEVELS.map(l => { const c = count(l.from, l.to); return `<div style="margin-top:18px"><div class="row" style="justify-content:space-between"><strong>${l.id} · ${LNAME[l.id]}</strong><span class="soft">${c.a} من ${l.to - l.from}</span></div>${bars(l.from, l.to)}</div>`; }).join('')}
+<div class="two"><div><h2>المستويات</h2>${MAIN.map(l => { const c = count(l.ids); return `<div style="margin-top:18px"><div class="row" style="justify-content:space-between"><strong>${l.id} · ${LNAME[l.id]}</strong><span class="soft">${c.a} من ${l.ids.length}</span></div>${bars(l.ids)}</div>`; }).join('')}
 <p class="soft" style="margin-top:12px">العنّابي للمحفوظة، والدهبي للي بتتعلمها.</p><h2 style="margin-top:36px">آخر 30 يوم</h2><div class="heat" role="img" aria-label="نشاط آخر 30 يوم">${Array.from({ length: 30 }, (_, i) => { const d = db.days[t - 29 + i], n = d ? d.n + d.r : 0; return `<i class="${n > 40 ? 'c' : n > 14 ? 'b' : n ? 'a' : ''}"></i>`; }).join('')}</div></div>
 <div><h2>الإعدادات</h2><div class="set">
 <label>كلمات جديدة كل يوم<select id="goal">${[5, 10, 15, 20, 30, 50].map(n => `<option ${n === db.set.goal ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
