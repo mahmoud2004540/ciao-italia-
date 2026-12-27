@@ -5,9 +5,9 @@ const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&':'&amp;', '<':'&lt;', 
 const view = $('#view');
 
 /* ---------- البيانات ---------- */
-const LEVELS = [['A0', 0, 400], ['A1', 400, 900], ['A2', 900, 1800], ['B1', 1800, 3600]]
+const LEVELS = [['A0', 0, 400], ['A1', 400, 900], ['A2', 900, 1800], ['B1', 1800, 3902], ['B2', 3902, 7500], ['C1', 7500, 13000], ['C2', 13000, 20000]]
   .map(([id, from, to]) => ({ id, from, to: Math.min(to, WORDS.length) })).filter(l => l.to > l.from);
-const LNAME = { A0: 'أساسيات البداية', A1: 'مبتدئ', A2: 'فوق المبتدئ', B1: 'متوسط' };
+const LNAME = { A0: 'أساسيات البداية', A1: 'مبتدئ', A2: 'فوق المبتدئ', B1: 'متوسط', B2: 'فوق المتوسط', C1: 'متقدم', C2: 'إتقان' };
 const ITEMS = new Map();
 WORDS.forEach((w, i) => ITEMS.set('w' + i, { id: 'w' + i, n: i + 1, it: w[0], ar: w[1], s: w[2], sa: w[3], lv: LEVELS.find(l => i < l.to).id }));
 // رقم الدرس ثابت لأن تقدّم المستخدم محفوظ بيه
