@@ -1,0 +1,78 @@
+// النطق: صوت الجهاز الإيطالي + كتابة النطق بحروف عربية
+const Speech = (() => {
+  const synth = window.speechSynthesis;
+  let voice = null, keep = null, run = 0;
+  function pick() {
+    if (!synth) return;
+    const all = synth.getVoices();
+    const it = all.filter(v => /^it([-_]|$)/i.test(v.lang));
+    voice = it.find(v => /premium|enhanced|natural|google/i.test(v.name)) || it.find(v => /alice|federica|elsa|isabella/i.test(v.name)) || it[0] || null;
+    document.getElementById('novoice').hidden = !(all.length && !voice);
+  }
+  if (synth) { pick(); synth.addEventListener?.('voiceschanged', pick); setTimeout(pick, 1200); }
+  else document.getElementById('novoice').hidden = false;
+
+  function one(text, rate) {
+    return new Promise(done => {
+      if (!synth) return done();
+      const u = keep = new SpeechSynthesisUtterance(text);
+      u.lang = 'it-IT'; u.rate = rate;
+      if (voice) u.voice = voice;
+      // بعض المتصفحات مابتبعتش onend، فبنحط حد أقصى للانتظار
+      const t = setTimeout(done, 2500 + text.length * 160 / rate);
+      u.onend = u.onerror = () => { clearTimeout(t); done(); };
+      synth.speak(u);
+    });
+  }
+  function stop() { run++; synth?.cancel(); }
+  async function say(text, rate = .9) { stop(); await one(text, rate); }
+  async function list(items, rate, onItem) {
+    stop(); const me = run;
+    for (const [i, x] of items.entries()) {
+      if (me !== run) return false;
+      onItem(i);
+      for (const t of x) {
+        await one(t, rate);
+        if (me !== run) return false;
+        await new Promise(r => setTimeout(r, 700));
+      }
+    }
+    return me === run;
+  }
+
+  // قواعد القراءة الإيطالية بالترتيب
+  const FOREIGN = /[jkwxy]/;
+  const RULES = [
+    [/^sch/, 'سك'], [/^sci(?=[aou])/, 'ش'], [/^sc(?=[ei])/, 'ش'],
+    [/^cch/, 'كّ'], [/^cci(?=[aou])/, 'تّش'], [/^cc(?=[ei])/, 'تّش'],
+    [/^ggh/, 'جّ'], [/^ggi(?=[aou])/, 'چّ'], [/^gg(?=[ei])/, 'چّ'],
+    [/^ch/, 'ك'], [/^gh/, 'ج'], [/^ci(?=[aou])/, 'تش'], [/^c(?=[ei])/, 'تش'],
+    [/^gli(?=[aeou])/, 'لي'], [/^gli/, 'لي'], [/^gn/, 'ني'],
+    [/^gi(?=[aou])/, 'چ'], [/^g(?=[ei])/, 'چ'],
+    [/^c?qu/, 'كو'], [/^zz/, 'تّس'], [/^z/, 'تس'], [/^h/, '']
+  ];
+  const ONE = { b:'ب', c:'ك', d:'د', f:'ف', g:'ج', l:'ل', m:'م', n:'ن', p:'پ', q:'ك', r:'ر', s:'س', t:'ت', v:'ڤ', a:'ا', e:'ي', i:'ي', o:'و', u:'و' };
+  function arabic(word) {
+    let s = word.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    if (FOREIGN.test(s)) return '';
+    return s.split(/([ '])/).map(part => {
+      if (part === ' ') return ' ';
+      if (part === "'") return '';
+      let out = '', rest = part, first = true;
+      while (rest) {
+        const r = RULES.find(([re]) => re.test(rest));
+        if (r) { out += r[1]; rest = rest.replace(r[0], ''); }
+        else {
+          const c = rest[0];
+          if (first && 'eiou'.includes(c)) out += c === 'e' || c === 'i' ? 'إي' : 'أو';
+          else if (c === rest[1] && !'aeiou'.includes(c)) { out += (ONE[c] || '') + 'ّ'; rest = rest.slice(1); }
+          else out += ONE[c] || '';
+          rest = rest.slice(1);
+        }
+        first = false;
+      }
+      return out;
+    }).join('');
+  }
+  return { say, list, stop, arabic };
+})();

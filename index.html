@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>Ciao Italia</title>
+<meta name="claude:search" content="موقع لتعلم الإيطالية للمتحدثين بالعربية: 3600 كلمة شائعة، لكل كلمة معنى وجملة ونطق صوتي، مع حفظ بالمراجعة المتباعدة واختبارات ومسار من 30 درس. Italian vocabulary trainer for Arabic speakers with flashcards, spaced repetition, audio and quizzes, in a burgundy and marble Florentine look. Similar to Anki or Duolingo.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,600;1,6..96,500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home" dir="ltr" lang="it">Ciao Italia</a>
+  <nav aria-label="أقسام الموقع">
+    <a href="#home">الرئيسية</a>
+    <a href="#study">احفظ</a>
+    <a href="#lessons">الدروس</a>
+    <a href="#words">الكلمات</a>
+    <a href="#progress">تقدّمي</a>
+  </nav>
+</header>
+
+<p id="novoice" class="notice" hidden>جهازك مافيهوش صوت إيطالي. على الآيفون: الإعدادات، تسهيلات الاستخدام، المحتوى المنطوق، الأصوات، وحمّل «الإيطالية». على أندرويد: حمّل الإيطالي من إعدادات «تحويل النص إلى كلام».</p>
+
+<main id="view"><p class="wrap">بيتم تحميل الكلمات…</p></main>
+
+<footer class="foot">
+  <p>الكلمات من قائمة LingvoBerry لأكثر الكلمات الإيطالية شيوعًا. المعاني والجمل والشرح مكتوبين خصيصًا للموقع بمساعدة الذكاء الاصطناعي.</p>
+  <p>الدروس ماشية بترتيب موضوعات سلسلة <span dir="ltr">Nuovo Espresso</span>، والموقع مستقل ومالوش علاقة بدار النشر.</p>
+</footer>
+<div id="say" class="sr" aria-live="polite"></div>
+<script src="data/words.js"></script>
+<script src="data/units.js"></script>
+<script src="js/speech.js"></script>
+<script src="js/art.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
