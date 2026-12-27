@@ -54,7 +54,7 @@ const Speech = (() => {
   const ONE = { b:'ب', c:'ك', d:'د', f:'ف', g:'ج', l:'ل', m:'م', n:'ن', p:'پ', q:'ك', r:'ر', s:'س', t:'ت', v:'ڤ', a:'ا', e:'ي', i:'ي', o:'و', u:'و' };
   function arabic(word) {
     let s = word.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-    if (FOREIGN.test(s)) return '';
+    if (FOREIGN.test(s) || !/[aeiou]/.test(s) || s === 'dna') return '';
     return s.split(/([ '])/).map(part => {
       if (part === ' ') return ' ';
       if (part === "'") return '';
