@@ -1,4 +1,4 @@
-// النطق: صوت الجهاز الإيطالي + كتابة النطق بحروف عربية
+// النطق: تسجيلات جوه الموقع (audio/)، وصوت الجهاز للي لسه مالوش تسجيل + كتابة النطق بحروف عربية
 const Speech = (() => {
   const synth = window.speechSynthesis;
   let voice = null, keep = null, run = 0;
@@ -12,7 +12,47 @@ const Speech = (() => {
   if (synth) { pick(); synth.addEventListener?.('voiceschanged', pick); setTimeout(pick, 1200); }
   else document.getElementById('novoice').hidden = false;
 
-  function one(text, rate) {
+  // كل ملف mp3 فيه تسجيلات ورا بعض، وAUDIO بيقول كل نص في أنهي ملف وطوله كام بايت
+  const clips = new Map(), files = new Map();
+  (window.AUDIO || []).forEach((p, i) => { let at = 0; for (const x of p.split(' ')) { const [h, n] = x.split(':'), len = parseInt(n, 36); clips.set(h, [i, at, len]); at += len; } });
+  function hash(t) { let a = 5381, b = 52711; for (const c of t) { const k = c.codePointAt(0); a = Math.imul(a, 33) ^ k; b = Math.imul(b, 31) + k | 0; } return (a >>> 0).toString(36) + (b >>> 0).toString(36); }
+  function file(i) {
+    if (!files.has(i)) {
+      const f = fetch(`audio/${i}.mp3`).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); });
+      files.set(i, f); f.catch(() => files.delete(i));
+      if (files.size > 60) files.delete(files.keys().next().value);
+    }
+    return files.get(i);
+  }
+  const player = new Audio();
+  player.preservesPitch = true;
+  // الآيفون بيسمح بالصوت بعد أول لمسة بس، فبنشغّل ملف ساكت معاها
+  const SILENT = 'data:audio/wav;base64,UklGRiYAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQIAAAAAAA==';
+  let opened = false, url = '', finish = null;
+  addEventListener('click', () => { if (opened) return; opened = true; if (player.paused) { player.src = SILENT; player.play().catch(() => {}); } }, true);
+  async function recorded(text, rate) {
+    const c = clips.get(hash(text)), me = run;
+    if (!c) return false;
+    let buf; try { buf = await file(c[0]); } catch { return me !== run; }
+    if (me !== run) return true;
+    URL.revokeObjectURL(url);
+    player.src = url = URL.createObjectURL(new Blob([buf.slice(c[1], c[1] + c[2])], { type: 'audio/mpeg' }));
+    player.playbackRate = player.defaultPlaybackRate = Math.min(1.15, rate / .9);
+    return new Promise(done => {
+      let t; const end = ok => { clearTimeout(t); player.onended = player.onerror = finish = null; done(ok); };
+      finish = () => end(true); player.onended = () => end(true); player.onerror = () => end(false);
+      t = setTimeout(() => end(true), 20000);
+      player.play().catch(() => end(me !== run));
+    });
+  }
+  const ready = text => { const c = clips.get(hash(text)); if (c) file(c[0]).catch(() => {}); };
+
+  async function one(text, rate) {
+    const me = run;
+    if (await recorded(text, rate) || me !== run) return;
+    return device(text, rate);
+  }
+  function device(text, rate) {
     return new Promise(done => {
       if (!synth) return done();
       const u = keep = new SpeechSynthesisUtterance(text);
@@ -24,7 +64,7 @@ const Speech = (() => {
       synth.speak(u);
     });
   }
-  function stop() { run++; synth?.cancel(); }
+  function stop() { run++; synth?.cancel(); player.pause(); finish?.(); }
   async function say(text, rate = .9) { stop(); await one(text, rate); }
   async function list(items, rate, onItem) {
     stop(); const me = run;
@@ -74,5 +114,5 @@ const Speech = (() => {
       return out;
     }).join('');
   }
-  return { say, list, stop, arabic };
+  return { say, list, stop, arabic, ready, hash };
 })();
