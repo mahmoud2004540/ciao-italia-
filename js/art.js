@@ -1,48 +1,50 @@
-// لوحة الصفحة الرئيسية: فلورنسا وقت الغروب من تحت عقد رخام
+// لوحة الرئيسية: ساحل أمالفي من فوق. نهار في الوضع الفاتح وليل في الغامق
 const ART = (() => {
-  const cy = (x, y, h) => `<path d="M${x} ${y}q-${h*.13} -${h*.45} 0 -${h}q${h*.13} ${h*.55} 0 ${h}z" fill="url(#cyp)"/>`;
-  const bal = Array.from({length: 13}, (_, i) => `<path d="M${92+i*52} 520h20c0-14-8-16-8-24 0-12 9-14 9-26s-6-14-6-20h-10c0 6-6 8-6 20s9 14 9 26c0 8-8 10-8 24z" fill="url(#mar)"/>`).join('');
-  const win = (x, y, w, h) => `<path d="M${x} ${y+h}v-${h-w/2}a${w/2} ${w/2} 0 0 1 ${w} 0v${h-w/2}z" fill="#4a1226"/>`;
-  return `<svg viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="فلورنسا وقت الغروب من تحت عقد رخامي">
+  const ld = (a, b) => `style="stop-color:light-dark(${a},${b})"`;
+  const wall = ['#ffe9c9', '#f7a27a', '#ffd257', '#ffffff', '#f4877d', '#ffc79a', '#fbe08e', '#f9b5a4'];
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const arch = (x, y, w, h) => `M${x} ${y + h}v-${h - w / 2}a${w / 2} ${w / 2} 0 0 1 ${w} 0v${h - w / 2}z`;
+  // البيت: حيطة، جنب مضلل، شبابيك مقوّسة، وسطح
+  const house = (x, y, w, h, c) => {
+    const n = w > 92 ? 3 : 2, g = w * .82 / n, a = [], lit = [];
+    for (let r = 0; r < 2; r++) for (let i = 0; i < n; i++) (rnd() > .45 ? lit : a).push(arch(x + g * i + g * .3, y + 18 + r * 44, 13, 25));
+    return `<path d="M${x} ${y}h${w}v${h}H${x}z" fill="${c}"/><path d="M${x + w * .84} ${y}h${w * .16}v${h}h-${w * .16}z" fill="#8c3b52" opacity=".28"/>
+<path d="M${x - 3} ${y - 7}h${w + 6}v8H${x - 3}z" fill="#fff"/><path d="${a.join('')}" class="wd"/><path d="${lit.join('')}" class="wl"/><path d="M${x + 6} ${y + 91}h${w * .74}v4H${x + 6}z" fill="#fff" opacity=".85"/>`;
+  };
+  const tree = (x, y, r) => `<path d="M${x - r} ${y}c-${r * .3}-${r} ${r * .5}-${r * 1.5} ${r}-${r * 1.4}s${r * 1.3} ${r * .4} ${r} ${r * 1.4}z" fill="#2f7d4f"/><path d="M${x + r * .2} ${y}c${r * .5}-${r * .4} ${r * .4}-${r} 0-${r * 1.35} ${r * .7} 0 ${r * 1.1} ${r * .6} ${r * .8} ${r * 1.35}z" fill="#1d5a3d"/>`;
+  let town = '';
+  for (let r = 0; r < 7; r++) {
+    const y = 262 + r * 92, end = r > 5 ? 560 : 200 + r * 88;
+    for (let x = -30 - rnd() * 40; x < end;) {
+      const w = 74 + rnd() * 40;
+      town += rnd() < .16 ? tree(x + 38, y + 100, 34) : house(x, y + rnd() * 26 - 13, w, 150, wall[(rnd() * 8) | 0]);
+      x += w + 3;
+    }
+    town += tree(end + 16, y + 118, 30);
+  }
+  const scales = Array.from({ length: 5 }, (_, r) => Array.from({ length: 9 }, (_, i) => `<path d="M${322 + i * 20 + (r % 2) * 10} ${430 + r * 19}a10 12 0 0 0 20 0z" fill="${['#ffd83d', '#1d9a8a', '#1b61c0'][(i + r) % 3]}"/>`).join('')).join('');
+  const boat = (x, y, s) => `<g transform="translate(${x} ${y}) scale(${s})"><path d="M8 26q-106 10-190 44 90-14 190-32z" fill="#fff" opacity=".35"/><path d="M0 12h118q-10 26-30 28H20Q4 36 0 12z" fill="#fff"/><path d="M8 28h100q-8 11-20 12H20q-8-3-12-12z" fill="#e8543a"/><path d="M34-6h40l12 18H28z" fill="#cfe6f5"/><path d="M-6 44h120q-50 12-120 0z" fill="#06326f" opacity=".35"/></g>`;
+  const umb = (x, y, c) => `<ellipse cx="${x + 8}" cy="${y + 24}" rx="26" ry="6" fill="#a8763d" opacity=".4"/><path d="M${x} ${y}v24" stroke="#fff" stroke-width="3"/><path d="M${x - 25} ${y + 3}a25 22 0 0 1 50 0z" fill="${c}"/><path d="M${x - 8} ${y + 3}q0-20 8-22 8 2 8 22z" fill="#fff"/>`;
+  const leaf = (x, y, a, s = 1) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M0 0c26-34 78-38 118-4C82 28 28 30 0 0z" fill="#3f9a4c"/><path d="M0 0c40 6 80 4 118-4C82 28 28 30 0 0z" fill="#23703c"/></g>`;
+  const lemon = (x, y, a, s = 1) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(${s})"><path d="M0-62c14 0 16 10 28 18 22 14 28 60 4 84-12 10-20 12-26 24-4 6-12 6-16 0-6-12-14-14-24-24-24-26-18-70 6-84C-16-52-14-62 0-62z" fill="url(#lem)"/><path d="M-22-24c-10 12-12 28-8 42" stroke="#fffbd6" stroke-width="7" stroke-linecap="round" fill="none"/></g>`;
+  return `<svg viewBox="0 0 1600 900" preserveAspectRatio="xMinYMin slice" role="img" aria-label="بيوت ملونة على ساحل أمالفي وبحر أزرق وفرع ليمون">
 <defs>
-<linearGradient id="sky" x2="0" y2="1"><stop offset="0" stop-color="#6d1733"/><stop offset=".45" stop-color="#c9505a"/><stop offset=".78" stop-color="#f3a878"/><stop offset="1" stop-color="#fbd9a5"/></linearGradient>
-<linearGradient id="mar" x2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#d9c8cb"/></linearGradient>
-<linearGradient id="dome" x2="1"><stop offset="0" stop-color="#d4643f"/><stop offset=".55" stop-color="#b3432f"/><stop offset="1" stop-color="#7c2229"/></linearGradient>
-<linearGradient id="wall" x2="1"><stop offset="0" stop-color="#f7dcc4"/><stop offset="1" stop-color="#c98f86"/></linearGradient>
-<linearGradient id="cyp" x2="1"><stop offset="0" stop-color="#3d4a33"/><stop offset="1" stop-color="#1f2a22"/></linearGradient>
-<linearGradient id="riv" x2="0" y2="1"><stop offset="0" stop-color="#f7bd8c"/><stop offset="1" stop-color="#9c3a4e"/></linearGradient>
-</defs>
-<path fill="url(#sky)" d="M0 0h800v600H0z"/>
-<circle cx="238" cy="262" r="46" fill="#fff0cf"/>
-<path d="M0 330q110-60 230-26t220-22 350 28v120H0z" fill="#b9606c"/>
-<path d="M0 362q150-40 300-14t500-10v90H0z" fill="#91404f"/>
-<!-- الكاتدرائية -->
-<path d="M352 400v-62h250v62z" fill="url(#wall)"/>
-<path d="M352 338l30-20h190l30 20z" fill="#a83f33"/>
-<path d="M418 322v-34h138v34z" fill="url(#wall)"/>
-${[432,464,496,528].map(x=>`<circle cx="${x}" cy="305" r="7" fill="#4a1226"/>`).join('')}
-<path d="M414 290c2-66 34-104 73-118 39 14 71 52 73 118z" fill="url(#dome)"/>
-<path d="M452 290c0-60 14-100 35-118M522 290c0-60-14-100-35-118M487 172v118" stroke="#fbe6d3" stroke-width="3.5" fill="none"/>
-<path d="M477 176v-22h20v22zM474 154l13-18 13 18z" fill="#fdeee0"/><circle cx="487" cy="132" r="4.5" fill="#e9bf6b"/>
-<path d="M312 400V202h36v198z" fill="url(#wall)"/><path d="M308 202h44v-8h-44z" fill="#fdeee0"/>
-${win(323,212,14,34)}${win(323,262,14,30)}${win(323,308,14,30)}
-<path d="M312 254h36M312 300h36M312 346h36" stroke="#a65a58" stroke-width="2"/>
-${[372,404,436,540,572].map(x=>win(x,352,12,28)).join('')}
-<!-- بيوت على النهر -->
-${[[120,352,64,'#e39a72'],[184,366,48,'#c86a5c'],[232,346,66,'#efb98c'],[606,356,58,'#d98268'],[664,342,62,'#f0c298'],[726,364,60,'#b9535a']].map(([x,y,w,c])=>`<path d="M${x} 432V${y}h${w}v${432-y}z" fill="${c}"/><path d="M${x-4} ${y}l${w/2+4}-14 ${w/2+4} 14z" fill="#8a2f33"/>`+[0,1].map(k=>`<path d="M${x+w*.22+k*w*.36} ${y+16}h9v14h-9zM${x+w*.22+k*w*.36} ${y+42}h9v14h-9z" fill="#5a1530"/>`).join('')).join('')}
-<path d="M0 426h800v174H0z" fill="url(#riv)"/>
-<path d="M150 446h150M260 462h210M430 448h170M560 466h110M200 478h120" stroke="#ffe3bd" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-<path d="M96 432h608v-10H96z" fill="#7d2b3a"/>
-${cy(146,428,120)}${cy(176,428,86)}${cy(640,428,104)}${cy(668,428,132)}
-<!-- العقد الرخام -->
-<path d="M0 0h800v600h-88V300C712 128 574 38 400 38S88 128 88 300v300H0z" fill="url(#mar)"/>
-<path d="M88 600V300C88 128 226 38 400 38s312 90 312 262v300" fill="none" stroke="#b98f98" stroke-width="3"/>
-<path d="M70 600V300C70 114 218 20 400 20s330 94 330 280v300" fill="none" stroke="#c9a25a" stroke-width="2.5"/>
-<path d="M376 14h48l-9 46h-30z" fill="#fff" stroke="#c9a25a" stroke-width="2"/>
-<path d="M0 292h100v18H0zM700 292h100v18H700z" fill="#fff"/><path d="M0 310h94v6H0zM706 310h94v6h-94z" fill="#c4a5ab"/>
-<path d="M22 316v284M44 316v284M66 316v284M734 316v284M756 316v284M778 316v284" stroke="#cbb3b8" stroke-width="4"/>
-${bal}
-<path d="M74 434h652v18H74z" fill="#fff"/><path d="M74 452h652v5H74z" fill="#bd9aa2"/>
-<path d="M0 520h800v80H0z" fill="url(#mar)"/><path d="M0 520h800v6H0z" fill="#fff"/><path d="M0 526h800v4H0z" fill="#b99aa1"/>
+<linearGradient id="sky" x2="0" y2="1"><stop offset="0" ${ld('#6cc4ee', '#07142f')}/><stop offset="1" ${ld('#fdf0c8', '#2b4c86')}/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop offset="0" ${ld('#1f86cc', '#17498a')}/><stop offset=".3" ${ld('#1262b3', '#0d3468')}/><stop offset="1" ${ld('#0d4a9c', '#08203f')}/></linearGradient>
+<linearGradient id="lem" x2="1" y2="1"><stop offset="0" stop-color="#ffe95a"/><stop offset="1" stop-color="#f3ab0c"/></linearGradient>
+<clipPath id="dm"><path d="M322 536c0-70 34-112 80-112s80 42 80 112z"/></clipPath></defs>
+<path fill="url(#sky)" d="M0 0h1600v220H0z"/><circle cx="1010" cy="84" r="38" style="fill:light-dark(#fff7cf,#f4f1de)"/>
+<path d="M820 206q90-76 176-44 60-62 150-20 130-10 210 64z" style="fill:light-dark(#7fb6dc,#27457a)"/><path d="M1180 206q120-58 230-30 90-26 190 0v30z" style="fill:light-dark(#5f9fd0,#1d3866)"/>
+<path fill="url(#sea)" d="M0 200h1600v700H0z"/>
+<path d="M900 222h210M960 238h150M1220 230h170M1290 270h120M840 440h70M860 610h90M1010 862h130M1240 850h190" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".28"/>
+<path d="M0 70q110-54 190 30 96 40 120 150 120 90 190 220 90 80 150 210 90 90 130 220H0z" style="fill:light-dark(#5b9a63,#1b4a47)"/><path d="M190 100q96 40 120 150 120 90 190 220 90 80 150 210 90 90 130 220h-70Q560 640 400 440 260 300 190 100z" style="fill:light-dark(#2f7450,#123634)"/>
+${town}
+<path d="M306 700V536h192v164z" fill="#fff"/><path d="M470 536h28v164h-28z" fill="#8c3b52" opacity=".25"/><path d="M322 536c0-70 34-112 80-112s80 42 80 112z" fill="#e9f3f2"/><g clip-path="url(#dm)">${scales}<path d="M440 424h60v120h-40q10-70-20-120z" fill="#06326f" opacity=".3"/></g><path d="M392 426v-26h20v26zM400 400v-22h4v22zM394 386h16v4h-16z" fill="#fff"/><path d="M314 532h176v8H314z" fill="#ffd83d"/><path d="${arch(382, 590, 40, 84)}" class="wl"/>
+<path d="M0 838q300-44 640-14 130 14 236 76H0z" fill="#f6dca4"/><path d="M640 824q130 14 236 76h36q-120-78-272-76z" fill="#fff" opacity=".75"/>
+${[60, 150, 240, 330, 420, 510, 600, 690].map((x, i) => umb(x, 846 + i % 2 * 18, i % 2 ? '#e8543a' : '#ffd83d')).join('')}
+${boat(800, 330, .6)}${boat(700, 500, .8)}${boat(890, 760, 1)}
+<path d="M500-20q90 80 230 74" stroke="#6b4a2a" stroke-width="12" fill="none" stroke-linecap="round"/>
+${leaf(560, 30, 100, 1.05)}${leaf(640, 50, 20, 1.1)}${leaf(690, 56, 72, 1)}${leaf(520, 0, 150, 1)}${leaf(720, 50, -24, .9)}
+${lemon(604, 136, 8, 1.05)}${lemon(700, 170, -10, 1.2)}${leaf(650, 60, 110, .8)}
 </svg>`;
 })();

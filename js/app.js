@@ -93,13 +93,13 @@ function home() {
   const x = ITEMS.get(pool[dayNo() * 37 % pool.length]), due = dueIds().length;
   view.innerHTML = `
 <section class="hero">
+  <div class="art">${ART}</div>
   <div class="txt">
     <h1>احفظ الإيطالي كلمة بكلمة</h1>
     <p>اسمع الكلمة، شوفها في جملة، واكتبها من دماغك. والموقع بيرجّعهالك في الوقت اللي قربت تنساها فيه.</p>
     <div class="row"><button class="btn gold" id="go">${due ? `راجع ${due} كلمة وكمّل` : 'ابدأ جلسة النهارده'}</button></div>
     <div class="nums"><span><b>${WORDS.length}</b>كلمة وجملة</span><span><b>${UNITS.length}</b>درس</span><span><b>${Object.keys(db.p).length}</b>كلمة بدأتها</span></div>
   </div>
-  <div class="art">${ART}</div>
 </section>
 <section class="day"><div class="wrap">
   <div class="stack"><h2>كلمة اليوم</h2><div class="say">${play(x.it, true)}${it(esc(x.it), 'w')}</div><p class="pron">${pron(x)}</p></div>
@@ -423,7 +423,7 @@ function progress() {
   const all = Object.keys(db.p), m = all.filter(id => box(id) >= MASTER).length, t = dayNo();
   view.innerHTML = `<section class="wrap"><h1>تقدّمي</h1><div class="big3"><span><b>${all.length}</b>كلمة بدأتها</span><span><b>${m}</b>محفوظة</span><span><b>${streak()}</b>أيام ورا بعض</span></div>
 <div class="two"><div><h2>المستويات</h2>${MAIN.map(l => { const c = count(l.ids); return `<div style="margin-top:18px"><div class="row" style="justify-content:space-between"><strong>${l.id} · ${LNAME[l.id]}</strong><span class="soft">${c.a} من ${l.ids.length}</span></div>${bars(l.ids)}</div>`; }).join('')}
-<p class="soft" style="margin-top:12px">العنّابي للمحفوظة، والدهبي للي بتتعلمها.</p><h2 style="margin-top:36px">آخر 30 يوم</h2><div class="heat" role="img" aria-label="نشاط آخر 30 يوم">${Array.from({ length: 30 }, (_, i) => { const d = db.days[t - 29 + i], n = d ? d.n + d.r : 0; return `<i class="${n > 40 ? 'c' : n > 14 ? 'b' : n ? 'a' : ''}"></i>`; }).join('')}</div></div>
+<p class="soft" style="margin-top:12px">الأزرق للمحفوظة، والأصفر للي بتتعلمها.</p><h2 style="margin-top:36px">آخر 30 يوم</h2><div class="heat" role="img" aria-label="نشاط آخر 30 يوم">${Array.from({ length: 30 }, (_, i) => { const d = db.days[t - 29 + i], n = d ? d.n + d.r : 0; return `<i class="${n > 40 ? 'c' : n > 14 ? 'b' : n ? 'a' : ''}"></i>`; }).join('')}</div></div>
 <div><h2>الإعدادات</h2><div class="set">
 <label>كلمات جديدة كل يوم<select id="goal">${[5, 10, 15, 20, 30, 50].map(n => `<option ${n === db.set.goal ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
 <label>سرعة النطق<select id="rate">${[[.55, 'بطيئة جدًا'], [.75, 'بطيئة'], [.9, 'واضحة'], [1.05, 'طبيعية']].map(([v, n]) => `<option value="${v}" ${v === +db.set.rate ? 'selected' : ''}>${n}</option>`).join('')}</select></label>
