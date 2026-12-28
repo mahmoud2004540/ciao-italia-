@@ -4,7 +4,12 @@ const Repeat = (() => {
   // [الجملة، الترجمة] مرتبين من الأسهل للأصعب: جمل التكرار، بعدين جمل كل مستوى
   const S = [], own = new Map();
   let IX, NOUN;
-  const ART = new Set('il un del dal al nel sul i dei ai nei uno una questo quel mio tuo suo'.split(' '));
+  const ART = new Set('il un del dal al nel sul i dei ai nei uno una questo quel mio tuo suo una della alla dalla sulla nella questa quella mia tua sua delle alle dei degli'.split(' '));
+  // قبل اسم مش فعل: la sveglia = المنبّه
+  const DET = new Set([...ART, 'la', 'le', 'gli', 'l', 'lo', 'ogni', 'dell', 'all', 'un', 'nell', 'sull', 'dall', 'nessuna', 'altra']);
+  // وبعد حرف جر بييجي اسم أو مصدر بس: dopo cena، per cenare
+  const PREP = new Set('a ad dopo di da per in con senza su fra tra'.split(' '));
+  const AUX = /^(ho|hai|ha|abbiamo|avete|hanno|avev.*|avr.*|è|er.*)$/;
   const SUBJ = new Set('io tu lui lei noi voi loro non mi ti si ci vi che chi ho hai ha è abbiamo avete hanno sono sei siamo siete stato stata stati state'.split(' '));
   function build() {
     const push = (a, b, k) => { if (k !== undefined) own.set(k, S.length); S.push([a, b]); };
@@ -30,7 +35,7 @@ const Repeat = (() => {
     const hit = new Map();
     // * قبل الشكل = مؤنث أو جمع اسم المفعول، بيتقبل بس بعد فعل مساعد (sono partiti مش le partite)
     for (const g of forms) { const f = g.replace('*', ''); for (const h of IX.get(f) || []) {
-      if (hit.has(h[0]) || strict && (f !== g || NOUN.has(f)) && !SUBJ.has(h[3])) continue;
+      if (hit.has(h[0]) || strict && !AUX.test(f) && (DET.has(h[3]) || PREP.has(h[3]) && !/r(e|si|ci|mi|ti|vi)$/.test(f)) || strict && (f !== g || NOUN.has(f)) && !SUBJ.has(h[3])) continue;
       hit.set(h[0], h);
     } }
     const seen = new Set(skip ? [skip] : []), out = [];
