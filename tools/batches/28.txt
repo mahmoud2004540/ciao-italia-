@@ -1,0 +1,849 @@
+@C1
+sula|طائر الأطيش|La sula si tuffa in mare.|الأطيش بيغطس في البحر.
+supervisionato|تحت إشراف|È un esperimento supervisionato.|تجربة تحت إشراف.
+tribolazione|محنة|È un anno di tribolazione.|سنة محن.
+ungarico|مجري (وصف)|È il confine ungarico.|الحدود المجرية.
+verniciatura|دهان|La verniciatura è fresca.|الدهان لسه طري.
+vetriolo|حمض مركّز (كلام لاذع)|È una risposta al vetriolo.|رد لاذع.
+vezzo|عادة متدللة|È un vezzo d'artista.|دلع فنانين.
+acetico|خلّيك|È acido acetico.|حمض خلّيك.
+affissione|لصق إعلانات|Divieto di affissione.|ممنوع لصق الإعلانات.
+aleggiare|يخيّم / يحوم|Un mistero sembra aleggiare sulla casa.|فيه غموض مخيّم على البيت.
+angheria|ظلم وتعسف|Subisce ogni angheria.|بيتحمل كل أنواع الظلم.
+approcciare|يقترب من / يتناول|Non so come approcciare il tema.|مش عارف أدخل للموضوع إزاي.
+appuntare|يثبّت بدبوس / يدوّن|Devo appuntare la medaglia.|لازم أعلّق الميدالية.
+arbitraggio|تحكيم مباراة|L'arbitraggio è stato pessimo.|التحكيم كان زفت.
+archivistico|أرشيفي|È un lavoro archivistico.|شغل أرشيف.
+astensionismo|عزوف عن التصويت|L'astensionismo cresce.|العزوف عن التصويت بيزيد.
+atriale|أذيني (قلب)|È un battito atriale.|نبض أذيني.
+autogestione|إدارة ذاتية|La scuola è in autogestione.|الطلبة بيديروا المدرسة.
+campagnolo|فلاح / ريفي|È un vecchio campagnolo.|فلاح عجوز.
+caretta|سلحفاة بحرية (كاريتا)|È una tartaruga caretta.|سلحفاة بحرية.
+carotide|شريان سباتي|La carotide è nel collo.|السباتي في الرقبة.
+cattivone|شرير (هزار)|Sei un cattivone!|إنت شرير!
+caustico|كاوي / لاذع|Ha un umorismo caustico.|هزاره لاذع.
+cinepresa|كاميرا سينما|Accende la cinepresa.|بيشغّل الكاميرا.
+cinquantenario|عيد خمسين سنة|È il cinquantenario della fondazione.|عيد التأسيس الخمسين.
+commilitone|زميل جيش|È un mio commilitone.|زميلي في الجيش.
+corrosivo|أكّال|È un acido corrosivo.|حمض أكّال.
+dentario|سنّي|È un impianto dentario.|زرعة سنان.
+dentatura|أسنان الفم|Ha una dentatura perfetta.|سنانه مثالية.
+diluizione|تخفيف سائل|È la diluizione del farmaco.|تخفيف الدوا.
+dipartimentale|خاص بالقسم|È un consiglio dipartimentale.|مجلس القسم.
+diverbio|مشادة|C'è stato un diverbio.|حصلت مشادة.
+enigmistico|خاص بالألغاز|È un gioco enigmistico.|لعبة ألغاز.
+eseguibile|قابل للتنفيذ|È un file eseguibile.|ملف تنفيذي.
+essiccare|يجفف|Fanno essiccare i pomodori.|بيجففوا الطماطم.
+etereo|أثيري|È un canto etereo.|غنا أثيري.
+fanalino|(di coda) الأخير في الترتيب|È il fanalino di coda.|ده آخر الترتيب.
+fenicio|فينيقي|È un porto fenicio.|مينا فينيقي.
+figlioletto|ابن صغير|Gioca col figlioletto.|بيلعب مع ابنه الصغير.
+filantropia|إحسان|È un atto di filantropia.|عمل خيري.
+formalismo|شكلية|Odio il formalismo.|بكره الشكليات.
+fotone|فوتون|Il fotone è una particella di luce.|الفوتون جسيم ضوء.
+funicolare|قطر جبلي معلق|Saliamo con la funicolare.|بنطلع بالفونيكولار.
+impertinente|قليل الأدب|È una domanda impertinente.|سؤال قليل الأدب.
+inalazione|استنشاق|È una cura per inalazione.|علاج بالاستنشاق.
+infatuazione|إعجاب عابر|È solo un'infatuazione.|مجرد إعجاب.
+intraprendenza|روح مبادرة|Ammiro la sua intraprendenza.|معجب بمبادرته.
+liceità|مشروعية|È dubbia la liceità dell'atto.|مشروعية الفعل محل شك.
+lievitazione|تخمّر العجين|La lievitazione dura otto ore.|التخمير تمن ساعات.
+lucentezza|لمعان|Lo shampoo dà lucentezza.|الشامبو بيدي لمعة.
+madrigale|مادريجال (غنا قديم)|È un madrigale di Monteverdi.|مادريجال لمونتيفيردي.
+mannaia|ساطور|Il macellaio usa la mannaia.|الجزار بيستخدم الساطور.
+marciume|عفن وفساد|C'è marciume in politica.|فيه عفن في السياسة.
+melina|(calcio) تضييع وقت بالتمرير|Fanno melina a centrocampo.|بيضيّعوا وقت في نص الملعب.
+mirra|مُر (بخور)|I Magi portarono la mirra.|المجوس جابوا المُر.
+narcotraffico|تجارة مخدرات|È una guerra al narcotraffico.|حرب على المخدرات.
+neonazista|نازي جديد|È un gruppo neonazista.|جماعة نازية جديدة.
+noviziato|فترة الابتداء|Fa il noviziato in convento.|بيقضي فترة الابتداء في الدير.
+oculistico|خاص بالعيون|È uno studio oculistico.|عيادة عيون.
+omeopatico|تجانسي (طب)|È un rimedio omeopatico.|علاج تجانسي.
+ondulare|يموّج|Vuole ondulare i capelli.|عايزة تموّج شعرها.
+ottimistico|متفائل|È uno scenario ottimistico.|سيناريو متفائل.
+panzer|دبابة ألمانية|Il panzer avanza nella neve.|الدبابة ماشية في التلج.
+plico|مظروف مستندات|Ho spedito il plico.|بعت المظروف.
+pochettino|شوية صغيرين|Mi annoio un pochettino.|زهقان شوية.
+polveriera|مخزن بارود|La regione è una polveriera.|المنطقة برميل بارود.
+positivismo|وضعية (فلسفة)|Comte fondò il positivismo.|كونت أسس الوضعية.
+predizione|تنبؤ|La predizione si è avverata.|النبوءة اتحققت.
+pregiudiziale|مسألة أولية (قانون)|È una questione pregiudiziale.|مسألة أولية.
+prerequisito|شرط مسبق|È un prerequisito del corso.|شرط مسبق للكورس.
+quadrimestre|نص سنة دراسية|Inizia il secondo quadrimestre.|بدأ الترم التاني.
+reinventare|يعيد اختراع|Si deve reinventare.|لازم يعيد اختراع نفسه.
+rettorato|مبنى رئاسة الجامعة|L'ufficio è in rettorato.|المكتب في رئاسة الجامعة.
+riassuntivo|تلخيصي|È uno schema riassuntivo.|جدول ملخّص.
+ricettario|كتاب وصفات|È il ricettario della nonna.|كتاب وصفات جدتي.
+riserbare|يخبّي (مستقبل)|Cosa ci può riserbare il futuro?|المستقبل مخبيلنا إيه؟
+saldatore|لحّام|Fa il saldatore in cantiere.|بيشتغل لحّام.
+scagionare|يثبت براءة|Il video lo può scagionare.|الفيديو ممكن يبرّئه.
+schiettezza|صراحة|Apprezzo la tua schiettezza.|بقدّر صراحتك.
+secondogenito|الابن التاني|È il mio secondogenito.|ابني التاني.
+sfilza|سلسلة طويلة|Ha detto una sfilza di bugie.|قال سلسلة كدب.
+somatico|جسدي / ملمحي|È un tratto somatico.|ملمح جسدي.
+soppiantare|يحل محل|Il digitale può soppiantare la carta.|الديجيتال ممكن يحل محل الورق.
+sopraffazione|قهر|È una sopraffazione.|ده قهر.
+squadriglia|سرب طيارات|È una squadriglia di caccia.|سرب مقاتلات.
+stenosi|ضيق (شريان)|Ha una stenosi aortica.|عنده ضيق في الأبهر.
+stradella|سكة صغيرة|La stradella è sterrata.|السكة ترابية.
+talebano|طالباني|È un capo talebano.|قائد من طالبان.
+tendopoli|مدينة خيام|Vivono in una tendopoli.|عايشين في مدينة خيام.
+tipicità|خصوصية محلية|È la tipicità del prodotto.|خصوصية المنتج.
+trottare|يهرول (حصان)|Il cavallo inizia a trottare.|الحصان بدأ يهرول.
+universalità|عمومية|È l'universalità dei diritti.|عالمية الحقوق.
+veliero|سفينة شراعية|È un antico veliero.|سفينة شراعية قديمة.
+viltà|جبن وخسة|È un atto di viltà.|عمل خسيس.
+visone|منك (فرو)|Ha una pelliccia di visone.|عندها فرو منك.
+accumulatore|مركم / مكتنز|È un accumulatore di calore.|خزان حرارة.
+affondo|هجمة / طعنة|Fa un affondo contro il governo.|بيهاجم الحكومة.
+alato|مجنّح|È un leone alato.|أسد مجنّح.
+antirazzista|ضد العنصرية|È un corteo antirazzista.|مسيرة ضد العنصرية.
+architettare|يدبّر خطة|Seppe architettare un piano.|عرف يدبّر خطة.
+armonizzare|ينسّق|Vogliono armonizzare le leggi.|عايزين ينسّقوا القوانين.
+arrugginire|يصدّي|L'umidità fa arrugginire il ferro.|الرطوبة بتصدّي الحديد.
+assaltare|يهجم على|Vollero assaltare la banca.|حبوا يهجموا على البنك.
+assonanza|سجع حروف متحركة|C'è assonanza tra i versi.|فيه سجع بين الأبيات.
+aureola|هالة قديس|L'angelo ha l'aureola.|الملاك عليه هالة.
+avvocatessa|محامية|È un'avvocatessa di Milano.|محامية من ميلانو.
+bretone|من بريتاني|È un pescatore bretone.|صياد من بريتاني.
+campionario|كتالوج عينات|Ecco il campionario dei tessuti.|اتفضل عينات القماش.
+caposquadra|رئيس فرقة عمل|Il caposquadra dà gli ordini.|رئيس الفرقة بيدي الأوامر.
+cartaginese|قرطاجي|Annibale era cartaginese.|هانيبال كان قرطاجي.
+caucasico|قوقازي|È un uomo caucasico.|راجل قوقازي.
+commercialmente|تجاريًا|È commercialmente un successo.|تجاريًا نجاح.
+confusionale|(stato) هذياني|È in stato confusionale.|في حالة تشوش.
+contralto|كونترالتو (صوت)|È un contralto famoso.|كونترالتو مشهورة.
+contrariare|يضايق بالمخالفة|Non lo voglio contrariare.|مش عايز أضايقه.
+corista|مغني كورال|Fa la corista in tour.|بتغني كورال في الجولة.
+criptare|يشفّر|Devo criptare i dati.|لازم أشفّر البيانات.
+derma|أدمة|Il derma è sotto l'epidermide.|الأدمة تحت البشرة.
+divisibile|يقبل القسمة|Il sei è divisibile per tre.|الستة بتقبل القسمة على تلاتة.
+duttile|مرن ومطاوع|Il rame è duttile.|النحاس مطاوع.
+ebete|أبله|Ha un sorriso ebete.|ابتسامته بلها.
+empatico|متعاطف|È un medico empatico.|دكتور متعاطف.
+emulsione|مستحلب|La maionese è un'emulsione.|المايونيز مستحلب.
+esofago|مريء|Il cibo passa nell'esofago.|الأكل بيعدّي في المريء.
+feconda|خصبة|È una terra feconda.|أرض خصبة.
+fendere|يشق|La nave sembra fendere le onde.|السفينة بتشق الموج.
+fissaggio|تثبيت|È una vite di fissaggio.|مسمار تثبيت.
+fodera|بطانة / كيس|La fodera è di seta.|البطانة حرير.
+formaldeide|فورمالدهيد|La formaldeide è tossica.|الفورمالدهيد سام.
+genitivo|حالة إضافة (نحو)|È un genitivo latino.|مضاف إليه لاتيني.
+gravoso|مرهق (التزام)|È un compito gravoso.|مهمة مرهقة.
+gremire|يملا (جمهور)|I tifosi vengono a gremire lo stadio.|المشجعين بيملوا الاستاد.
+illustrativo|توضيحي|Leggi il foglio illustrativo.|اقرا النشرة.
+imperversare|يعيث (وبا/موضة)|La peste tornò a imperversare.|الطاعون رجع ينتشر.
+inasprire|يشدّد|Vogliono inasprire le pene.|عايزين يشدّدوا العقوبات.
+inciucio|صفقة سياسية مشبوهة|È un inciucio tra i partiti.|طبخة بين الأحزاب.
+inciviltà|عدم تحضّر|È un gesto di inciviltà.|تصرف مش متحضّر.
+incombenza|مهمة ثقيلة|Ho un'incombenza noiosa.|عندي مهمة مملة.
+incriminato|موضع الاتهام|È il video incriminato.|ده الفيديو محل الاتهام.
+indissolubile|لا ينفصم|È un legame indissolubile.|رابطة لا تنفصم.
+ineluttabile|محتوم|È un destino ineluttabile.|مصير محتوم.
+inesistenza|عدم وجود|È l'inesistenza delle prove.|عدم وجود أدلة.
+infestazione|غزو حشرات|È un'infestazione di topi.|غزو فيران.
+ipnotico|منوّم مغناطيسيًا|Ha uno sguardo ipnotico.|نظرته بتنوّم.
+istmo|برزخ|È l'istmo di Corinto.|برزخ كورنث.
+linfatico|لمفاوي|È il sistema linfatico.|الجهاز اللمفاوي.
+maleficio|عمل سحر|La strega fa un maleficio.|الساحرة بتعمل عمل.
+metallurgia|علم المعادن الصناعي|È un esperto di metallurgia.|خبير معادن.
+musicalità|موسيقية|Amo la musicalità dell'italiano.|بحب موسيقية الإيطالي.
+onorifico|شرفي|È un titolo onorifico.|لقب شرفي.
+oscuramento|تعتيم|È l'oscuramento del sito.|حجب الموقع.
+otturatore|غالق الكاميرا|L'otturatore si apre e si chiude.|الغالق بيفتح ويقفل.
+palesare|يُظهر|Non vuole palesare i dubbi.|مش عايز يبيّن شكوكه.
+parentale|خاص بالوالدين|È un congedo parentale.|إجازة رعاية طفل.
+picchettare|يعمل وقفة إضراب|Vogliono picchettare la fabbrica.|عايزين يعملوا وقفة قدام المصنع.
+pomo|تفاحة (قديم) / مقبض|È il pomo della discordia.|سبب الخلاف.
+professare|يعتنق علنًا|Può professare la sua fede.|يقدر يمارس دينه.
+profilattico|واقٍ ذكري|Usa il profilattico.|استخدم واقي.
+pulitura|تنضيف|È la pulitura dell'affresco.|تنضيف الفريسكو.
+puritano|متزمّت|È un ambiente puritano.|وسط متزمّت.
+restauratore|مرمم|Il restauratore pulisce il quadro.|المرمم بينضّف اللوحة.
+retrovisore|(specchietto) رؤية خلفية|Guarda lo specchietto retrovisore.|بص في المراية.
+riabilitare|يؤهّل / يرد الاعتبار|Vogliono riabilitare il poeta.|عايزين يردوا اعتبار الشاعر.
+riallacciare|يستأنف علاقة|Voglio riallacciare i rapporti.|عايز أرجّع العلاقات.
+riequilibrio|إعادة توازن|Serve un riequilibrio dei conti.|لازم توازن للحسابات.
+ripescare|يطلّع من الماضي|Vuole ripescare una vecchia idea.|عايز يرجّع فكرة قديمة.
+rupestre|صخري (فن)|È una chiesa rupestre.|كنيسة محفورة في الصخر.
+sanatorio|مصحة صدر|Era ricoverato in sanatorio.|كان في مصحة.
+scopritore|مكتشف|È lo scopritore della tomba.|مكتشف المقبرة.
+scriba|كاتب قديم|È la statua dello scriba egizio.|تمثال الكاتب المصري.
+soppiatto|(di soppiatto) خلسة|È entrato di soppiatto.|دخل خلسة.
+sperimentalmente|تجريبيًا|È provato sperimentalmente.|متثبت بالتجربة.
+stazionario|مستقر|Il malato è stazionario.|حالة المريض مستقرة.
+stereotipato|نمطي|È un personaggio stereotipato.|شخصية نمطية.
+strenuo|مستميت|È uno strenuo difensore.|مدافع مستميت.
+tendenziale|ميّال / متوقع|È il tasso tendenziale.|المعدل السنوي المتوقع.
+teorizzare|ينظّر|Ama teorizzare su tutto.|بيحب ينظّر في كل حاجة.
+transetto|جناح عرضي بالكنيسة|L'altare è nel transetto.|المدبح في الجناح.
+unzione|مسحة|È l'unzione degli infermi.|مسحة المرضى.
+agguerrito|شرس في المنافسة|È un rivale agguerrito.|منافس شرس.
+ammissibilità|جواز القبول|Si discute l'ammissibilità della prova.|بيناقشوا قبول الدليل.
+anticlericale|ضد الكنيسة|È un giornale anticlericale.|جريدة ضد رجال الدين.
+antisommossa|مكافحة شغب|È la polizia antisommossa.|شرطة مكافحة الشغب.
+apostolato|رسولية|È un'opera di apostolato.|عمل رسولي.
+approntare|يجهّز بسرعة|Devono approntare i soccorsi.|لازم يجهّزوا الإغاثة.
+arcidiacono|رئيس شمامسة|È l'arcidiacono del duomo.|رئيس شمامسة الكاتدرائية.
+atrofia|ضمور|È un'atrofia muscolare.|ضمور عضلي.
+balenare|يلمع (فكرة)|Mi vidi balenare un'idea.|جاتلي فكرة فجأة.
+cardinalizio|كرديناليّ|È il collegio cardinalizio.|مجمع الكرادلة.
+cazzuto|جامد (لفظ نابي)|È un tipo cazzuto.|واد جامد.
+concepibile|يمكن تصوره|Non è concepibile.|مش معقول.
+contraccolpo|ارتداد|È un contraccolpo economico.|أثر اقتصادي مرتد.
+cortigiano|رجل بلاط|«Il Cortigiano» è di Castiglione.|«رجل البلاط» لكاستيليوني.
+decodificare|يفك شفرة|Devo decodificare il messaggio.|لازم أفك شفرة الرسالة.
+detrarre|يخصم|Puoi detrarre le spese mediche.|تقدر تخصم مصاريف العلاج.
+dilettantistico|هواة|È un torneo dilettantistico.|دورة هواة.
+dismesso|خارج الخدمة|È un ospedale dismesso.|مستشفى مقفول.
+dissonanza|تنافر|È dissonanza cognitiva.|تنافر معرفي.
+egemone|مهيمن|È una potenza egemone.|قوة مهيمنة.
+emendare|يعدّل قانون|Vogliono emendare la legge.|عايزين يعدّلوا القانون.
+ermetico|محكم / غامض|È un poeta ermetico.|شاعر غامض.
+esplicare|يشرح / يؤدي|Può esplicare le sue funzioni.|يقدر يؤدي مهامه.
+etnografico|إثنوغرافي|È un museo etnografico.|متحف إثنوغرافي.
+festone|زينة معلّقة|Appendi il festone.|علّق الزينة.
+filigrana|علامة مائية / شغل سلك|La banconota ha la filigrana.|الورقة فيها علامة مائية.
+funzionalmente|وظيفيًا|È funzionalmente uguale.|وظيفيًا زي بعض.
+idrografico|مائي (حوض)|È un bacino idrografico.|حوض نهري.
+imparentare|(imparentarsi) يصاهر|Si vogliono imparentare con noi.|عايزين يناسبونا.
+impavido|لا يهاب|È un cavaliere impavido.|فارس مايخافش.
+inorridire|يفزع|La scena mi fece inorridire.|المشهد فزّعني.
+inspirare|يشهق|Devi inspirare piano.|لازم تاخد نفس براحة.
+ironizzare|يتهكم|Non ironizzare su questo.|ماتتريقش على ده.
+islamismo|إسلاموية|Studia l'islamismo politico.|بيدرس الإسلام السياسي.
+libertino|متحرر أخلاقيًا|Era un libertino.|كان ماجن.
+litoraneo|ساحلي|È un sentiero litoraneo.|طريق ساحلي.
+malavoglia|(di) بلا رغبة|Lavora di malavoglia.|بيشتغل من غير نفس.
+manovale|عامل بنا|Fa il manovale.|بيشتغل عامل بنا.
+mediatrice|وسيطة|È la mediatrice del conflitto.|وسيطة النزاع.
+microscopico|مجهري|È un insetto microscopico.|حشرة مجهرية.
+militarizzazione|عسكرة|È la militarizzazione del confine.|عسكرة الحدود.
+mocassino|موكاسان|Porta un mocassino di pelle.|لابس موكاسان جلد.
+natante|مركب (رسمي)|Il natante è affondato.|المركب غرق.
+paglierino|أصفر قشّي|È un vino giallo paglierino.|نبيت أصفر فاتح.
+panfilo|يخت|Ha un panfilo a Monaco.|عنده يخت في موناكو.
+polistirolo|فوم|L'imballaggio è di polistirolo.|التغليف فوم.
+predestinare|يقدّر مسبقًا|Dio può predestinare gli uomini.|ربنا ممكن يقدّر مصير البشر.
+prepotentemente|بقوة|Torna prepotentemente di moda.|بيرجع للموضة بقوة.
+prodezza|عمل بطولي|È la prodezza di un campione.|بطولة نجم.
+profondere|يبذل بسخاء|Deve profondere ogni energia.|لازم يبذل كل طاقته.
+puntualizzare|يوضّح بدقة|Vorrei puntualizzare una cosa.|عايز أوضّح حاجة.
+ravvedimento|توبة / تسوية ضريبية|È un ravvedimento sincero.|توبة صادقة.
+reintrodurre|يعيد إدخال|Vogliono reintrodurre la leva.|عايزين يرجّعوا التجنيد.
+reiterazione|تكرار (جريمة)|C'è rischio di reiterazione.|فيه خطر تكرار.
+resettare|يعمل ريست|Devo resettare il telefono.|لازم أعمل ريست للموبايل.
+retata|حملة مداهمة|La polizia ha fatto una retata.|الشرطة عملت حملة.
+revisionare|يراجع / يعمل صيانة|Devo revisionare l'auto.|لازم أعمل فحص للعربية.
+rilevabile|قابل للرصد|È un segnale rilevabile.|إشارة ممكن تترصد.
+riverberare|ينعكس صداه|La luce sembra riverberare sull'acqua.|النور بينعكس على المية.
+rudimento|مبدأ أولي|Conosco ogni rudimento del mestiere.|عارف كل مبادئ الصنعة.
+sacrale|مقدّس / عجزي|È un rito sacrale.|طقس مقدّس.
+semicircolare|نص دايري|È un arco semicircolare.|قوس نص دايري.
+sfacelo|انهيار تام|È uno sfacelo.|ده انهيار.
+slittare|يتأجل / يتزحلق|L'incontro può slittare a lunedì.|الاجتماع ممكن يتأجل للاتنين.
+sottoinsieme|مجموعة جزئية|È un sottoinsieme dei numeri.|مجموعة جزئية من الأعداد.
+spallina|كتافة / حمّالة|La spallina del vestito è rotta.|حمّالة الفستان اتقطعت.
+spauracchio|بعبع|È lo spauracchio dei bambini.|بعبع العيال.
+spellare|يسلخ|Il sole mi fa spellare.|الشمس بتقشّر جلدي.
+sporgenza|بروز|Ho sbattuto contro una sporgenza.|خبطت في بروز.
+sposalizio|عُرس|È lo sposalizio della Vergine.|عُرس العذراء.
+stagnolo|(carta) ورق فويل|Lo stagnolo avvolge il cioccolatino.|الفويل لافف الشوكولاتة.
+standardizzare|يوحّد معايير|Vogliono standardizzare i test.|عايزين يوحّدوا الاختبارات.
+trilione|تريليون|È un trilione di dollari.|تريليون دولار.
+usurpare|يغتصب سلطة|Volle usurpare il trono.|حب يغتصب العرش.
+valeriana|فاليريان|Bevo una tisana alla valeriana.|بشرب مغلي فاليريان.
+vanitoso|مغرور بشكله|È un uomo vanitoso.|راجل مغرور بشكله.
+ventilato|مهوّى|Cuoci in forno ventilato.|سوّي في فرن بمروحة.
+virtualizzazione|محاكاة افتراضية|È un software di virtualizzazione.|برنامج محاكاة.
+addolcire|يحلّي / يلطّف|Prova ad addolcire i toni.|حاول تلطّف النبرة.
+addotto|مقدَّم (سبب)|Il motivo addotto è falso.|السبب اللي اتقال كدب.
+affluire|يتدفق|La gente inizia ad affluire.|الناس بدأت تتوافد.
+appostare|(appostarsi) يكمن|Si vuole appostare dietro l'albero.|عايز يستخبى ورا الشجرة.
+arguzia|ظرف وذكاء|Risponde con arguzia.|بيرد بظرف.
+aspergere|يرش مية مقدسة|Il prete va ad aspergere la folla.|القسيس بيرش الناس.
+bicipite|عضلة باي|Mostra il bicipite.|بيوري البايسبس.
+biomedico|طبي حيوي|È un ingegnere biomedico.|مهندس طبي.
+bonario|سمح|Ha un tono bonario.|نبرته سمحة.
+canzonetta|أغنية خفيفة|È una canzonetta d'amore.|أغنية حب خفيفة.
+caseario|خاص بالجبن|È un prodotto caseario.|منتج ألبان.
+catenaccio|ترباس / لعب دفاعي|La squadra fa catenaccio.|الفريق بيلعب دفاع.
+cavernicolo|رجل كهف|Mangi come un cavernicolo!|بتاكل زي رجل الكهف!
+cavillare|يماحك|Smetti di cavillare.|بطّل تتلكك.
+centralismo|مركزية|È il centralismo francese.|المركزية الفرنسية.
+ciclope|سيكلوب|Il ciclope ha un occhio solo.|السيكلوب بعين واحدة.
+circoncidere|يختن|Devono circoncidere il bimbo.|لازم يختنوا الطفل.
+compiacimento|رضا عن النفس|Sorride con compiacimento.|بيبتسم برضا.
+comproprietà|ملكية مشتركة|La casa è in comproprietà.|البيت ملك مشترك.
+configurabile|قابل للضبط|È un menu configurabile.|قايمة ممكن تتظبط.
+considerabile|يمكن اعتباره|È considerabile un successo.|ممكن نعتبره نجاح.
+costellare|يرصّع|Le stelle tornano a costellare il cielo.|النجوم بترصّع السما.
+cunicolo|سرداب|Scappano per un cunicolo.|بيهربوا من سرداب.
+derogare|يستثني من قاعدة|Non si può derogare alla legge.|ماينفعش استثناء من القانون.
+destabilizzazione|زعزعة استقرار|È un piano di destabilizzazione.|خطة زعزعة.
+devolvere|يتبرع بـ|Vuole devolvere il premio.|عايز يتبرع بالجايزة.
+divisore|قاسم (رياضة)|Tre è un divisore di nove.|تلاتة قاسم لتسعة.
+dualità|ازدواجية|È la dualità dell'uomo.|ازدواجية الإنسان.
+esentare|يعفي|Lo possono esentare dalle tasse.|ممكن يعفوه من الضرايب.
+fideiussione|كفالة مالية|La banca chiede una fideiussione.|البنك طالب كفالة.
+fluentemente|بطلاقة|Parla fluentemente l'italiano.|بيتكلم إيطالي بطلاقة.
+fondoschiena|المؤخرة|È caduto sul fondoschiena.|وقع على مؤخرته.
+fratto|على (كسر)|Uno fratto due fa zero virgola cinque.|واحد على اتنين نص.
+fuliggine|سناج|Il camino è pieno di fuliggine.|المدخنة مليانة سناج.
+furtivo|مختلس (نظرة)|È uno sguardo furtivo.|نظرة مختلسة.
+garantista|مؤيد ضمانات المتهم|È un giurista garantista.|قانوني بيدافع عن الضمانات.
+godibile|ممتع|È un film godibile.|فيلم ممتع.
+guardiamarina|ملازم بحري|È guardiamarina sulla nave.|ملازم على السفينة.
+imprevedibilità|عدم القدرة على التوقع|Amo l'imprevedibilità del calcio.|بحب مفاجآت الكورة.
+infinitesimale|متناهي الصغر|È una quantità infinitesimale.|كمية متناهية الصغر.
+intricato|متشابك|È un caso intricato.|قضية متشابكة.
+jugoslavo|يوغوسلافي|Era un regista jugoslavo.|كان مخرج يوغوسلافي.
+leggibilità|سهولة القراءة|Migliora la leggibilità.|حسّن سهولة القراءة.
+malcostume|فساد عام|È un diffuso malcostume.|فساد منتشر.
+maori|ماوري|È una danza maori.|رقصة ماوري.
+marginalità|هامشية|Vive in marginalità.|عايش على الهامش.
+mascolinità|رجولة|È un simbolo di mascolinità.|رمز رجولة.
+mazzetto|حزمة صغيرة|È un mazzetto di viole.|حزمة بنفسج.
+medicazione|غيار جرح|Cambio la medicazione.|بغيّر على الجرح.
+metrò|مترو (باريس)|Prendo il metrò a Parigi.|باخد المترو في باريس.
+mietere|يحصد|Vanno a mietere il grano.|بيحصدوا القمح.
+movenza|حركة رشيقة|Ha una movenza elegante.|حركته شيك.
+naturalizzazione|تجنّس|Chiede la naturalizzazione.|بيطلب الجنسية.
+naufragare|يغرق / يفشل|Il progetto sta per naufragare.|المشروع هيفشل.
+nitrico|نيتريك|È acido nitrico.|حمض نيتريك.
+orchestrale|أوركسترالي|È un brano orchestrale.|مقطوعة أوركسترا.
+persecutore|مضطهِد|È il suo persecutore.|ده اللي بيضطهده.
+pressappoco|تقريبًا|È pressappoco uguale.|تقريبًا زيه.
+proibitivo|باهظ|È un prezzo proibitivo.|سعر نار.
+pronipote|ابن حفيد|È nato il primo pronipote.|اتولد أول ابن حفيد.
+protone|بروتون|Il protone ha carica positiva.|البروتون شحنته موجبة.
+ragguardevole|معتبر|È una somma ragguardevole.|مبلغ معتبر.
+raptus|نوبة جنون|È stato un raptus di follia.|نوبة جنون.
+riequilibrare|يعيد توازن|Vogliono riequilibrare i poteri.|عايزين يوازنوا السلطات.
+rinominato|اتغيّر اسمه|È un file rinominato.|ملف اتغيّر اسمه.
+ristagnare|يركد|L'economia continua a ristagnare.|الاقتصاد لسه راكد.
+rottamare|يخرّد|Devo rottamare l'auto.|لازم أخرّد العربية.
+satanismo|عبادة الشيطان|È un caso di satanismo.|قضية عبادة شيطان.
+sbavare|يريّل|Il cane non smette di sbavare.|الكلب مش مبطّل يريّل.
+scollegato|مفصول|Il cavo è scollegato.|السلك مفصول.
+scomposto|غير منضبط|È un gesto scomposto.|حركة مش منضبطة.
+scremare|ينزع قشطة / يصفّي|Devo scremare la lista.|لازم أصفّي القايمة.
+sfocare|يغبّش|Puoi sfocare lo sfondo.|تقدر تغبّش الخلفية.
+skinhead|سكينهيد|Uno skinhead lo ha aggredito.|سكينهيد اعتدى عليه.
+sovrapprezzo|سعر زيادة|Pago un sovrapprezzo.|بدفع زيادة.
+squartatore|سفّاح|È Jack lo Squartatore.|جاك السفّاح.
+subalterno|مرؤوس|È un ruolo subalterno.|دور تابع.
+supplire|يعوّض نقص|Deve supplire alla mancanza.|لازم يعوّض النقص.
+sussidiarietà|مبدأ التفريع|È il principio di sussidiarietà.|مبدأ التفريع الأوروبي.
+tamponare|يخبط من ورا / يسد جرح|Attento a non tamponare!|خد بالك ماتخبطش اللي قدامك!
+tassinaro|سوّاق تاكسي (روما)|Fa il tassinaro a Roma.|سواق تاكسي في روما.
+tesoretto|فايض مالي صغير|Il governo ha un tesoretto.|الحكومة عندها فايض.
+tirapiedi|تابع ذليل|È il tirapiedi del capo.|دلدول المدير.
+tramontana|ريح شمال|Soffia la tramontana.|بتهب ريح الشمال.
+transistor|ترانزستور|Il transistor è minuscolo.|الترانزستور صغنون.
+trifase|تلاتة فاز|È un motore trifase.|موتور تلاتة فاز.
+validamente|بشكل صحيح|È validamente firmato.|متوقّع صح.
+vate|شاعر نبي|D'Annunzio era il Vate.|دانونزيو كان «الشاعر النبي».
+agopuntura|إبر صينية|Provo l'agopuntura.|بجرّب الإبر الصينية.
+apostasia|ردّة|È accusato di apostasia.|متهم بالردة.
+approssimare|يقرّب رقم|Devi approssimare il risultato.|لازم تقرّب الناتج.
+araldico|خاص بالشعارات|È uno stemma araldico.|شعار نبالة.
+arguto|ظريف ذكي|È un commento arguto.|تعليق ذكي.
+armeria|مخزن سلاح|Visitiamo l'armeria del castello.|بنزور مخزن سلاح القلعة.
+assembramento|تجمهر|È vietato l'assembramento.|التجمهر ممنوع.
+attuabile|قابل للتنفيذ|È un piano attuabile.|خطة تتنفذ.
+avvolgente|يحتضن / محيط|È un suono avvolgente.|صوت محيطي.
+bazooka|بازوكا|Spara col bazooka.|بيضرب بازوكا.
+betulla|بتولا|La betulla ha la corteccia bianca.|البتولا لحاها أبيض.
+bigottismo|تزمّت ديني|È puro bigottismo.|ده تزمّت.
+capeggiare|يتزعّم|Vuole capeggiare la rivolta.|عايز يتزعّم التمرد.
+carmelitano|كرملي (راهب)|È un frate carmelitano.|راهب كرملي.
+caseificio|معمل جبن|Il caseificio produce mozzarella.|المعمل بينتج موتزاريلا.
+cicoria|شيكوريا|La cicoria è amara.|الشيكوريا مُرّة.
+cloroformio|كلوروفورم|Lo addormentò col cloroformio.|نيّمه بالكلوروفورم.
+combattuto|متنازع عليه / متردد|È un match combattuto.|ماتش ساخن.
+coroncina|تاج صغير|Ha una coroncina di fiori.|لابسة تاج ورد.
+cotanto|بهذا القدر (أدبي)|Merita cotanto onore.|يستحق كل الشرف ده.
+cupidigia|جشع|La cupidigia rovina gli uomini.|الجشع بيدمّر الناس.
+deformità|تشوّه|Ha una deformità alla mano.|عنده تشوّه في إيده.
+difformità|اختلاف عن الأصل|C'è una difformità nel progetto.|فيه اختلاف في المشروع.
+disinnescare|يبطل مفعول|Devono disinnescare la bomba.|لازم يبطلوا مفعول القنبلة.
+disinteressato|بلا مصلحة|È un aiuto disinteressato.|مساعدة لوجه الله.
+dissidio|خلاف|C'è un dissidio tra fratelli.|فيه خلاف بين الإخوات.
+distanziare|يباعد|Devi distanziare i banchi.|لازم تباعد التخت.
+eccedente|زايد|È il peso eccedente.|الوزن الزيادة.
+ematico|دموي (طب)|È un prelievo ematico.|سحب دم.
+epidermide|بشرة|L'epidermide è lo strato esterno.|البشرة هي الطبقة الخارجية.
+esorcizzare|يطرد الشيطان|Vuole esorcizzare la paura.|عايز يطرد الخوف.
+fecondare|يلقّح|Le api vanno a fecondare i fiori.|النحل بيلقّح الورد.
+fiatare|ينطق بكلمة|Non osa fiatare.|مش قادر يفتح بقه.
+fio|(pagare il fio) تمن الذنب|Deve pagare il fio.|لازم يدفع التمن.
+glauco|أزرق مخضر|Ha un occhio glauco.|عينه زرقا مخضرّة.
+inculcare|يغرس فكرة|Vogliono inculcare la paura.|عايزين يزرعوا الخوف.
+indistinguibile|لا يمكن تمييزه|La copia è indistinguibile.|النسخة ماتتميزش.
+intangibile|غير ملموس|È un bene intangibile.|أصل غير ملموس.
+interventista|مؤيد للتدخل|È uno Stato interventista.|دولة بتتدخل.
+iosa|(a iosa) بالكوم|Ci sono idee a iosa.|فيه أفكار بالكوم.
+lasciapassare|تصريح مرور|Serve un lasciapassare.|لازم تصريح مرور.
+libbra|رطل|È una libbra di carne.|رطل لحمة.
+lituano|ليتواني|È un cestista lituano.|لاعب سلة ليتواني.
+malevolo|حقود|È un commento malevolo.|تعليق حقود.
+memore|متذكر|È memore del passato.|فاكر الماضي.
+miocardio|عضلة القلب|È un infarto del miocardio.|جلطة في عضلة القلب.
+mortificare|يهين / يكسر الخاطر|Non lo voglio mortificare.|مش عايز أكسر خاطره.
+paleontologia|علم الحفريات|Studia paleontologia.|بيدرس حفريات.
+patrio|وطني|È il suolo patrio.|أرض الوطن.
+pelvico|حوضي|È il pavimento pelvico.|عضلات الحوض.
+penalista|محامي جنائي|È un noto penalista.|محامي جنائي معروف.
+perdurare|يستمر|La crisi può perdurare.|الأزمة ممكن تستمر.
+plasticità|لدونة|È la plasticità del cervello.|مرونة المخ.
+pogrom|مذبحة يهود|Fu un pogrom terribile.|كانت مذبحة فظيعة.
+portaoggetti|درج العربية|È nel vano portaoggetti.|في درج العربية.
+pretura|محكمة جزئية قديمة|Andò in pretura.|راح المحكمة الجزئية.
+prevedibilità|إمكانية التوقع|Mi annoia la sua prevedibilità.|بيزهّقني إنه متوقّع.
+punibilità|استحقاق العقاب|È l'età di punibilità.|سن المسؤولية الجنائية.
+putrefazione|تعفّن|Il corpo è in putrefazione.|الجثة بتتعفّن.
+quantificabile|يمكن قياسه|Il danno non è quantificabile.|الضرر مايتقاسش.
+raggirare|يحتال على|Vogliono raggirare gli anziani.|عايزين ينصبوا على العواجيز.
+recital|حفلة فردية|È un recital di poesie.|أمسية شعر.
+ricostituire|يعيد تكوين|Vogliono ricostituire il gruppo.|عايزين يرجّعوا الفرقة.
+ripiegamento|انسحاب|È un ripiegamento tattico.|انسحاب تكتيكي.
+rivitalizzare|يُحيي من جديد|Vogliono rivitalizzare il centro.|عايزين يُحيوا وسط البلد.
+rivoltella|مسدس|Impugna la rivoltella.|ماسك المسدس.
+scannare|يدبح|Si vogliono scannare.|عايزين يدبحوا بعض.
+scaramuccia|مناوشة|È stata solo una scaramuccia.|كانت مناوشة بس.
+scialuppa|قارب نجاة|Salgono sulla scialuppa.|بيركبوا قارب النجاة.
+sonaglio|جلجل|È un serpente a sonaglio.|أفعى الجرس.
+sportività|روح رياضية|Ha perso con sportività.|خسر بروح رياضية.
+squadrista|عضو عصابات فاشية|Era uno squadrista fascista.|كان من العصابات الفاشية.
+testuggine|سلحفاة برية|La testuggine è lenta.|السلحفاة بطيئة.
+tiritera|كلام مكرر ممل|È la solita tiritera.|نفس الأسطوانة.
+tirolese|تيرولي|È un cappello tirolese.|برنيطة تيرولية.
+tonsilla|لوزة|La tonsilla è gonfia.|اللوزة وارمة.
+topa|فارة / (لفظ نابي)|La topa ha fatto i piccoli.|الفارة خلّفت.
+travasare|ينقل سائل|Devo travasare il vino.|لازم أنقل النبيت.
+vasellame|أطباق وأواني|È vasellame antico.|أواني قديمة.
+vellutato|مخملي|È un vino vellutato.|نبيت ناعم.
+vescovado|مقر الأسقف|Il vescovado è in centro.|مقر الأسقف في وسط البلد.
+zizzania|فتنة|Semina zizzania.|بيزرع فتنة.
+addossare|يحمّل (ذنب)|Mi vogliono addossare la colpa.|عايزين يلبّسوني الذنب.
+amicone|صاحب حميم|È un amicone di tutti.|صاحب الكل.
+ammutinamento|تمرّد بحري|È un ammutinamento.|ده تمرّد.
+anticonformista|متمرد على السائد|È un artista anticonformista.|فنان متمرد.
+aritmia|اضطراب ضربات القلب|Soffre di aritmia.|عنده ضربات قلب مش منتظمة.
+arnia|خلية نحل|L'arnia è piena di miele.|الخلية مليانة عسل.
+atteggiare|(atteggiarsi) يتصنّع|Si vuole atteggiare a esperto.|عايز يعمل فيها خبير.
+autoreferenziale|متمركز حول ذاته|È un discorso autoreferenziale.|كلام عن نفسه.
+avvalorare|يدعّم (فرضية)|Può avvalorare la tesi.|ممكن يدعّم الفرضية.
+balordo|أهبل / بلطجي|È un piano balordo.|خطة هبلة.
+biomassa|كتلة حيوية|È una centrale a biomassa.|محطة كتلة حيوية.
+bracciolo|مسند دراع / عوامة دراع|Il bracciolo è rotto.|مسند الدراع مكسور.
+bypassare|يتخطى|Vogliono bypassare le regole.|عايزين يتخطوا القواعد.
+cacciatorpediniere|مدمّرة|È un cacciatorpediniere inglese.|مدمّرة إنجليزية.
+cameratismo|روح زمالة|C'è cameratismo in squadra.|فيه زمالة في الفريق.
+capretto|جدي|A Pasqua si mangia il capretto.|في عيد القيامة بياكلوا جدي.
+carnet|دفتر تذاكر|Compro un carnet di biglietti.|بشتري دفتر تذاكر.
+celerità|سرعة (رسمي)|Grazie per la celerità.|شكرًا على السرعة.
+chiosare|يعلّق على نص|Ama chiosare ogni frase.|بيحب يعلّق على كل جملة.
+cicca|عقب سيجارة / لبانة|C'è una cicca per terra.|فيه عقب سيجارة على الأرض.
+compiacenza|مجاملة|Sorride per compiacenza.|بيبتسم مجاملة.
+compostezza|رصانة|Ha mantenuto la compostezza.|حافظ على رصانته.
+comunanza|اشتراك (مصالح)|È una comunanza di interessi.|مصالح مشتركة.
+contestatore|معترض|Un contestatore interrompe il comizio.|معترض بيقاطع المؤتمر.
+cosacco|قوزاقي|È un cavaliere cosacco.|فارس قوزاقي.
+creditizio|ائتماني|È il sistema creditizio.|النظام الائتماني.
+danzatrice|راقصة|È una danzatrice classica.|راقصة كلاسيك.
+decompressione|تخفيف ضغط|È una camera di decompressione.|غرفة تخفيف ضغط.
+distillato|مقطّر|È un distillato di vino.|مقطّر من النبيت.
+epilettico|مصاب بالصرع|Ha avuto un attacco epilettico.|جاتله نوبة صرع.
+esimere|يعفي من واجب|Non mi posso esimere.|مش قادر أتهرّب.
+firmamento|قبة السما|Le stelle sono nel firmamento.|النجوم في السما.
+foderare|يبطّن|Devo foderare il cuscino.|لازم أبطّن المخدة.
+gerarca|قائد فاشي/نازي|Era un gerarca fascista.|كان قائد فاشي.
+giurisprudenziale|قضائي (سوابق)|È un orientamento giurisprudenziale.|اتجاه قضائي.
+idillio|قصة حب هادية|È finito l'idillio.|شهر العسل خلص.
+impallidire|يشحب|La notizia lo fa impallidire.|الخبر بيصفّر وشه.
+imperterrito|لا يتأثر|Continua imperterrito.|بيكمّل ولا همّه.
+inagibile|غير صالح للاستخدام|La scuola è inagibile.|المدرسة مش صالحة.
+ingraziare|(ingraziarsi) يتقرّب لـ|Si vuole ingraziare il capo.|عايز يتقرّب من المدير.
+intestatario|صاحب (حساب/عقد)|Chi è l'intestatario del conto?|مين صاحب الحساب؟
+invettiva|هجاء لاذع|È un'invettiva contro il re.|هجاء للملك.
+kitsch|مبتذل الذوق|È un mobile kitsch.|أثاث ذوقه وحش.
+libidine|شهوة|Che libidine!|إيه المتعة دي!
+linguetta|لسان (علبة/جزمة)|Tira la linguetta.|شد اللسان.
+lozione|لوسيون|È una lozione per capelli.|لوسيون للشعر.
+luminaria|زينة نور|La luminaria illumina la via.|زينة النور منوّرة الشارع.
+malva|خبيزة|È una tisana di malva.|مغلي خبيزة.
+marmaglia|رعاع|È solo marmaglia.|دول رعاع.
+mecenatismo|رعاية فنون|È il mecenatismo dei Medici.|رعاية الميديتشي للفن.
+meticoloso|دقيق مدقّق|È un restauro meticoloso.|ترميم دقيق.
+mezzano|أوسط / قوّاد|È il figlio mezzano.|الابن الوسطاني.
+microfilm|ميكروفيلم|Il documento è su microfilm.|المستند على ميكروفيلم.
+mirabolante|خيالي مبالغ|È un racconto mirabolante.|حكاية خيالية.
+misuratore|جهاز قياس|È un misuratore di pressione.|جهاز ضغط.
+nervatura|عروق (ورقة)|Si vede la nervatura della foglia.|عروق الورقة باينة.
+nipponico|ياباني (وصف)|È un marchio nipponico.|ماركة يابانية.
+oboe|أوبوا|Suona l'oboe.|بيعزف أوبوا.
+opacità|عتامة|È l'opacità del vetro.|عتامة الإزاز.
+osmosi|أسموزية|È un processo di osmosi.|عملية أسموزية.
+perossido|بيروكسيد|È perossido di idrogeno.|بيروكسيد هيدروجين.
+precauzionale|احترازي|È un blocco precauzionale.|حظر احترازي.
+quadriennio|أربع سنين|È il prossimo quadriennio.|الأربع سنين الجايين.
+rampollare|ينبثق|Vedo rampollare nuove idee.|شايف أفكار جديدة بتطلع.
+relegato|مُهمّش في|È relegato in panchina.|محطوط على الدكة.
+rettificazione|تصحيح|È una rettificazione dell'atto.|تصحيح السند.
+ribes|كشمش|È una marmellata di ribes.|مربى كشمش.
+satiro|ساتير (نص معزة)|Il satiro suona il flauto.|الساتير بيعزف فلوت.
+scalpellare|ينحت بأزميل|Inizia a scalpellare il marmo.|بيبدأ ينحت الرخام.
+segheria|ورشة نشر خشب|Lavora in segheria.|بيشتغل في المنشرة.
+serpeggiare|يتسلل / يتلوى|Il malcontento inizia a serpeggiare.|الاستياء بدأ يتسلل.
+settoriale|قطاعي|È un accordo settoriale.|اتفاق قطاعي.
+sifone|سيفون / كوع الحوض|Il sifone è otturato.|الكوع مسدود.
+smembramento|تفكيك|È lo smembramento dell'impero.|تفكيك الإمبراطورية.
+smodato|مفرط|Ha un appetito smodato.|شهيته مفتوحة زيادة.
+sottogruppo|مجموعة فرعية|È un sottogruppo di lavoro.|مجموعة عمل فرعية.
+sottomano|تحت الإيد|Non ho il numero sottomano.|الرقم مش قدامي.
+specchiare|(specchiarsi) يبص في المراية|Si ama specchiare.|بيحب يبص في المراية.
+sprigionare|يطلق (ريحة/طاقة)|I fiori sanno sprigionare profumo.|الورد بيطلّع ريحة.
+stipendiato|بمرتب|È un lavoratore stipendiato.|موظف بمرتب.
+strapiombare|يهوي عموديًا|La roccia sembra strapiombare sul mare.|الصخرة نازلة عمودي على البحر.
+topografico|طوبوغرافي|È un rilievo topografico.|رفع مساحي.
+traballare|يتهز|Il tavolo inizia a traballare.|الترابيزة بدأت تتهز.
+tubero|درنة|La patata è un tubero.|البطاطس درنة.
+abbagliare|يبهر النظر|Il sole ci può abbagliare.|الشمس ممكن تعمينا.
+acquifero|طبقة مية جوفية|L'acquifero è inquinato.|المية الجوفية ملوثة.
+acutezza|حدّة|È l'acutezza visiva.|حدّة النظر.
+ambivalente|متناقض المشاعر|Ho un sentimento ambivalente.|مشاعري متضاربة.
+amministratrice|مديرة|È l'amministratrice del condominio.|مديرة العمارة.
+angioino|أنجوي (سلالة)|È il Maschio Angioino di Napoli.|القلعة الأنجوية في نابولي.
+aristotelico|أرسطي|È un concetto aristotelico.|مفهوم أرسطي.
+assenteismo|تغيّب عن العمل|L'assenteismo è alto.|التغيّب كتير.
+assoldare|يستأجر (قاتل)|Volle assoldare un killer.|حب يأجّر قاتل.
+astante|حاضر|Ogni astante applaude.|كل الحاضرين بيصقفوا.
+avvicendamento|تناوب|È un avvicendamento alla guida.|تغيير في القيادة.
+beffardo|ساخر|Ha un ghigno beffardo.|ابتسامته ساخرة.
+biancastro|مبيضّ|È un liquido biancastro.|سائل مبيضّ.
+bifolco|جلف|Sei un bifolco!|إنت جلف!
+capelluto|(cuoio) فروة|È il cuoio capelluto.|فروة الراس.
+capofila|رائد / أول الصف|È l'azienda capofila.|الشركة الرائدة.
+cartesiano|ديكارتي|È un piano cartesiano.|مستوى ديكارتي.
+checché|مهما|Checché tu ne dica, ho ragione.|مهما تقول أنا صح.
+cimiteriale|خاص بالمدافن|È un'area cimiteriale.|منطقة مدافن.
+cineforum|نادي سينما|Andiamo al cineforum.|بنروح نادي السينما.
+clorofilla|كلوروفيل|La clorofilla è verde.|الكلوروفيل أخضر.
+conglomerato|تكتل|È un conglomerato industriale.|تكتل صناعي.
+connivenza|تواطؤ بالسكوت|C'è connivenza con la mafia.|فيه تواطؤ مع المافيا.
+convivialità|ألفة السفرة|Amo la convivialità italiana.|بحب لمّة السفرة الإيطالية.
+copioso|غزير|È un pianto copioso.|عياط غزير.
+corvetta|كورفيت (سفينة)|È una corvetta militare.|سفينة حربية صغيرة.
+costituzionalista|خبير دستوري|Parla un costituzionalista.|بيتكلم خبير دستوري.
+deontologico|أخلاق مهنة|È il codice deontologico.|ميثاق المهنة.
+dogmatismo|دوغمائية|Rifiuta ogni dogmatismo.|بيرفض أي تزمّت فكري.
+enoteca|محل نبيت|Prendiamo un calice in enoteca.|بناخد كاس في محل النبيت.
+equiparazione|مساواة قانونية|È l'equiparazione dei titoli.|معادلة الشهادات.
+erre|حرف R|Ha la erre moscia.|عنده لدغة في الراء.
+esagonale|سداسي|È una cella esagonale.|خلية سداسية.
+esaminatore|ممتحِن|L'esaminatore è severo.|الممتحِن شديد.
+falena|فراشة ليل|La falena vola verso la luce.|فراشة الليل بتطير للنور.
+fallacia|مغالطة|È una fallacia logica.|مغالطة منطقية.
+filologico|فيلولوجي|È uno studio filologico.|دراسة فيلولوجية.
+filosofale|(pietra) الفلاسفة|È la pietra filosofale.|حجر الفلاسفة.
+impigliare|(impigliarsi) يشبك|Attento a non ti impigliare.|خد بالك ماتشبكش.
+individuabile|يمكن تحديده|È facilmente individuabile.|سهل يتحدد.
+inseminazione|تلقيح صناعي|È un'inseminazione artificiale.|تلقيح صناعي.
+intenditore|خبير متذوق|È un intenditore di vini.|خبير نبيت.
+maglio|مطرقة ضخمة|Il maglio batte il ferro.|المطرقة بتدق الحديد.
+nitidezza|وضوح الصورة|Regola la nitidezza.|اظبط الوضوح.
+nuraghe|نوراجي (برج سردينيا)|Il nuraghe è un simbolo sardo.|النوراجي رمز سردينيا.
+officiare|يقيم قداس|Il vescovo viene a officiare la messa.|الأسقف بيقيم القداس.
+olistico|شمولي (طب)|È un approccio olistico.|منهج شمولي.
+oreficeria|صياغة دهب|È un'antica oreficeria.|محل صياغة قديم.
+orifizio|فتحة (جسم)|È un orifizio naturale.|فتحة طبيعية.
+parsimonia|توفير|Usa l'acqua con parsimonia.|استخدم المية بتوفير.
+penitente|تائب|Il penitente prega.|التائب بيصلي.
+perorare|يترافع عن قضية|Vuole perorare la causa.|عايز يدافع عن القضية.
+postulare|يفترض مسلّمة|Bisogna postulare un principio.|لازم نفترض مبدأ.
+prefabbricato|جاهز الصنع (بناء)|È un edificio prefabbricato.|مبنى جاهز.
+prefettizio|خاص بالمحافظ|È un decreto prefettizio.|قرار محافظ.
+prospettico|منظوري|È un disegno prospettico.|رسم منظور.
+psicofisico|نفسي بدني|È un benessere psicofisico.|راحة نفسية وبدنية.
+regredire|يتراجع|La malattia può regredire.|المرض ممكن يتراجع.
+rifondare|يعيد تأسيس|Vogliono rifondare il partito.|عايزين يعيدوا تأسيس الحزب.
+ringiovanimento|تجديد شباب|È una cura di ringiovanimento.|علاج تجديد شباب.
+rinominare|يغيّر الاسم|Devi rinominare il file.|لازم تغيّر اسم الملف.
+ritrattista|رسام بورتريه|È un bravo ritrattista.|رسام بورتريه شاطر.
+santificare|يقدّس|Ricordati di santificare le feste.|افتكر تقدّس الأعياد.
+sedimentazione|ترسّب|È la sedimentazione del fiume.|ترسّب النهر.
+sfintere|عضلة عاصرة|Lo sfintere si contrae.|العاصرة بتنقبض.
+sibilare|يصفّر (تعبان/ريح)|Sento sibilare il vento.|سامع الهوا بيصفّر.
+silo|صومعة|Il grano è nel silo.|القمح في الصومعة.
+sovrastruttura|بنية فوقية|È una sovrastruttura ideologica.|بنية فوقية فكرية.
+stabilizzatore|مثبّت|È uno stabilizzatore di tensione.|مثبّت كهربا.
+trafiletto|خبر صغير في جريدة|Ho letto un trafiletto.|قريت خبر صغير.
+trapiantare|يزرع عضو / ينقل نبتة|Devono trapiantare il rene.|لازم يزرعوا الكلية.
+trasudare|ينضح|Il testo sembra trasudare odio.|النص بينضح كره.
+triplicare|يضاعف تلات مرات|Vogliono triplicare i profitti.|عايزين يضاعفوا الأرباح تلات مرات.
+trucidare|يدبح بوحشية|Vennero a trucidare gli innocenti.|جم يدبحوا الأبرياء.
+usabilità|سهولة استخدام|È un test di usabilità.|اختبار سهولة استخدام.
+validissimo|ممتاز جدًا|È un collega validissimo.|زميل ممتاز.
+vello|صوف / فروة|È il vello d'oro.|الفروة الدهبية.
+vescovato|أسقفية|Il vescovato è antico.|الأسقفية قديمة.
+vespro|صلاة الغروب|Suona il vespro.|جرس صلاة الغروب بيدق.
+virtuosismo|براعة فنية|È un virtuosismo al piano.|براعة على البيانو.
+votivo|نذري|È un altare votivo.|مدبح نذر.
+abrasione|سحجة|Ho un'abrasione al ginocchio.|عندي سحجة في ركبتي.
+acclamazione|هتاف وتزكية|Eletto per acclamazione.|اتنتخب بالتزكية.
+accorpamento|دمج|È l'accorpamento delle scuole.|دمج المدارس.
+adattabile|قابل للتكييف|È un sistema adattabile.|نظام بيتكيّف.
+aerosol|جهاز بخاخ علاجي|Il bimbo fa l'aerosol.|الطفل بيعمل جلسة بخار.
+angina|ذبحة / التهاب لوز|È un'angina pectoris.|ذبحة صدرية.
+antro|مغارة|È l'antro della Sibilla.|مغارة العرّافة.
+apolide|بلا جنسية|È un rifugiato apolide.|لاجئ بلا جنسية.
+archetto|قوس كمان|L'archetto del violino è rotto.|قوس الكمان مكسور.
+attiguo|مجاور|È il vano attiguo.|الأوضة المجاورة.
+attonito|مذهول|Mi guarda attonito.|بيبصلي مذهول.
+belladonna|ست الحُسن (نبات سام)|La belladonna è velenosa.|البيلادونا سامة.
+bemolle|بيمول|È un si bemolle.|سي بيمول.
+buscare|(buscarsi) يلقط (برد)|Ti puoi buscare un raffreddore.|ممكن تلقط برد.
+caprese|سلطة كابريزي|Mangio una caprese.|باكل كابريزي.
+carme|قصيدة (أدبي)|È un carme di Catullo.|قصيدة لكاتولو.
+categorizzazione|تصنيف|È una categorizzazione utile.|تصنيف مفيد.
+cementificazione|زحف خرساني|È la cementificazione della costa.|الخرسانة أكلت الساحل.
+chiarificazione|توضيح|È una chiarificazione necessaria.|توضيح ضروري.
+cloridrico|هيدروكلوريك|È acido cloridrico.|حمض هيدروكلوريك.
+computerizzare|يحوسب|Vogliono computerizzare l'archivio.|عايزين يحوسبوا الأرشيف.
+congiurato|متآمر|Bruto era un congiurato.|بروتس كان من المتآمرين.
+corresponsione|دفع مبلغ|È la corresponsione degli interessi.|دفع الفوايد.
+cospirare|يتآمر|Vogliono cospirare contro il re.|عايزين يتآمروا على الملك.
+curativo|علاجي|Ha un effetto curativo.|له مفعول علاجي.
+detonazione|انفجار مدوٍّ|Si sente una detonazione.|بنسمع انفجار.
+diffusore|ناشر / سماعة|È un diffusore di profumo.|فوّاحة.
+discreditare|يشوّه سمعة|Lo vogliono discreditare.|عايزين يشوّهوا سمعته.
+dissipazione|تبديد|È la dissipazione del calore.|تبديد الحرارة.
+esoterico|باطني|È un testo esoterico.|نص باطني.
+esplicitare|يصرّح بـ|Devi esplicitare il motivo.|لازم توضّح السبب.
+essiccazione|تجفيف|È l'essiccazione della pasta.|تجفيف المكرونة.
+estone|إستوني|È uno scrittore estone.|كاتب إستوني.
+famigliola|أسرة صغيرة|È una famigliola felice.|أسرة صغيرة سعيدة.
+fascetta|شريط ربط|Lega i cavi con una fascetta.|اربط الأسلاك بأفيز.
+fattuale|واقعي|È un errore fattuale.|غلطة في الوقائع.
+fauno|فاون (إله الحقول)|Il fauno vive nel bosco.|الفاون عايش في الغابة.
+fossetta|غمازة|Ha una fossetta sulla guancia.|عنده غمازة.
+fracassare|يهشّم|Voleva fracassare la porta.|كان عايز يكسّر الباب.
+fruttosio|فركتوز|La frutta contiene fruttosio.|الفاكهة فيها فركتوز.
+fusibile|فيوز|È saltato il fusibile.|الفيوز ضرب.
+genetista|عالم وراثة|È una genetista italiana.|عالمة وراثة إيطالية.
+goleador|هدّاف|È il goleador della squadra.|هدّاف الفريق.
+guglia|برج مدبب|È la guglia del Duomo.|برج الكاتدرائية المدبب.
+impressionista|انطباعي|Monet era impressionista.|مونيه كان انطباعي.
+incrociatore|طرّاد|È un incrociatore da guerra.|طرّاد حربي.
+inguinale|أُربي|Ha un dolore inguinale.|وجع في أصل الفخد.
+insubordinazione|عصيان أوامر|È punito per insubordinazione.|متعاقب للعصيان.
+insurrezionale|تمرّدي|È un moto insurrezionale.|حركة تمرّد.
+interpellato|مَن سُئل|Il ministro interpellato tace.|الوزير اللي اتسأل ساكت.
+intuibile|ممكن يُحدس|Il motivo è intuibile.|السبب مفهوم.
+ischemia|نقص تروية|Ha avuto un'ischemia.|حصله نقص في الدم للمخ.
+isolotto|جزيرة صغنونة|Nuotiamo fino all'isolotto.|بنعوم لحد الجزيرة.
+laicismo|علمانية|È un esempio di laicismo.|مثال للعلمانية.
+lapidazione|رجم|È condannata alla lapidazione.|محكوم عليها بالرجم.
+lattiero|خاص باللبن|È il settore lattiero.|قطاع الألبان.
+litania|ابتهال مكرر|È una litania.|دي أسطوانة مكررة.
+litografia|ليتوغراف|È una litografia di Picasso.|ليتوغراف لبيكاسو.
+mediceo|خاص بالميديتشي|È un palazzo mediceo.|قصر الميديتشي.
+messale|كتاب القداس|Il prete apre il messale.|القسيس بيفتح كتاب القداس.
+modernista|حداثي|È un quadro modernista.|لوحة حداثية.
+monografico|عن موضوع واحد|È un corso monografico.|كورس عن موضوع واحد.
+occipitale|قفوي (عضم)|È l'osso occipitale.|عضم القفا.
+occlusione|انسداد|È un'occlusione intestinale.|انسداد معوي.
+ontologia|علم الوجود|L'ontologia studia l'essere.|الأنطولوجيا بتدرس الوجود.
+papero|وزة صغيرة|È un papero giallo.|وزة صغيرة صفرا.
+pennacchio|ريشة خوذة|Il bersagliere ha il pennacchio.|البرسالييري عنده ريش.
+profusione|وفرة|Ci sono fiori in profusione.|فيه ورد بوفرة.
+progenitore|جد أعلى|È il progenitore dell'uomo.|جد الإنسان.
+propositivo|مبادر باقتراحات|Sii propositivo.|خليك مبادر.
+purista|متشدد للنقاء|È un purista della lingua.|متشدد في اللغة.
+radicamento|تجذّر|Ha un forte radicamento locale.|متجذّر في المنطقة.
+rastrellamento|تمشيط (عسكري)|È un rastrellamento nazista.|حملة تمشيط نازية.
+reinstallare|ينزّل برنامج تاني|Devo reinstallare Windows.|لازم أنزّل ويندوز تاني.
+riattivazione|إعادة تفعيل|È la riattivazione della linea.|إعادة تفعيل الخط.
+ricongiungere|يلمّ الشمل|Si vuole ricongiungere alla famiglia.|عايز يلمّ شمل أسرته.
+savonese|من سافونا|È un porto savonese.|مينا في سافونا.
+scenografico|مبهر بصريًا|È un effetto scenografico.|تأثير مبهر.
+scrutare|يتفحّص بعينه|Si ferma a scrutare l'orizzonte.|بيقف يتفحّص الأفق.
+sfondato|مخروم / مكسور القاع|Il divano è sfondato.|الكنبة هابطة.
+shogun|شوغون|Lo shogun governava il Giappone.|الشوغون كان بيحكم اليابان.
+smorzare|يخفف (نور/حماس)|Non voglio smorzare l'entusiasmo.|مش عايز أطفي الحماس.
+spiegabile|يمكن تفسيره|È un fatto spiegabile.|حاجة ليها تفسير.
+sprovveduto|ساذج|Non sono uno sprovveduto.|أنا مش ساذج.
+stagliare|(stagliarsi) يبرز على خلفية|Vedo la torre stagliare sul cielo.|شايف البرج باين على السما.
+storicità|تاريخية|È dubbia la storicità del fatto.|تاريخية الحدث محل شك.
+strangolamento|خنق|È morta per strangolamento.|ماتت مخنوقة.
+transumanza|ترحال القطعان|La transumanza è una tradizione.|ترحال القطعان تقليد.
+trapassare|يخترق|Il proiettile può trapassare il muro.|الرصاصة ممكن تخترق الحيطة.
+tremito|رجفة|Ha un tremito nella voce.|صوته بيرتعش.
+vociferare|يتناقل إشاعة|Iniziano a vociferare.|بدأوا يتكلموا من ورا.
+zappare|يعزق|Devo zappare l'orto.|لازم أعزق الجنينة.
+abitabilità|صلاحية للسكن|È il certificato di abitabilità.|شهادة صلاحية السكن.
+accreditamento|اعتماد|È l'accreditamento della clinica.|اعتماد العيادة.
+affiorare|يطفو على السطح|I ricordi tornano ad affiorare.|الذكريات بتطلع للسطح.
+agostiniano|أوغسطيني|È un monaco agostiniano.|راهب أوغسطيني.
+anatema|لعنة كنسية|Lancia un anatema.|بيطلق لعنة.
+antologico|مختارات|È un volume antologico.|كتاب مختارات.
+asservimento|استعباد|È l'asservimento del popolo.|استعباد الشعب.
+autarchia|اكتفاء ذاتي|L'autarchia era fascista.|الاكتفاء الذاتي كان سياسة فاشية.
+avvezzare|يعوّد|Si deve avvezzare al freddo.|لازم يتعوّد على البرد.
+biogas|غاز حيوي|È un impianto a biogas.|محطة غاز حيوي.
+cadmio|كادميوم|Il cadmio è tossico.|الكادميوم سام.
+calabrone|دبور كبير|Mi ha punto un calabrone.|لسعني دبور.
+cartoccio|قرطاس|È un cartoccio di castagne.|قرطاس أبو فروة.
+cinturino|حزام ساعة|Il cinturino è di pelle.|حزام الساعة جلد.
+coevo|معاصر لنفس الفترة|È un dipinto coevo.|لوحة من نفس العصر.
+colluso|متواطئ|È colluso con la mafia.|متواطئ مع المافيا.
+commodoro|عميد بحري|Il commodoro guida la flotta.|العميد بيقود الأسطول.
+concertistico|خاص بالحفلات|È un ciclo concertistico.|موسم حفلات.
+contrappasso|جزاء من جنس العمل|È la legge del contrappasso.|قانون الجزاء من جنس العمل.
+corteggiatore|خطيب ودّ|Ha più di un corteggiatore.|عندها أكتر من معجب.
+cozzare|يصطدم|Le due idee sembrano cozzare.|الفكرتين متعارضتين.
+cuccagna|رخاء (بلاد العسل)|È il paese della cuccagna.|بلاد السمن والعسل.
+determinismo|حتمية|È il determinismo scientifico.|الحتمية العلمية.
+disboscamento|قطع غابات|Il disboscamento causa frane.|قطع الغابات بيعمل انهيارات.
+domotica|بيت ذكي|La domotica controlla le luci.|البيت الذكي بيتحكم في النور.
+druido|كاهن سلتي|Il druido fa la pozione.|الكاهن بيعمل الوصفة.
+epistola|رسالة (أدبية)|È un'epistola di San Paolo.|رسالة للقديس بولس.
+esplorativo|استكشافي|È un colloquio esplorativo.|لقاء استكشافي.
+essenzialità|بساطة جوهرية|Amo l'essenzialità dello stile.|بحب بساطة الأسلوب.
+faina|دلق|La faina ruba le galline.|الدلق بيسرق الفراخ.
+falsario|مزوّر|È un abile falsario.|مزوّر شاطر.
+familiarizzare|يتعوّد على|Devo familiarizzare col programma.|لازم أتعوّد على البرنامج.
+fasciatura|لفة جرح|La fasciatura è stretta.|اللفة ضيقة.
+ferriera|مصنع حديد|È una vecchia ferriera.|مصنع حديد قديم.
+fiaccola|شعلة|È la fiaccola olimpica.|الشعلة الأوليمبية.
+ficus|فيكس|Ho un ficus in salotto.|عندي فيكس في الصالون.
+folgorare|يصعق|La sua bellezza mi fece folgorare.|جمالها صعقني.
+fonico|مهندس صوت|Il fonico regola i microfoni.|مهندس الصوت بيظبط الميكات.
+formicolio|تنميل|Sento un formicolio al braccio.|حاسس بتنميل في دراعي.
+francesismo|كلمة فرنساوي|«Garage» è un francesismo.|«Garage» كلمة فرنساوي.
+frottola|كدبة|Racconta una frottola.|بيقول كدبة.
+geofisico|جيوفيزيائي|È uno studio geofisico.|دراسة جيوفيزيائية.
+giuntura|مفصل / وصلة|Mi fa male ogni giuntura.|كل مفصل بيوجعني.
+gustativo|تذوقي|È un nervo gustativo.|عصب تذوق.
+immedesimare|(immedesimarsi) يتقمّص|Mi so immedesimare in lui.|بعرف أحط نفسي مكانه.
+inafferrabile|لا يُمسك|È un ladro inafferrabile.|حرامي مايتمسكش.
+incontaminato|بكر لم يتلوث|È un paesaggio incontaminato.|طبيعة بكر.
+incrollabile|لا يتزعزع|Ha una fede incrollabile.|إيمانه مابيتهزش.
+indivisibile|لا يتجزأ|La Repubblica è indivisibile.|الجمهورية لا تتجزأ.
+infangare|يلوّث سمعة|Vogliono infangare il suo nome.|عايزين يلوّثوا اسمه.
+influenzale|خاص بالإنفلونزا|È un virus influenzale.|فيروس إنفلونزا.
+intelligibile|مفهوم|È un testo intelligibile.|نص مفهوم.
+leggio|حامل نوتة|Lo spartito è sul leggio.|النوتة على الحامل.
+luppolo|جنجل (بيرة)|La birra si fa col luppolo.|البيرة بتتعمل بالجنجل.
+macroeconomia|اقتصاد كلي|Studia macroeconomia.|بيدرس اقتصاد كلي.
+manualità|مهارة يدوية|Ha una buona manualità.|إيده شاطرة.
+monogramma|حروف أولى متشابكة|C'è un monogramma sulla camicia.|فيه حروف متشابكة على القميص.
+odorare|يشم / يفوح|Sembra odorare di fiori.|ريحته ورد.
+palpitazione|خفقان|Ho una palpitazione.|عندي خفقان.
+platano|شجرة دلب|Il platano fa ombra.|الدلب بيعمل ضل.
+plateale|استعراضي مبالغ|È un gesto plateale.|حركة استعراضية.
+plenipotenziario|مفوّض|È un ministro plenipotenziario.|وزير مفوّض.
+politologo|عالم سياسة|Sartori era un politologo.|سارتوري كان عالم سياسة.
+pratese|من براتو|È un marchio pratese.|ماركة من براتو.
+professionalizzare|يؤهّل مهنيًا|Vogliono professionalizzare i giovani.|عايزين يأهّلوا الشباب.
+recitativo|إلقاء ملحّن|È un recitativo d'opera.|إلقاء أوبرالي.
+refrattario|مقاوم للحرارة / عنيد|È un mattone refrattario.|طوب حراري.
+regalità|ملوكية|Ha una certa regalità.|فيه هيبة ملوك.
+responsabilizzazione|تحميل مسؤولية|È la responsabilizzazione dei giovani.|تحميل الشباب المسؤولية.
+ritentare|يحاول تاني|Vuoi ritentare?|عايز تحاول تاني؟
+sambuco|بلسان|È uno sciroppo di sambuco.|شراب بلسان.
+sbiadire|يبهت|Il sole fa sbiadire i colori.|الشمس بتبهّت الألوان.
+schiacciamento|انسحاق|È morto per schiacciamento.|مات مدهوس.
+schioccare|يطرقع|Sa schioccare le dita.|بيعرف يطرقع صوابعه.
+sequestratore|خاطف|Il sequestratore chiede il riscatto.|الخاطف بيطلب فدية.
+serissimo|جاد جدًا|È un problema serissimo.|مشكلة جادة جدًا.
+sfregamento|احتكاك|È uno sfregamento dell'osso.|احتكاك العضم.
+sgocciolio|تنقيط|Sento lo sgocciolio del rubinetto.|سامع تنقيط الحنفية.
+sincronia|تزامن|Si muovono in sincronia.|بيتحركوا مع بعض.
+sottocultura|ثقافة فرعية|È una sottocultura giovanile.|ثقافة شباب فرعية.
+sottoscala|بير السلم|La bici è nel sottoscala.|العجلة تحت السلم.
+sovrabbondanza|وفرة زايدة|C'è sovrabbondanza di cibo.|فيه أكل زيادة.
+sparpagliare|يبعتر|Il vento va a sparpagliare i fogli.|الهوا بيبعتر الورق.
+speranzoso|متأمّل خير|Sono speranzoso.|عندي أمل.
+speziato|متبّل بالبهارات|È un tè speziato.|شاي بالبهارات.
+spocchia|عنجهية|Che spocchia!|إيه العنجهية دي!
+stalinismo|ستالينية|È un crimine dello stalinismo.|جريمة ستالينية.
+stipare|يكدّس|Vogliono stipare tutto in un baule.|عايزين يحشروا كله في صندوق.
+sussidiario|كتاب مدرسي ابتدائي|Apri il sussidiario.|افتح كتاب المدرسة.
+trasformismo|تلوّن سياسي|È un caso di trasformismo.|تلوّن سياسي.
+trattabile|قابل للتفاوض|Il prezzo è trattabile.|السعر قابل للنقاش.
+tuareg|طوارق|È un nomade tuareg.|بدوي من الطوارق.
+tumultuoso|صاخب مضطرب|È un amore tumultuoso.|حب مضطرب.
+ubbidire|يطيع|Devi ubbidire al nonno.|لازم تسمع كلام جدك.
+uditivo|سمعي|È il nervo uditivo.|العصب السمعي.
+ultimazione|إنهاء|È la data di ultimazione dei lavori.|ميعاد إنهاء الشغل.
+verace|أصيل حقيقي|È un napoletano verace.|نابوليتاني أصلي.
+yak|ياك|Lo yak vive in Tibet.|الياك عايش في التبت.
+zonzo|(a zonzo) يتمشى بلا هدف|Va a zonzo per la città.|بيتمشى في المدينة.
+ablazione|استئصال / تنضيف جير|È un'ablazione del tartaro.|إزالة جير.
+abrogativo|إلغائي|È un referendum abrogativo.|استفتاء لإلغاء قانون.
+accentramento|مركزة|È l'accentramento del potere.|تركيز السلطة.
+acquolina|(in bocca) ريق يجري|Mi viene l'acquolina in bocca.|ريقي بيجري.
+alluvionale|خاص بالفيضان|È un terreno alluvionale.|أرض طميية.
+anglicano|أنجليكاني|È un prete anglicano.|قسيس أنجليكاني.
+argenteria|فضيات|Lucido l'argenteria.|بلمّع الفضيات.
+armatore|صاحب سفن|Onassis era un armatore.|أوناسيس كان صاحب سفن.
+bario|باريوم|Il bario è un metallo.|الباريوم معدن.
+brado|(allo stato) بري طليق|Vivono allo stato brado.|عايشين طلقا.
+captare|يلتقط إشارة|Riesce a captare il segnale.|بيقدر يلقط الإشارة.
+casellario|سجل جنائي / خانات|È il casellario giudiziale.|السجل الجنائي.
+coltivabile|صالح للزراعة|È un terreno coltivabile.|أرض تتزرع.
+concavo|مقعّر|È uno specchio concavo.|مراية مقعّرة.
+correntista|صاحب حساب جاري|Ogni correntista riceve l'estratto.|كل صاحب حساب بيستلم كشف.
+didietro|الجزء الخلفي|È il didietro del cavallo.|مؤخرة الحصان.
+drenare|يصرّف مية|Devono drenare la palude.|لازم يصرّفوا المستنقع.
+ehilà|يا هوه|Ehilà, come va?|يا هلا، عامل إيه؟
+elegia|مرثية|È un'elegia di Goethe.|مرثية لجوته.
+elettrocardiogramma|رسم قلب|Fa un elettrocardiogramma.|بيعمل رسم قلب.
+encefalite|التهاب مخ|È morto di encefalite.|مات بالتهاب في المخ.
+ereditarietà|وراثة|Mendel studiò l'ereditarietà.|مندل درس الوراثة.
+fatato|مسحور|È un bosco fatato.|غابة مسحورة.
+filatura|غزل خيوط|È una filatura di lana.|مصنع غزل صوف.
+gauss|جاوس|È la curva di Gauss.|منحنى جاوس.
+groppo|غصّة|Ho un groppo in gola.|عندي غصّة في زوري.
+impressionismo|انطباعية|Amo l'Impressionismo.|بحب الانطباعية.
+incriminazione|توجيه اتهام|Rischia l'incriminazione.|ممكن يتوجهله اتهام.
+indisponibilità|عدم توافر|Mi scuso per l'indisponibilità.|آسف لعدم التوافر.
+insaccare|يعبّي سجق|Il macellaio va a insaccare la carne.|الجزار بيعبّي السجق.
+lapis|قلم رصاص|Scrive col lapis.|بيكتب بالرصاص.
+lauto|سخي (وليمة)|È un pasto lauto.|وجبة فخمة.
+leviatano|لوياثان|«Il Leviatano» è di Hobbes.|«اللوياثان» لهوبز.
+ludico|ترفيهي|È un momento ludico.|وقت لعب.
+magnanimo|كريم الخلق|È un re magnanimo.|ملك كريم الخلق.
+mietitura|حصاد|La mietitura è a giugno.|الحصاد في يونيو.
+mistral|ريح ميسترال|Il mistral soffia in Provenza.|الميسترال بيهب في بروفانس.
+moscio|مرخي / بلا حيوية|Oggi sono moscio.|النهارده مهبّط.
+muletto|كلارك|Guida il muletto in magazzino.|بيسوق الكلارك في المخزن.
+neorealismo|واقعية جديدة|È un film del neorealismo.|فيلم من الواقعية الجديدة.
+ninfomane|شبِقة|È una ninfomane.|دي شبِقة.
+orafo|صائغ|L'orafo fa un anello.|الصائغ بيعمل خاتم.
+ortogonale|متعامد|È un piano ortogonale.|مستوى متعامد.
+pellerossa|هندي أحمر (قديم)|«Pellerossa» è un termine superato.|«هندي أحمر» تعبير قديم.
+pernice|حجل|La pernice vola bassa.|الحجل بيطير واطي.
+pioniera|رائدة|È una pioniera del cinema.|رائدة في السينما.
+postmoderno|ما بعد حداثي|È un romanzo postmoderno.|رواية ما بعد حداثية.
+predominanza|غلبة|È la predominanza del verde.|غلبة الأخضر.
+prontuario|دليل سريع|È un prontuario medico.|دليل طبي.
+redattrice|محررة|È una redattrice del giornale.|محررة في الجرنال.
+regionalismo|جهوية / لهجة محلية|È un regionalismo toscano.|كلمة محلية توسكانية.
+retrocesso|هابط للدرجة الأدنى|Il club è retrocesso in serie B.|النادي هبط للدرجة التانية.
+ricomposizione|إعادة تركيب|È la ricomposizione del governo.|إعادة تشكيل الحكومة.
+riguadagnare|يستعيد|Vuole riguadagnare la fiducia.|عايز يستعيد الثقة.
+rollare|يلف سيجارة|Sa rollare una sigaretta.|بيعرف يلف سيجارة.
+sagace|فطن|È un osservatore sagace.|مراقب فطن.
+salubre|صحي (هوا)|È un clima salubre.|جو صحي.
+sostituibile|ممكن استبداله|È un pezzo sostituibile.|قطعة تتغيّر.
+spavaldo|متفاخر بجرأته|Ha un tono spavaldo.|نبرته متفاخرة.
+steccare|يجبّس / ينشز|Devono steccare la gamba.|لازم يجبّسوا الرجل.
+sterilizzare|يعقّم / يخصي|Devo sterilizzare la gatta.|لازم أعقّم القطة.
+trafugare|يسرق (آثار)|Vollero trafugare la statua.|حبوا يهرّبوا التمثال.
+traliccio|برج كهربا|Il traliccio è caduto.|برج الكهربا وقع.
+ugonotto|هوجونوت|Era un nobile ugonotto.|كان نبيل بروتستانتي فرنساوي.
+vinificazione|صناعة النبيت|È la vinificazione in bianco.|صناعة النبيت الأبيض.
