@@ -48,6 +48,11 @@ if cmd == 'make':
                         '-write_xing', '0', '-id3v2_version', '0', '-map_metadata', '-1', '-f', 'mp3', tmp], input=a.astype('float32').tobytes(), check=True)
         tmp.rename(f)
     cap = lambda t: t[0].upper() + t[1:]
+    def word(t):  # كلمات G ساعات بتطلع فيها همهمة أو تكرار: بناخد أقصر محاولة سليمة
+        a = tts(cap(t), .95); want = .053 * (len(t) + 6) * T.sample_rate
+        if t[0] not in 'gG' or len(a) < 1.3 * want: return a
+        low = t[0].lower() + t[1:]
+        return min((b for b in [a] + [tts(y, sp, k) for y in (low, low + '.', cap(t) + '!') for sp, k in ((.95, 6), (1, 10))] if len(b) > .6 * want), key=len, default=a)
     def check(batch):  # بنسمع 6 كلمات مرة واحدة (أسرع)، واللي ما بانش بيتسمع لوحده ويتعاد
         full = hear([a for _, a in batch]); parts = {norm(x) for x in re.split(r'[\s,.!?;]+', full)}; run = norm(full)
         for t, a in batch:
@@ -57,7 +62,7 @@ if cmd == 'make':
                 for y, sp, steps in ((cap(t) + '.', .95, 8), (cap(t) + '.', .85, 10)):
                     if norm(got[-1]) == k: break
                     b = tts(y, sp, steps); got.append(hear([b]))
-                    if norm(got[-1]) == k: a = b
+                    if norm(got[-1]) == k or len(b) < .6 * len(a): a = b
                 if norm(got[-1]) != k: print('?', t, got, sep='\t', file=log, flush=True)
             save(t, a)
     def sentence(t):
@@ -71,7 +76,7 @@ if cmd == 'make':
     batch = []
     for t in todo:
         if t not in words: sentence(t); continue
-        batch.append((t, tts(cap(t), .95)))
+        batch.append((t, word(t)))
         if len(batch) == 6: check(batch); batch = []
     if batch: check(batch)
 else:
