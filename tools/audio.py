@@ -34,6 +34,10 @@ if cmd == 'make':
         a = T.synthesize(t, voice_style=st, lang='it', speed=sp, total_steps=STEPS)[0].reshape(-1)
         loud = np.where(abs(a) > .012 * max(1e-6, abs(a).max()))[0]
         a = a[max(0, loud[0] - 2200):loud[-1] + 5000]
+        # الموديل ساعات بيهمهم بصوت واطي قبل الكلام (خصوصًا Gua/Gra)؛ لو أطول من .4 ثانية بيتقص
+        F = T.sample_rate // 50; m = max(1e-6, abs(a).max())
+        on = [k for k in range(0, len(a) - F, F) if np.sqrt((a[k:k + F] ** 2).mean()) > .04 * m]
+        if on and on[0] > .4 * T.sample_rate: a = a[on[0] - 8 * F:]
         return a * (.8 / max(1e-6, abs(a).max()))
     def hear(a):
         global W
