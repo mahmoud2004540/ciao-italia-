@@ -20,7 +20,7 @@ const Speech = (() => {
     if (!files.has(i)) {
       const f = fetch(`audio/${i}.mp3`).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); });
       files.set(i, f); f.catch(() => files.delete(i));
-      if (files.size > 60) files.delete(files.keys().next().value);
+      if (files.size > 40) files.delete(files.keys().next().value);
     }
     return files.get(i);
   }
@@ -74,7 +74,15 @@ const Speech = (() => {
   const ready = text => { const c = clips.get(hash(text)); if (c) file(c[0]).catch(() => {}); };
 
   async function one(text, rate) {
-    const me = run;
+    const me = run, parts = text.split(', ');
+    // تصريف زمن كامل: مالوش تسجيل واحد، فبنشغّل كل تصريف ورا التاني
+    if (parts.length > 1 && !clips.has(hash(text)) && parts.every(p => clips.has(hash(p)))) {
+      for (const p of parts) {
+        await one(p, rate); if (me !== run) return;
+        await new Promise(r => setTimeout(r, 250)); if (me !== run) return;
+      }
+      return;
+    }
     if (await recorded(text, rate) || me !== run) return;
     return device(text, rate);
   }
