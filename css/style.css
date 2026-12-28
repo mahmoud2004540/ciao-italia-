@@ -2,13 +2,13 @@
 --bg:#0f0d0b;--ink:#f3ead9;--soft:#b5a78e;--stone:#1d1811;--card:#16130e;--line:#3d3222;
 --gold:#d8b46a;--metal:linear-gradient(100deg,#f3dba0,#c1924a);--on:#1a1208;--link:#e6c884;--ok:#8fd6a6;--bad:#f3a091;
 --rule:linear-gradient(90deg,#0000,#c1924a 18%,#f3dba0 50%,#c1924a 82%,#0000);
---body:'IBM Plex Sans Arabic',Tahoma,sans-serif;--title:'Aref Ruqaa','Amiri','Times New Roman',serif;--it:'Cormorant Garamond','Garamond',Georgia,serif;--r:6px}
+--body:'Cairo',Tahoma,sans-serif;--title:'Cairo',Tahoma,sans-serif;--it:'Cormorant Garamond','Garamond',Georgia,serif;--r:6px}
 *{box-sizing:border-box;min-width:0;font-variant-numeric:lining-nums!important}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 var(--body);overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
 main{flex:1}
 h1,h2,h3{font-family:var(--title);font-weight:700;line-height:1.45;margin:0;text-wrap:balance}
-h1{font-size:clamp(38px,5.2vw,58px)}h2{font-size:clamp(29px,3.8vw,40px)}h3{font-size:25px}
+h1{font-size:clamp(32px,4.6vw,48px)}h2{font-size:clamp(25px,3.2vw,34px)}h3{font-size:21px}
 p{margin:0}h1+p.soft,h3+p.soft{margin-top:10px}
 [lang=it]{font-family:var(--it);direction:ltr;unicode-bidi:isolate}
 h1[lang=it],.w[lang=it]{font-family:var(--it);font-weight:500}
@@ -48,7 +48,7 @@ input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--g
 .hero{position:relative;border-bottom:1px solid var(--line)}
 .hero .art{position:absolute;inset:0 48% 0 0;-webkit-mask:linear-gradient(90deg,#000 82%,#0000);mask:linear-gradient(90deg,#000 82%,#0000)}.hero .art svg{width:100%;height:100%;display:block}.art .f{fill:#14100a}.art .t{stroke-width:1.1;opacity:.75}.art .lit{fill:#e9c577;stroke-width:1.1}
 .hero .txt{position:relative;min-height:min(80vh,820px);width:min(43%,600px);padding:48px 0;margin-inline-start:max(4vw,calc((100vw - 1200px)/2 + 40px));display:flex;flex-direction:column;justify-content:center;gap:20px}
-.hero h1{font-size:clamp(42px,5.4vw,72px);line-height:1.4}
+.hero h1{font-size:clamp(36px,4.6vw,62px);line-height:1.35;font-weight:800}
 .hero .txt>p{max-width:42ch;font-size:18px;color:#d9cdb8}
 .hero .btn{font-size:18px;min-height:58px;padding-inline:34px}
 .hero .nums{display:flex;gap:40px;color:var(--soft);border-top:1px solid var(--line);padding-top:18px}
@@ -78,7 +78,7 @@ input[type=checkbox]{width:22px;min-height:22px;height:22px;accent-color:var(--g
 .card{background:var(--card);border-radius:var(--r);overflow:hidden;padding:0 clamp(16px,4vw,40px) clamp(24px,4vw,40px);text-align:center;display:flex;flex-direction:column;align-items:center;gap:14px;border:1px solid var(--line)}
 .card::before{content:"";align-self:stretch;height:2px;margin:0 calc(-1*clamp(16px,4vw,40px)) 26px;background:var(--rule)}
 .card .w{font-size:clamp(50px,11vw,86px);line-height:1.15;color:var(--link);overflow-wrap:anywhere}
-.card .m{font:700 clamp(28px,6vw,38px)/1.5 var(--title);color:var(--link)}
+.card .m{font:700 clamp(25px,5.4vw,34px)/1.5 var(--title);color:var(--link)}
 .card .s{font-size:clamp(24px,5vw,31px);line-height:1.5}
 mark{background:none;color:var(--link);font-weight:700}
 .pron{color:var(--soft);font-size:17px}
