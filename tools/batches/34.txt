@@ -1,0 +1,92 @@
+@C2
+tornasole|عبّاد الشمس (كاشف)|È la cartina di tornasole.|ورقة عبّاد الشمس.
+usurpazione|اغتصاب سلطة|È l'usurpazione del trono.|اغتصاب العرش.
+volumetrico|حجمي|È un calcolo volumetrico.|حساب حجم.
+tropo|صورة بلاغية|La metafora è un tropo.|الاستعارة صورة بلاغية.
+lungimirante|بعيد النظر|È una scelta lungimirante.|اختيار بعيد النظر.
+ondivago|متذبذب|È un politico ondivago.|سياسي متذبذب.
+pervicace|عنيد متشبث|È un errore pervicace.|خطأ عنيد.
+pleonastico|زايد في الكلام|È un pronome pleonastico.|ضمير زايد.
+prolisso|مطوّل ممل|È un testo prolisso.|نص مطوّل.
+pusillanime|جبان|È un uomo pusillanime.|راجل جبان.
+recondito|خفي عميق|È un significato recondito.|معنى خفي.
+refrattario|مقاوم للحرارة / رافض|È un mattone refrattario.|طوب حراري.
+sagace|فطن|È un'osservazione sagace.|ملاحظة فطنة.
+salace|لاذع بذيء|È una battuta salace.|نكتة لاذعة.
+sardonico|ساخر مُر|Ha un sorriso sardonico.|ابتسامته ساخرة.
+sibillino|غامض ملغز|È un messaggio sibillino.|رسالة غامضة.
+solipsismo|أنا وحدية|È una forma di solipsismo.|نوع من الأنا وحدية.
+stentoreo|جهوري|Ha un tono stentoreo.|صوته جهوري.
+stolido|بليد غبي|È uno sguardo stolido.|نظرة بليدة.
+subitaneo|فجائي|È un cambiamento subitaneo.|تغيّر فجائي.
+tautologia|تكرار معنى|È una pura tautologia.|تكرار مالوش معنى.
+tetragono|راسخ لا يتزعزع|È tetragono a ogni critica.|راسخ قدام أي نقد.
+ubertoso|خصيب|È un campo ubertoso.|غيط خصيب.
+ultroneo|زايد عن اللزوم (قانوني)|È un argomento ultroneo.|حجة زيادة.
+uggioso|كئيب ممطر|È un pomeriggio uggioso.|عصر كئيب ممطر.
+vacuo|أجوف|È un discorso vacuo.|كلام أجوف.
+venale|مادّي بتاع فلوس|È una persona venale.|شخص مادّي.
+veniale|هيّن (ذنب)|È un peccato veniale.|ذنب هيّن.
+verecondia|حياء|Abbassa gli occhi per verecondia.|بينزّل عينه من الحيا.
+vituperio|سب وإهانة|È un vituperio.|دي إهانة.
+zelante|متحمس لشغله زيادة|È un impiegato zelante.|موظف متحمس.
+acribia|دقة علمية شديدة|Studia le fonti con acribia.|بيدرس المصادر بدقة.
+adamantino|صلب ناصع|Ha un onore adamantino.|شرفه ناصع.
+aforisma|حكمة قصيرة|È un aforisma di Wilde.|حكمة لأوسكار وايلد.
+alacre|نشيط همّام|È un lavoratore alacre.|شغّيل همّام.
+alterco|مشادة|C'è stato un alterco.|حصلت مشادة.
+ameno|لطيف مبهج|È un luogo ameno.|مكان مبهج.
+anacoluto|انقطاع تركيب الجملة|La frase è un anacoluto.|الجملة فيها انقطاع تركيب.
+apodittico|قاطع لا يقبل نقاش|È un tono apodittico.|نبرة قاطعة.
+atavico|موروث من الأجداد|È un timore atavico.|خوف موروث.
+avulso|منفصل عن السياق|È un esempio avulso dal contesto.|مثال برا السياق.
+becero|سوقي رديء|È un linguaggio becero.|لغة سوقية.
+bieco|شرير خبيث|È uno sguardo bieco.|نظرة شريرة.
+capzioso|مخادع (سؤال)|È un quesito capzioso.|سؤال فخ.
+caustico|كاوي / لاذع|È un commento caustico.|تعليق لاذع.
+cogente|مُلزم|È una norma cogente.|قاعدة مُلزمة.
+contrito|نادم|Ha un volto contrito.|وشه ندمان.
+crasso|فادح (جهل)|È un errore crasso.|غلطة فادحة.
+defatigante|مُنهك|È una trattativa defatigante.|مفاوضات مُنهكة.
+diatriba|جدال حاد|È una vecchia diatriba.|جدال قديم.
+dirimente|حاسم فاصل|È un fatto dirimente.|عامل حاسم.
+ebete|أبله|Ha uno sguardo ebete.|نظرته بلهاء.
+edulcorare|يلطّف الحقيقة|Non edulcorare la realtà.|ماتجمّلش الواقع.
+ellittico|بيضاوي / محذوف|È un percorso ellittico.|مسار بيضاوي.
+encomiabile|جدير بالمدح|È un impegno encomiabile.|مجهود يستاهل المدح.
+epiteto|لقب / نعت|È un epiteto offensivo.|نعت جارح.
+eristico|جدلي للغلبة|È un metodo eristico.|أسلوب جدل للغلبة.
+esacerbare|يفاقم|Non esacerbare il conflitto.|ماتزوّدش الصراع.
+esecrabile|بغيض مدان|È un atto esecrabile.|فعل بغيض.
+facondia|فصاحة|Parla con facondia.|بيتكلم بفصاحة.
+fedifrago|خاين العهد|È un marito fedifrago.|جوز خاين.
+ferale|مميت مشؤوم|È una notizia ferale.|خبر مشؤوم.
+forbito|راقي (كلام)|È un linguaggio forbito.|لغة راقية.
+gaglioffo|نذل قليل الفايدة|È un gaglioffo.|ده نذل.
+iattanza|غطرسة|Risponde con iattanza.|بيرد بغطرسة.
+icastico|معبّر بقوة ووضوح|È uno stile icastico.|أسلوب معبّر.
+ignavia|تخاذل|È un peccato di ignavia.|ذنب التخاذل.
+immarcescibile|لا يذبل|È una fama immarcescibile.|شهرة مابتدبلش.
+improvvido|متهور قليل التبصر|È un gesto improvvido.|تصرف من غير تفكير.
+inane|عديم الجدوى|È uno sforzo inane.|مجهود عالفاضي.
+indefesso|لا يكل|È un ricercatore indefesso.|باحث مابيتعبش.
+inveterato|متأصل (عادة)|È un fumatore inveterato.|مدخن قديم.
+iracondo|سريع الغضب|È un uomo iracondo.|راجل عصبي.
+laido|قذر مقزز|È un individuo laido.|شخص مقزز.
+lapalissiano|بديهي جدًا|È un fatto lapalissiano.|حاجة بديهية.
+lepido|خفيف الدم|È un racconto lepido.|حكاية خفيفة الدم.
+macilento|هزيل|È un cane macilento.|كلب هزيل.
+melenso|سخيف بارد|È un film melenso.|فيلم سخيف.
+nefando|شنيع|È un delitto nefando.|جريمة شنيعة.
+obnubilare|يغيّم العقل|L'ira può obnubilare la mente.|الغضب ممكن يغيّم العقل.
+obsoleto|عفا عليه الزمن|È un modello obsoleto.|موديل قديم.
+pedissequo|مقلّد حرفيًا|È un imitatore pedissequo.|مقلّد حرفي.
+perentorio|قاطع آمر|È un ordine perentorio.|أمر قاطع.
+perspicuo|واضح جلي|È un esempio perspicuo.|مثال واضح.
+petulante|لحوح مزعج|È un bimbo petulante.|طفل زنّان.
+precipuo|أساسي|È il suo compito precipuo.|دي مهمته الأساسية.
+procrastinare|يؤجل|Smetti di procrastinare!|بطّل تأجّل!
+prodromo|بادرة|È il prodromo della crisi.|بوادر الأزمة.
+propedeutico|تمهيدي|È un corso propedeutico.|كورس تمهيدي.
+protervia|وقاحة متعجرفة|Agisce con protervia.|بيتصرف بوقاحة.
+querulo|كتير الشكوى|Ha un tono querulo.|نبرته شكّاية.
