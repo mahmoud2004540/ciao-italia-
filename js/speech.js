@@ -18,7 +18,7 @@ const Speech = (() => {
   function hash(t) { let a = 5381, b = 52711; for (const c of t) { const k = c.codePointAt(0); a = Math.imul(a, 33) ^ k; b = Math.imul(b, 31) + k | 0; } return (a >>> 0).toString(36) + (b >>> 0).toString(36); }
   function file(i) {
     if (!files.has(i)) {
-      const f = fetch(`audio/${i}.mp3`).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); });
+      const f = fetch(`audio/${i}.mp3`, { cache: 'no-cache' }).then(r => { if (!r.ok) throw r.status; return r.arrayBuffer(); });
       files.set(i, f); f.catch(() => files.delete(i));
       if (files.size > 40) files.delete(files.keys().next().value);
     }

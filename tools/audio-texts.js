@@ -1,4 +1,4 @@
-// كل النصوص اللي محتاجة صوت مسجّل، بترتيب التعلّم. الاستخدام: node tools/audio-texts.js A1,A2 > texts.json (أو verbs للتصريف)
+// كل النصوص اللي محتاجة صوت مسجّل، بترتيب التعلّم. الاستخدام: node tools/audio-texts.js A1,A2 > texts.json (أو verbs للتصريف، أو X للكلمات الإضافية)
 const fs = require('fs'); global.window = global; process.chdir(__dirname + '/..');
 for (const f of ['data/words', 'data/levels', 'data/units', 'data/verbs', 'data/more']) eval(fs.readFileSync(f + '.js', 'utf8'));
 global.Conj = eval(fs.readFileSync('js/conj.js', 'utf8') + ';Conj'); const Repeat = eval(fs.readFileSync('js/repeat.js', 'utf8') + ';Repeat');
