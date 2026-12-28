@@ -1,0 +1,725 @@
+@B1
+melagrana|رمانة|Apro una melagrana.|بفتح رمانة.
+aringa|رنجة|Mangio un'aringa affumicata.|باكل رنجة مدخنة.
+venticello|نسمة هوا|C'è un bel venticello.|فيه نسمة حلوة.
+giornataccia|يوم زي الزفت|È stata una giornataccia.|كان يوم زي الزفت.
+zoologico|(giardino) حيوانات|Andiamo al giardino zoologico.|بنروح جنينة الحيوانات.
+margarina|سمن نباتي|Uso la margarina.|بستخدم مرجرين.
+materassino|مرتبة هوا|Porto il materassino al mare.|باخد مرتبة الهوا البحر.
+tutina|سالوبيت بيبي|La tutina del bimbo è gialla.|سالوبيت البيبي أصفر.
+ciuccio|تيتينة|Il bimbo vuole il ciuccio.|البيبي عايز التيتينة.
+undicenne|عنده 11 سنة|È un ragazzino undicenne.|ولد عنده 11 سنة.
+pellicano|بجع|Il pellicano mangia il pesce.|البجع بياكل السمك.
+analcolico|من غير كحول|Vorrei un cocktail analcolico.|عايز كوكتيل من غير كحول.
+collirio|قطرة عين|Metto il collirio.|بحط قطرة.
+frisbee|فريزبي|Giochiamo a frisbee.|بنلعب فريزبي.
+libellula|يعسوب|La libellula vola sull'acqua.|اليعسوب بيطير فوق المية.
+ombretto|آي شادو|Metto un ombretto blu.|بحط آي شادو أزرق.
+prestigiatore|ساحر حفلات|Il prestigiatore tira fuori un coniglio.|الساحر بيطلّع أرنب.
+giornaletto|مجلة صغيرة|Legge un giornaletto.|بيقرا مجلة.
+catenella|سلسلة صغيرة|Ho una catenella d'oro.|عندي سلسلة دهب.
+gonnella|جيبة صغيرة|La bimba ha una gonnella rosa.|البنت لابسة جيبة وردي.
+pastificio|مصنع مكرونة|È un pastificio di Gragnano.|مصنع مكرونة من جرانيانو.
+rosticceria|محل مشويات|Compro il pollo in rosticceria.|بشتري الفراخ من محل المشويات.
+sangria|سانجريا|Beviamo la sangria.|بنشرب سانجريا.
+ottantina|حوالي تمانين|Siamo un'ottantina di persone.|إحنا حوالي تمانين شخص.
+iguana|إجوانا|L'iguana è verde.|الإجوانا خضرا.
+ghepardo|فهد|Il ghepardo è velocissimo.|الفهد سريع جدًا.
+molletta|مشبك|Mi serve una molletta.|محتاج مشبك.
+piattello|طبق صغير|Metti le noci nel piattello.|حط الجوز في الطبق.
+barboncino|كلب بودل|Ho un barboncino bianco.|عندي بودل أبيض.
+frangetta|قُصّة|Ti sta bene la frangetta.|القُصّة لايقة عليكي.
+macchinina|عربية لعبة|Il bimbo ha una macchinina rossa.|الطفل عنده عربية لعبة حمرا.
+sacchettino|كيس صغير|È un sacchettino di caramelle.|كيس حلويات.
+zanzariera|ناموسية|Dormo con la zanzariera.|بنام بالناموسية.
+fratellone|أخويا الكبير|Il mio fratellone è forte.|أخويا الكبير قوي.
+biliardino|بيبي فوت|Giochiamo a biliardino.|بنلعب بيبي فوت.
+pastina|شعرية صغيرة|Mangio la pastina in brodo.|باكل شعرية بالشوربة.
+quarantamila|أربعين ألف|Siamo quarantamila.|إحنا أربعين ألف.
+autoscuola|مدرسة سواقة|Mi iscrivo all'autoscuola.|بقدّم في مدرسة سواقة.
+fotocopiatrice|ماكينة تصوير|La fotocopiatrice è rotta.|ماكينة التصوير بايظة.
+giornalaio|بتاع الجرايد|Il giornalaio apre presto.|بتاع الجرايد بيفتح بدري.
+pescivendolo|سمّاك|Il pescivendolo ha le vongole.|السمّاك عنده جندوفلي.
+principessina|أميرة صغيرة|Sei la mia principessina.|إنتي أميرتي الصغيرة.
+tartina|كانابيه|Prendi una tartina al salmone.|خد كانابيه سلمون.
+venticinquemila|خمسة وعشرين ألف|Costa venticinquemila euro.|بخمسة وعشرين ألف يورو.
+asciugacapelli|سشوار|L'asciugacapelli è in bagno.|السشوار في الحمام.
+giardiniera|مخلل خضار|Mangio la giardiniera.|باكل مخلل خضار.
+ovetto|بيضة صغيرة|Il bimbo mangia un ovetto.|الطفل بياكل بيضة.
+tesorino|حبيب قلبي|Ciao, tesorino!|أهلًا يا حبيب قلبي!
+appartamentino|شقة صغيرة|Affitto un appartamentino.|بأجّر شقة صغيرة.
+sombrero|سومبريرو|Porta un sombrero messicano.|لابس سومبريرو مكسيكي.
+gelataio|بتاع الآيس كريم|Il gelataio è simpatico.|بتاع الآيس كريم لطيف.
+sottozero|تحت الصفر|Siamo sottozero.|إحنا تحت الصفر.
+millepiedi|أم أربعة وأربعين|C'è un millepiedi in bagno.|فيه أم أربعة وأربعين في الحمام.
+chinotto|كينوتّو (مشروب)|Bevo un chinotto.|بشرب كينوتّو.
+sonnellino|غفوة|Faccio un sonnellino.|باخد غفوة.
+pannolone|حفاضة كبار|Il nonno porta il pannolone.|الجد بيلبس حفاضة.
+dodicimila|اتناشر ألف|Sono dodicimila euro.|اتناشر ألف يورو.
+novantenne|عنده تسعين سنة|È una signora novantenne.|ست عندها تسعين سنة.
+orango|إنسان الغاب|L'orango vive nella foresta.|إنسان الغاب عايش في الغابة.
+ristorantino|مطعم صغير|Conosco un ristorantino.|أعرف مطعم صغير.
+tintarella|سمار الشمس|Che bella tintarella!|إيه السمار الحلو ده!
+anatroccolo|بطة صغيرة|È il brutto anatroccolo.|البطة القبيحة.
+autolavaggio|مغسلة عربيات|Porto l'auto all'autolavaggio.|بودّي العربية المغسلة.
+balconcino|بلكونة صغيرة|Il balconcino è fiorito.|البلكونة الصغيرة مليانة ورد.
+collutorio|غسول فم|Uso il collutorio.|بستخدم غسول الفم.
+lillà|ليلك / لافندر|È un vestito lillà.|فستان ليلك.
+stracciatella|ستراتشاتيلا|Un cono alla stracciatella!|كونو ستراتشاتيلا!
+quattrocentomila|ربعميت ألف|Vale quattrocentomila euro.|يساوي ربعميت ألف يورو.
+arancino|أرانشينو (كور رز)|Mangio un arancino siciliano.|باكل أرانشينو صقلي.
+meringa|ميرانج|La meringa è dolcissima.|الميرانج مسكّر جدًا.
+cuccetta|سرير قطر|Dormo in cuccetta.|بنام في سرير القطر.
+fiocchetto|فيونكة صغيرة|Ha un fiocchetto rosa.|لابسة فيونكة وردي.
+milkshake|ميلك شيك|Un milkshake alla fragola.|ميلك شيك فراولة.
+undicimila|حداشر ألف|Sono undicimila.|هما حداشر ألف.
+paparino|بابا حبيبي|Paparino, mi compri un gelato?|يا بابا، تشتريلي آيس كريم؟
+anaconda|أناكوندا|L'anaconda è lunghissima.|الأناكوندا طويلة أوي.
+arachide|فول سوداني|Uso l'olio di arachide.|بستخدم زيت فول سوداني.
+fototessera|صورة باسبور|Mi serve una fototessera.|محتاج صورة باسبور.
+passerotto|عصفور صغير|C'è un passerotto sul balcone.|فيه عصفور على البلكونة.
+medaglietta|ميدالية صغيرة|Il cane ha la medaglietta.|الكلب لابس ميدالية.
+ottantamila|تمانين ألف|Lo stadio ha ottantamila posti.|الاستاد فيه تمانين ألف مكان.
+seicentomila|ستميت ألف|Sono seicentomila abitanti.|ستميت ألف ساكن.
+pastasciutta|مكرونة بالصوص|Amo la pastasciutta.|بحب المكرونة.
+sposina|عروسة صغيرة|La sposina è emozionata.|العروسة متأثرة.
+attaccapanni|شماعة|Metti il cappotto sull'attaccapanni.|علّق البالطو على الشماعة.
+caffellatte|قهوة بلبن|A colazione bevo il caffellatte.|بفطر قهوة بلبن.
+golfino|بلوفر خفيف|Metti il golfino.|البس البلوفر.
+pranzetto|غدوة لطيفة|Che bel pranzetto!|إيه الغدا الحلو ده!
+scioglilingua|جملة تتلخبط في النطق|È uno scioglilingua difficile.|جملة صعب تتنطق.
+tennistavolo|بينج بونج|Gioco a tennistavolo.|بلعب بينج بونج.
+caricabatteria|شاحن|Dov'è il caricabatteria?|فين الشاحن؟
+cinquecentomila|نص مليون|Costa cinquecentomila euro.|بنص مليون يورو.
+apriscatole|فتّاحة علب|Mi passi l'apriscatole?|تناولني فتاحة العلب؟
+evidenziatore|قلم هايلايت|Sottolineo con l'evidenziatore.|بعلّم بالهايلايت.
+giacchetto|جاكيت خفيف|Prendo il giacchetto.|باخد الجاكيت الخفيف.
+gattone|قط كبير|Che bel gattone!|إيه القط الكبير الحلو ده!
+dromedario|جمل بسنام واحد|Il dromedario ha una gobba.|الجمل العربي بسنام واحد.
+giocattolino|لعبة صغيرة|Ho un giocattolino per te.|عندي لعبة صغيرة ليك.
+@B2
+affittacamere|مؤجّر أوض|È un affittacamere onesto.|مؤجّر أوض أمين.
+starnutire|يعطس|La polvere mi fa starnutire.|التراب بيعطّسني.
+gironzolare|يتمشى من غير هدف|Mi piace gironzolare in centro.|بحب أتمشى في وسط البلد.
+balbettare|يتهته|L'ansia lo fa balbettare.|القلق بيخليه يتهته.
+borbottare|يبرطم|Smetti di borbottare!|بطّل تبرطم!
+brontolare|يتذمر|Il nonno ama brontolare.|جدي بيحب يتذمر.
+spettegolare|ينم|Amano spettegolare.|بيحبوا ينمّوا.
+sgridare|يزعّق لـ|Non mi sgridare!|ماتزعقليش!
+imbiancare|يبيّض حيطان|Devo imbiancare la cucina.|لازم أبيّض المطبخ.
+schiarire|يفتّح لون|Vuole schiarire i capelli.|عايزة تفتّح شعرها.
+squadrare|يبص من فوق لتحت|Mi iniziò a squadrare.|بدأ يبصلي من فوق لتحت.
+surgelare|يجمّد أكل|Puoi surgelare il pane.|تقدر تجمّد العيش.
+indispettire|يغيظ|Lo fa per indispettire.|بيعملها عشان يغيظ.
+sbucciare|يقشّر|Devi sbucciare la patata.|لازم تقشّر البطاطس.
+sciacquare|يشطف|Devi sciacquare i piatti.|لازم تشطف الأطباق.
+pettinare|يسرّح|Mi devo pettinare.|لازم أسرّح شعري.
+sciupare|يبهدل / يضيّع|Attento a non sciupare il vestito.|خد بالك ماتبهدلش الفستان.
+arrostire|يحمّر/يشوي|Fai arrostire la carne.|اشوي اللحمة.
+infornare|يدخّل الفرن|È ora di infornare la torta.|وقت ندخّل التورتة الفرن.
+inzuppare|يغمّس|Mi piace inzuppare i biscotti.|بحب أغمّس البسكوت.
+massaggiare|يدلّك|Mi puoi massaggiare la schiena?|ممكن تدلّكلي ضهري؟
+vuotare|يفضّي|Devo vuotare il cestino.|لازم أفضّي السلة.
+socchiudere|يوارب|Prova a socchiudere la porta.|حاول توارب الباب.
+annaffiare|يسقي زرع|Devo annaffiare i fiori.|لازم أسقي الورد.
+innaffiare|يروي|È ora di innaffiare l'orto.|وقت نروي الجنينة.
+sbafare|ياكل ببلاش|Viene solo a sbafare.|جاي ياكل ببلاش بس.
+allucinare|يهلوس|La febbre lo fa allucinare.|السخونية بتخليه يهلوس.
+scongelare|يفك التجميد|Devi scongelare il pollo.|لازم تفك الفراخ.
+grigliare|يشوي على الجريل|Mi piace grigliare il pesce.|بحب أشوي السمك.
+insaporire|يدي طعم|L'aglio serve a insaporire.|التوم بيدي طعم.
+ipotecare|يرهن|Devo ipotecare la casa.|لازم أرهن البيت.
+sbiancare|يبيّض|Voglio sbiancare i denti.|عايز أبيّض سناني.
+smanettare|يلعب في كمبيوتر (عامية)|Ama smanettare al computer.|بيحب يلعب في الكمبيوتر.
+sdoppiare|يقسم اتنين|Devono sdoppiare la classe.|لازم يقسموا الفصل.
+svitare|يفك مسمار|Devo svitare la lampadina.|لازم أفك اللمبة.
+zoppicare|يعرج|Lo vedo zoppicare.|شايفه بيعرج.
+barcollare|يترنّح|L'ubriaco inizia a barcollare.|السكران بدأ يترنّح.
+bisticciare|يتخانق خناقات صغيرة|Non fate che bisticciare.|مابتبطلوش خناق.
+scomodità|عدم راحة|È una vera scomodità.|حاجة مش مريحة.
+strapagare|يدفع بزيادة|Non voglio strapagare.|مش عايز أدفع زيادة.
+bisbigliare|يهمس|Li sento bisbigliare.|سامعهم بيهمسوا.
+ammaccare|يخبّط (عربية)|Non mi ammaccare la macchina!|ماتخبّطليش العربية!
+appassire|يدبل|Il caldo fa appassire i fiori.|الحر بيدبّل الورد.
+svolazzare|يرفرف|Vedo svolazzare una farfalla.|شايف فراشة بترفرف.
+patteggiare|يعمل صفقة قضائية|L'imputato vuole patteggiare.|المتهم عايز صفقة.
+messaggiare|يبعت رسايل|Passa il tempo a messaggiare.|بيقضي وقته يبعت رسايل.
+schiaffeggiare|يضرب بالقلم|Lo voleva schiaffeggiare.|كانت عايزة تضربه بالقلم.
+sbuffare|ينفخ من الزهق|Smettila di sbuffare!|بطّل نفخ!
+frusciare|يحفّ (ورق/شجر)|Sento frusciare le foglie.|سامع حفيف الورق.
+canticchiare|يدندن|Mi piace canticchiare.|بحب أدندن.
+imbrattare|يلطّخ|È vietato imbrattare i muri.|ممنوع تلطيخ الحيطان.
+guastare|يبوّظ|Non voglio guastare la festa.|مش عايز أبوّظ الحفلة.
+lampeggiare|يومض|La spia inizia a lampeggiare.|اللمبة بدأت تومض.
+puttaniere|نسوانجي (لفظ نابي)|È un puttaniere.|ده نسوانجي.
+saltellare|يتنطط|Il bimbo ama saltellare.|الطفل بيحب يتنطط.
+scarabocchiare|يشخبط|Non scarabocchiare sul muro!|ماتشخبطش على الحيطة!
+ipnotizzare|ينوّم مغناطيسيًا|Mi vuole ipnotizzare.|عايز ينوّمني.
+maestosità|جلال|È la maestosità delle Alpi.|جلال الألب.
+inceppare|يعلّق (ماكينة)|La carta fa inceppare la stampante.|الورق بيعلّق الطابعة.
+stentare|يعاني عشان|Sembra stentare a capire.|شكله بيفهم بالعافية.
+appesantire|يتقّل|Non voglio appesantire lo zaino.|مش عايز أتقّل الشنطة.
+pernottare|يبات|Vogliamo pernottare a Siena.|عايزين نبات في سيينا.
+ronzare|يزنّ (نحل)|Sento ronzare una zanzara.|سامع ناموسة بتزن.
+impacchettare|يغلّف|Devo impacchettare i regali.|لازم أغلّف الهدايا.
+ammanettare|يكلبش|Lo stanno per ammanettare.|هيكلبشوه.
+grandinare|تمطر برد|Inizia a grandinare.|بدأت تنزل برد.
+pronosticare|يتوقع|È difficile pronosticare il vincitore.|صعب نتوقع الكسبان.
+@C1
+vernacolo|لهجة محلية|È una commedia in vernacolo.|كوميديا باللهجة.
+affinamento|صقل|È l'affinamento del vino.|تعتيق النبيت.
+alabastro|مرمر|È un vaso di alabastro.|فازة مرمر.
+alpaca|ألباكا|È un maglione di alpaca.|بلوفر ألباكا.
+ampolla|قنينة زيت/خل|L'ampolla dell'olio è vuota.|قنينة الزيت فاضية.
+autotrasportatore|سواق نقل|È un autotrasportatore.|سواق نقل.
+biscia|حنش غير سام|La biscia non è velenosa.|الحنش مش سام.
+botulino|بوتوكس|Si è fatta il botulino.|عملت بوتوكس.
+breviario|كتاب صلوات|Il prete legge il breviario.|القسيس بيقرا كتاب الصلوات.
+burrascoso|عاصف|È un rapporto burrascoso.|علاقة عاصفة.
+cagasotto|جبان (لفظ نابي)|Sei un cagasotto!|إنت جبان!
+carpenteria|حدادة/نجارة إنشاءات|Lavora in carpenteria.|بيشتغل في الحدادة.
+catarro|بلغم|Ho il catarro.|عندي بلغم.
+cilecca|(fare) يخيب|Ha fatto cilecca.|خاب.
+debacle|هزيمة ساحقة|È stata una debacle.|كانت هزيمة ساحقة.
+dentino|سنة لبنية|Ha perso un dentino.|وقعتله سنة.
+diuretico|مدر للبول|Il tè è diuretico.|الشاي مدر للبول.
+divisorio|فاصل (حيطة)|È un muro divisorio.|حيطة فاصلة.
+enogastronomia|أكل ونبيت|È un tour di enogastronomia.|جولة أكل ونبيت.
+erboristeria|عطارة|Compro la tisana in erboristeria.|بشتري الأعشاب من العطار.
+facsimile|نموذج طبق الأصل|È un facsimile della scheda.|نموذج من ورقة التصويت.
+feretro|نعش|Portano il feretro a spalla.|شايلين النعش على كتافهم.
+figlioletta|بنت صغيرة|Cammina con la figlioletta.|بيتمشى مع بنته الصغيرة.
+flanella|فانيلا (قماش)|È una camicia di flanella.|قميص فانيلا.
+ganzo|جامد (توسكانا)|Che ganzo!|إيه الجمال ده!
+giocabile|يتلعب|È una demo giocabile.|ديمو يتلعب.
+goliardico|بتاع هزار طلبة|È uno scherzo goliardico.|هزار طلبة.
+grammatico|عالم نحو|È un grammatico latino.|عالم نحو لاتيني.
+guardone|بصّاص|È un guardone.|ده بصّاص.
+imbottitura|حشو|L'imbottitura è di piume.|الحشو ريش.
+inespugnabile|لا يُقتحم|È una fortezza inespugnabile.|قلعة ماتتاخدش.
+inodoro|بلا ريحة|Il gas è inodoro.|الغاز مالوش ريحة.
+irradiazione|إشعاع|È l'irradiazione solare.|إشعاع الشمس.
+irreprensibile|فوق اللوم|Ha un comportamento irreprensibile.|سلوكه مافيهوش غلطة.
+ligio|ملتزم|È ligio al dovere.|ملتزم بواجبه.
+livellamento|تسوية|È il livellamento del suolo.|تسوية الأرض.
+lucignolo|فتيلة شمعة|Accendi il lucignolo.|ولّع الفتيلة.
+maluccio|مش كويس أوي|Sto maluccio.|مش كويس أوي.
+minimalismo|بساطة (تيار)|Amo il minimalismo.|بحب البساطة.
+nerastro|مسودّ|È un liquido nerastro.|سائل مسودّ.
+nobildonna|سيدة نبيلة|È una nobildonna romana.|سيدة نبيلة رومانية.
+nordafricano|شمال أفريقي|È un piatto nordafricano.|طبق شمال أفريقي.
+ostetrico|توليدي|È un reparto ostetrico.|قسم ولادة.
+panamense|من بنما|È un canale panamense.|قناة في بنما.
+paradisiaco|فردوسي|È un posto paradisiaco.|مكان زي الجنة.
+paratia|حاجز سفينة|La paratia blocca l'acqua.|الحاجز بيوقف المية.
+passabile|مقبول|Il film è passabile.|الفيلم ماشي حاله.
+petrolchimico|بتروكيماوي|È un polo petrolchimico.|مجمّع بتروكيماويات.
+piegatura|ثنية|È la piegatura del foglio.|ثنية الورقة.
+pignone|ترس صغير|La catena gira sul pignone.|الجنزير بيلف على الترس.
+polietilene|بولي إيثيلين|Il sacco è di polietilene.|الكيس بولي إيثيلين.
+pomello|أكرة|Gira il pomello.|لف الأكرة.
+pompaggio|ضخ|È una stazione di pompaggio.|محطة ضخ.
+rabarbaro|راوند|È una caramella al rabarbaro.|بونبون راوند.
+ragazzaccio|ولد شقي|È un ragazzaccio.|ولد شقي.
+ranocchio|ضفدع صغير|Il ranocchio salta nello stagno.|الضفدع بينط في البركة.
+redazionale|تحريري|È un errore redazionale.|غلطة تحرير.
+reticente|متكتّم|Il teste è reticente.|الشاهد متكتّم.
+riprovazione|استهجان|Mi guarda con riprovazione.|بيبصلي باستهجان.
+ruffiano|متملق|Sei un ruffiano!|إنت متملق!
+scaltro|داهية|È un politico scaltro.|سياسي داهية.
+scaricatore|عتّال|È uno scaricatore di porto.|عتّال في المينا.
+sceneggiatrice|كاتبة سيناريو|È una sceneggiatrice nota.|كاتبة سيناريو معروفة.
+schermaglia|مناوشة كلامية|È una schermaglia verbale.|مناوشة كلام.
+schioppo|بندقية قديمة|È a un tiro di schioppo.|على مرمى حجر.
+schizzinoso|قرّيف|Non fare lo schizzinoso!|ماتعملش فيها قرّيف!
+scià|شاه|Lo scià lasciò l'Iran.|الشاه ساب إيران.
+sconnesso|مفكك|È un discorso sconnesso.|كلام مفكك.
+scottatura|حرق شمس|Ho una scottatura sulla spalla.|عندي حرق على كتفي.
+siffatto|مثل هذا|Un uomo siffatto non esiste.|راجل زي كده مش موجود.
+sommatoria|مجموع كلي|È una sommatoria di errori.|مجموعة أخطاء.
+sovrapponibile|متطابق|Il risultato è sovrapponibile.|النتيجة متطابقة.
+stipsi|إمساك (طبي)|Soffre di stipsi.|عنده إمساك.
+strapieno|مليان على آخره|Il treno è strapieno.|القطر مليان على آخره.
+stravolgimento|قلب رأس على عقب|È uno stravolgimento dei fatti.|قلب للحقايق.
+tatuatore|بتاع تاتو|Il tatuatore disegna un'ancora.|بتاع التاتو بيرسم هلب.
+teocrazia|حكم ديني|È una teocrazia.|حكم ديني.
+umanoide|شبه بشري|È un robot umanoide.|روبوت شبه بشري.
+verza|كرنب سافوي|È una zuppa di verza.|شوربة كرنب.
+voltagabbana|بتاع مصلحته|È un voltagabbana.|بيقلب حسب المصلحة.
+zabaione|زبايوني|È zabaione al Marsala.|زبايوني بالمارسالا.
+abilissimo|شاطر جدًا|È un abilissimo artigiano.|حرفي شاطر جدًا.
+anfetamina|أمفيتامين|L'anfetamina è una droga.|الأمفيتامين مخدر.
+arcidiocesi|أبرشية كبرى|È l'arcidiocesi di Milano.|أبرشية ميلانو.
+argilloso|طيني|È un terreno argilloso.|أرض طينية.
+bagarre|هرج ومرج|È scoppiata la bagarre in aula.|حصل هرج في القاعة.
+banditismo|قطع طريق|È il banditismo sardo.|قطّاع طرق سردينيا.
+bargello|قصر الشرطة القديم|Il Bargello è un museo di Firenze.|البارجيللو متحف في فلورنسا.
+battigia|خط المية على الشط|Cammino sulla battigia.|بتمشى على حرف المية.
+bianchetto|كوريكتور|Correggo col bianchetto.|بصلّح بالكوريكتور.
+bipede|ثنائي القدم|L'uomo è un bipede.|الإنسان بيمشي على رجلين.
+bitume|بيتومين|La strada è coperta di bitume.|الطريق متغطي بيتومين.
+bricolage|شغل يدوي في البيت|Amo il bricolage.|بحب الشغل اليدوي.
+campiello|ميدان صغير بالبندقية|Il bar è nel campiello.|القهوة في الميدان الصغير.
+capoverso|بداية فقرة|Leggi il secondo capoverso.|اقرا الفقرة التانية.
+catartico|تطهيري|È un pianto catartico.|عياط بيريّح.
+catodico|(tubo) كاثودي|È un tubo catodico.|أنبوبة كاثود.
+chiacchiericcio|رغي خفيف|C'è un chiacchiericcio in classe.|فيه رغي في الفصل.
+climatizzazione|تكييف هوا|È l'impianto di climatizzazione.|جهاز التكييف.
+contemplativo|تأملي|È un momento contemplativo.|لحظة تأمل.
+convertibile|قابل للتحويل|È un divano convertibile.|كنبة بتتحول.
+coronarico|تاجي|È un bypass coronarico.|عملية شريان تاجي.
+decolonizzazione|إنهاء استعمار|È la decolonizzazione africana.|إنهاء استعمار أفريقيا.
+delazione|وشاية|È stata una delazione.|كانت وشاية.
+dirottamento|خطف طيارة|È il dirottamento di un aereo.|خطف طيارة.
+ellisse|قطع ناقص|L'orbita è un'ellisse.|المدار قطع ناقص.
+feticista|فيتيشي|È un feticista.|عنده فيتيش.
+formalizzazione|إضفاء رسمية|È la formalizzazione dell'offerta.|جعل العرض رسمي.
+frantumazione|تفتيت|È la frantumazione della roccia.|تفتيت الصخر.
+galeone|جاليون|Il galeone trasporta l'oro.|السفينة شايلة دهب.
+giubba|سترة عسكرية|È una giubba rossa.|سترة حمرا.
+glorificazione|تمجيد|È la glorificazione della guerra.|تمجيد للحرب.
+grattacapo|همّ|È un bel grattacapo.|وجع دماغ.
+incolume|سالم|È uscito incolume.|طلع سليم.
+indomabile|لا يُروّض|È un cavallo indomabile.|حصان مايتروّضش.
+indurimento|تصلّب|È l'indurimento del muscolo.|تصلّب العضلة.
+ipotermia|انخفاض حرارة الجسم|È morto di ipotermia.|مات من البرد.
+irraggiamento|تعرض للإشعاع|È l'irraggiamento solare.|إشعاع شمسي.
+istologia|علم الأنسجة|È un esame di istologia.|امتحان أنسجة.
+legnoso|خشبي القوام|Il sapore è legnoso.|الطعم خشبي.
+leninismo|لينينية|È la dottrina del leninismo.|فكر اللينينية.
+lichene|أشنة|Il lichene cresce sulla roccia.|الأشنة بتطلع على الصخر.
+magrezza|نحافة|È una magrezza eccessiva.|نحافة زايدة.
+mandorlo|شجرة لوز|Il mandorlo è in fiore.|اللوز مزهّر.
+mercificazione|تسليع|È la mercificazione del corpo.|تسليع الجسد.
+metadone|ميثادون|Prende il metadone.|بياخد ميثادون.
+microorganismo|كائن دقيق|È un microorganismo utile.|كائن دقيق مفيد.
+minareto|مئذنة|Il minareto è altissimo.|المئذنة عالية أوي.
+monco|مبتور إيد|È monco di una mano.|إيده مقطوعة.
+mortorio|جنازة (قاعدة مملة)|La festa è un mortorio.|الحفلة كأنها عزا.
+mugnaio|طحّان|Il mugnaio macina il grano.|الطحّان بيطحن القمح.
+obbligazionario|خاص بالسندات|È un fondo obbligazionario.|صندوق سندات.
+occhialino|نضارة سباحة|Metti l'occhialino da nuoto.|البس نضارة العوم.
+organigramma|هيكل تنظيمي|È l'organigramma aziendale.|الهيكل التنظيمي.
+ortografico|إملائي|È un errore ortografico.|غلطة إملائية.
+osteoporosi|هشاشة عظام|La nonna ha l'osteoporosi.|جدتي عندها هشاشة.
+pelvi|حوض (جسم)|È una frattura della pelvi.|كسر في الحوض.
+perfezionista|بتاع كماليات|Sono un perfezionista.|بحب الكمال.
+piumaggio|ريش|Il pavone ha un bel piumaggio.|الطاووس ريشه حلو.
+polifonia|تعدد أصوات|È la polifonia del Rinascimento.|بوليفونية عصر النهضة.
+popolarissimo|شعبي جدًا|È un cantante popolarissimo.|مغني محبوب جدًا.
+porcello|خنزير|Il porcello è nel fango.|الخنزير في الطين.
+porcospino|قنفد|Il porcospino si chiude a palla.|القنفد بيتكوّر.
+rendicontazione|تقديم كشف حساب|È la rendicontazione delle spese.|كشف حساب المصاريف.
+reticenza|تكتّم|La sua reticenza è sospetta.|تكتّمه مريب.
+rilegatura|تجليد|La rilegatura è rovinata.|التجليد بايظ.
+ritardatario|بيتأخر دايمًا|È un ritardatario cronico.|بيتأخر على طول.
+rompiscatole|رخم|Sei un rompiscatole!|إنت رخم!
+ruandese|رواندي|È un profugo ruandese.|لاجئ رواندي.
+savoiardo|بسكوت سافوياردي|Bagna il savoiardo nel caffè.|غمّس البسكوت في القهوة.
+scafo|بدن سفينة|Lo scafo è danneggiato.|بدن السفينة متضرر.
+scialbo|باهت|È un personaggio scialbo.|شخصية باهتة.
+secondino|سجّان|Il secondino apre la cella.|السجّان بيفتح الزنزانة.
+smacco|إهانة هزيمة|È stato uno smacco.|كانت إهانة.
+sottigliezza|تفصيلة دقيقة|È una sottigliezza.|دي تفصيلة دقيقة.
+spadaccino|مبارز بالسيف|È un abile spadaccino.|مبارز شاطر.
+statuario|تمثالي|Ha un fisico statuario.|جسمه زي التمثال.
+stragiudiziale|خارج المحكمة|È un accordo stragiudiziale.|اتفاق بره المحكمة.
+telecronista|معلق رياضي|Il telecronista urla «Gol!»|المعلق بيصرخ «جول!»
+telegrafico|برقي مختصر|È uno stile telegrafico.|أسلوب مختصر.
+termoelettrico|كهروحراري|È un impianto termoelettrico.|محطة كهروحرارية.
+titanico|جبار|È uno sforzo titanico.|مجهود جبار.
+turchino|أزرق فيروزي|È la Fata dal capello turchino.|جنية الشعر الأزرق.
+vestizione|إلباس (طقس)|È la vestizione del torero.|إلباس المصارع.
+vomitevole|مقرف|È un odore vomitevole.|ريحة تقرف.
+vorace|شره|È un animale vorace.|حيوان شره.
+allarmismo|إثارة ذعر|Basta con l'allarmismo.|كفاية تهويل.
+alleggerimento|تخفيف|È un alleggerimento fiscale.|تخفيف ضريبي.
+appiattimento|تسطيح|È un appiattimento culturale.|تسطيح ثقافي.
+asburgico|هابسبورجي|È l'impero asburgico.|إمبراطورية الهابسبورج.
+azzeramento|تصفير|È l'azzeramento del debito.|تصفير الدين.
+bimestre|شهرين|Pago ogni bimestre.|بدفع كل شهرين.
+carrozzella|كرسي بعجل / حنطور|È in carrozzella.|على كرسي متحرك.
+chilogrammo|كيلوجرام|Pesa un chilogrammo.|وزنه كيلو.
+chilometrico|طويل بالكيلومترات|È un tema chilometrico.|موضوع طويل أوي.
+coppietta|كابل صغير|È una coppietta di fidanzati.|كابل مخطوبين.
+corpetto|بوستيه|Il corpetto è ricamato.|البوستيه مطرّز.
+cubico|مكعّب|È un blocco cubico.|كتلة مكعبة.
+decoratore|مزخرف|Il decoratore dipinge il soffitto.|المزخرف بيرسم السقف.
+degenerativo|تنكّسي|È un male degenerativo.|مرض تنكّسي.
+denigrazione|تشويه سمعة|È una campagna di denigrazione.|حملة تشويه.
+disintegrazione|تفتت|È la disintegrazione dell'URSS.|تفكك الاتحاد السوفيتي.
+ecuadoriano|من الإكوادور|È un cacao ecuadoriano.|كاكاو من الإكوادور.
+enzimatico|إنزيمي|È un processo enzimatico.|عملية إنزيمية.
+esalazione|انبعاث أبخرة|È un'esalazione tossica.|أبخرة سامة.
+fanciullezza|طفولة (أدبي)|È un ricordo di fanciullezza.|ذكرى طفولة.
+francofono|ناطق بالفرنسية|È un paese francofono.|بلد فرانكوفوني.
+fuoricampo|خارج الكادر|È una voce fuoricampo.|صوت من بره الكادر.
+geco|برص|C'è un geco sul muro.|فيه برص على الحيطة.
+grigiastro|رمادي باهت|È un cielo grigiastro.|سما رمادي.
+ideatrice|صاحبة الفكرة|È l'ideatrice del progetto.|صاحبة فكرة المشروع.
+impresentabile|مايتقابلش بيه حد|Oggi sono impresentabile.|شكلي مايتشافش النهارده.
+incenerimento|حرق نفايات|È l'incenerimento dei rifiuti.|حرق الزبالة.
+incrostazione|ترسّب جير|C'è un'incrostazione nel tubo.|فيه جير في الماسورة.
+indecifrabile|لا يُفك|È una scrittura indecifrabile.|خط مايتقريش.
+infanticidio|قتل طفل|È un caso di infanticidio.|قضية قتل طفل.
+infrasettimanale|وسط الأسبوع|È un turno infrasettimanale.|جولة وسط الأسبوع.
+ingordigia|طمع وشراهة|Mangia con ingordigia.|بياكل بشراهة.
+inimicizia|عداوة|C'è inimicizia tra loro.|فيه عداوة بينهم.
+interpellanza|استجواب برلماني|Ha presentato un'interpellanza.|قدّم استجواب.
+inviso|مكروه من|È inviso al popolo.|مكروه من الشعب.
+liquidatore|مصفّي|È il liquidatore della società.|مصفّي الشركة.
+loculo|فتحة دفن|Il loculo è in alto.|فتحة الدفن فوق.
+lucernario|شباك في السقف|La luce entra dal lucernario.|النور داخل من شباك السقف.
+mammografia|أشعة ثدي|Devo fare la mammografia.|لازم أعمل أشعة ثدي.
+marsigliese|من مرسيليا|La Marsigliese è l'inno francese.|المارسييز نشيد فرنسا.
+migliorabile|يقبل التحسين|Il testo è migliorabile.|النص ممكن يتحسن.
+monsone|رياح موسمية|Arriva il monsone.|جاي موسم الأمطار.
+multilaterale|متعدد الأطراف|È un accordo multilaterale.|اتفاق متعدد الأطراف.
+multiuso|متعدد الاستخدام|È un coltello multiuso.|سكينة متعددة الاستخدام.
+officinale|طبي (نبات)|È una pianta officinale.|نبات طبي.
+oscurantismo|ظلامية|È un'epoca di oscurantismo.|عصر ظلام.
+paracadutismo|قفز بالمظلة|Fa paracadutismo.|بيقفز بالمظلة.
+perlustrazione|تفقّد منطقة|È un giro di perlustrazione.|جولة تفقّد.
+pinzetta|ملقاط|Mi serve la pinzetta.|محتاج ملقاط.
+plusvalore|فائض قيمة|Marx parla di plusvalore.|ماركس بيتكلم عن فائض القيمة.
+presumibile|يُفترض|È presumibile che venga.|يُفترض إنه ييجي.
+preterintenzionale|غير متعمد (قتل)|È omicidio preterintenzionale.|ضرب أفضى لموت.
+pungiglione|زبانة|L'ape perde il pungiglione.|النحلة بتفقد زبانتها.
+riaffermazione|تأكيد من جديد|È la riaffermazione di un principio.|تأكيد مبدأ.
+riciclabile|قابل للتدوير|Il vetro è riciclabile.|الإزاز بيتدوّر.
+rimorchiatore|قاطرة بحرية|Il rimorchiatore tira la nave.|القاطرة بتسحب السفينة.
+ripugnanza|اشمئزاز|Provo ripugnanza.|حاسس باشمئزاز.
+risatina|ضحكة صغيرة|Si sente una risatina.|بنسمع ضحكة صغيرة.
+riverenza|انحناء احترام|Fa una riverenza.|بيعمل انحناءة.
+sammarinese|من سان مارينو|È un francobollo sammarinese.|طابع من سان مارينو.
+scaricabarile|رمي المسؤولية|Basta con lo scaricabarile!|كفاية رمي مسؤولية!
+scollamento|انفصال|È uno scollamento dalla realtà.|انفصال عن الواقع.
+sincope|إغماء|Ha avuto una sincope.|أغمي عليه.
+sottocosto|تحت التكلفة|È venduto sottocosto.|متباع بأقل من التكلفة.
+stuolo|جحفل|È uno stuolo di ammiratori.|جحفل معجبين.
+tabasco|تاباسكو|Metti il tabasco.|حط تاباسكو.
+tenaglia|كماشة|Prendi la tenaglia.|خد الكماشة.
+tracciabile|قابل للتتبع|È un pagamento tracciabile.|دفع بيتتبع.
+tritolo|تي إن تي|Usarono il tritolo.|استخدموا تي إن تي.
+valdostano|من فالي دا أوستا|È un formaggio valdostano.|جبنة من وادي أوستا.
+viavai|رايح جاي|C'è un viavai continuo.|فيه رايح جاي على طول.
+acquarello|لوحة ألوان مية|Ho dipinto un acquarello.|رسمت لوحة ألوان مية.
+affondamento|إغراق|È l'affondamento della nave.|غرق السفينة.
+afoso|حر ورطوبة|È un pomeriggio afoso.|بعد الضهر كاتم.
+amorale|بلا أخلاق|È un personaggio amorale.|شخصية بلا أخلاق.
+antisismico|مضاد زلازل|È un edificio antisismico.|مبنى مضاد للزلازل.
+autocoscienza|وعي بالذات|È un gruppo di autocoscienza.|جماعة وعي ذاتي.
+avvilente|مُحبط|È una scena avvilente.|مشهد محبط.
+baronale|خاص بالبارون|È un palazzo baronale.|قصر البارون.
+bruciapelo|(a bruciapelo) من مسافة صفر|Gli spara a bruciapelo.|بيضربه من قريب.
+calibrazione|معايرة|È la calibrazione dello schermo.|معايرة الشاشة.
+canalizzazione|شق قنوات|È la canalizzazione delle acque.|توجيه المية في قنوات.
+cavalluccio|حصان صغير|È un cavalluccio marino.|حصان البحر.
+ciocco|كتلة خشب للنار|Metti un ciocco nel camino.|حط كتلة خشب في المدفأة.
+coproduzione|إنتاج مشترك|È una coproduzione italo-francese.|إنتاج إيطالي فرنساوي.
+corpulento|بدين|È un uomo corpulento.|راجل بدين.
+dissolvenza|تلاشي (سينما)|È una dissolvenza in nero.|تلاشي للأسود.
+effrazione|كسر باب للسرقة|C'è un segno di effrazione.|فيه أثر كسر.
+elettrificazione|كهربة|È l'elettrificazione della linea.|كهربة الخط.
+endocrino|غددي|È il sistema endocrino.|جهاز الغدد الصماء.
+epigramma|بيت شعر ساخر|È un epigramma di Marziale.|إبيجرام لمارتيال.
+facilitazione|تسهيل|È una facilitazione di pagamento.|تسهيل في الدفع.
+freudiano|فرويدي|È un lapsus freudiano.|زلة فرويدية.
+giara|جرة كبيرة|La giara è piena d'olio.|الجرة مليانة زيت.
+gretto|ضيق الأفق|È un uomo gretto.|راجل ضيق الأفق.
+grigiore|رتابة رمادية|È il grigiore di novembre.|كآبة نوفمبر.
+guantone|جوانتي ملاكمة|Il pugile infila il guantone.|الملاكم بيلبس الجوانتي.
+haitiano|من هايتي|È un pittore haitiano.|رسام من هايتي.
+idealizzazione|مثالية زايدة|È un'idealizzazione dell'amore.|نظرة مثالية للحب.
+immunologia|علم المناعة|È un corso di immunologia.|كورس مناعة.
+impalpabile|لا يُلمس|È una polvere impalpabile.|بودرة ناعمة جدًا.
+improduttivo|غير منتج|È un incontro improduttivo.|اجتماع مالوش فايدة.
+incandescenza|توهّج|È una lampada a incandescenza.|لمبة متوهجة.
+incantatore|حاوي / ساحر|È un incantatore di serpenti.|حاوي تعابين.
+incolpevole|بريء|È una vittima incolpevole.|ضحية بريئة.
+inderogabile|لا استثناء فيه|È un termine inderogabile.|ميعاد مايتأجلش.
+indisponibile|غير متاح|Il prodotto è indisponibile.|المنتج مش متاح.
+intramontabile|لا يزول|È un classico intramontabile.|كلاسيك مابيقدمش.
+ipotecario|رهني|È un mutuo ipotecario.|قرض رهن.
+lacunoso|ناقص|È un testo lacunoso.|نص ناقص.
+lirismo|غنائية شعرية|È un romanzo pieno di lirismo.|رواية شاعرية.
+liuteria|صناعة كمنجات|È la liuteria di Cremona.|صناعة الكمنجات في كريمونا.
+ludoteca|مكتبة ألعاب|I bimbi vanno in ludoteca.|العيال بيروحوا مركز الألعاب.
+lunotto|إزاز ورا العربية|Pulisci il lunotto.|نضّف الإزاز الخلفي.
+maneggevole|سهل التحكم|È un'auto maneggevole.|عربية سهلة.
+maschiaccio|بنت مسترجلة|Da piccola era un maschiaccio.|وهي صغيرة كانت مسترجلة.
+montacarichi|أسانسير بضايع|Usa il montacarichi.|استخدم أسانسير البضايع.
+nubifragio|سيول|È stato un nubifragio.|كانت سيول.
+paraffina|برافين|La candela è di paraffina.|الشمعة برافين.
+parrucchino|باروكة رجالي|Porta il parrucchino.|لابس باروكة.
+plurimo|متعدد|È un omicidio plurimo.|قتل متعدد.
+poltroncina|كرسي مسرح|La poltroncina è di velluto.|الكرسي قطيفة.
+popolamento|تعمير بالسكان|È il popolamento dell'isola.|تعمير الجزيرة.
+prora|مقدمة سفينة|Sta a prora.|واقف في المقدمة.
+provetto|متمرّس|È un cuoco provetto.|طباخ متمرّس.
+riabilitativo|تأهيلي|È un centro riabilitativo.|مركز تأهيل.
+rugoso|مجعّد|Ha un viso rugoso.|وشه مجعّد.
+schiaffone|قلم جامد|Gli ha dato uno schiaffone.|اداله قلم جامد.
+scibile|معارف البشر|Conosce tutto lo scibile umano.|عارف كل معارف البشر.
+semidio|نصف إله|Ercole era un semidio.|هرقل كان نصف إله.
+spasmodico|متلهف محموم|È un ritmo spasmodico.|إيقاع محموم.
+supino|على ضهره|Dorme supino.|بينام على ضهره.
+tirannide|طغيان|Si ribellano alla tirannide.|بيثوروا على الطغيان.
+vicepresidenza|نيابة الرئاسة|È candidato alla vicepresidenza.|مرشح لنيابة الرئيس.
+adultera|زانية|È accusata di essere adultera.|متهمة بالزنا.
+antisociale|معاد للمجتمع|È un comportamento antisociale.|سلوك معاد للمجتمع.
+apatico|بليد المشاعر|È un ragazzo apatico.|ولد بليد.
+avvisaglia|بوادر|È la prima avvisaglia di crisi.|أول بوادر الأزمة.
+beneventano|من بينيفينتو|È un liquore beneventano.|مشروب من بينيفينتو.
+brigatista|عضو الألوية الحمرا|Era un brigatista rosso.|كان من الألوية الحمرا.
+calzettone|شراب طويل|Porta il calzettone bianco.|لابس شراب طويل أبيض.
+cambogiano|كمبودي|È un tempio cambogiano.|معبد كمبودي.
+camerunese|كاميروني|È un attaccante camerunese.|مهاجم كاميروني.
+cardiopatia|مرض قلب|Ha una cardiopatia.|عنده مرض قلب.
+casseruola|كسرولة|Metti il brodo nella casseruola.|حط الشوربة في الكسرولة.
+cassettiera|درج شيفونيرة|Le magliette sono nella cassettiera.|التيشيرتات في الشيفونيرة.
+catechista|معلم دين مسيحي|È la mia catechista.|معلمة الدين بتاعتي.
+condiscendenza|تعالٍ متلطف|Mi parla con condiscendenza.|بيكلمني بتعالي.
+consanguineo|قريب بالدم|È un mio consanguineo.|قريبي بالدم.
+conterraneo|ابن بلدي|È un mio conterraneo.|ابن بلدي.
+controrivoluzione|ثورة مضادة|È una controrivoluzione.|ثورة مضادة.
+creatina|كرياتين|Prende la creatina in palestra.|بياخد كرياتين في الجيم.
+creolo|كريولي|È un piatto creolo.|طبق كريولي.
+cretese|من كريت|È un vaso cretese.|فازة من كريت.
+criminalizzazione|تجريم|È la criminalizzazione dei poveri.|تجريم الفقرا.
+daga|خنجر عريض|Il soldato impugna la daga.|العسكري ماسك الخنجر.
+deprecabile|مستهجن|È un gesto deprecabile.|تصرف مستهجن.
+disconnessione|انقطاع اتصال|È il diritto alla disconnessione.|حق قطع الاتصال بعد الشغل.
+ditino|صباع صغير|Si è fatto male al ditino.|صباعه الصغير وجعه.
+endovena|في الوريد|È un'iniezione endovena.|حقنة في الوريد.
+etichettatura|لصق بطاقات|È l'etichettatura dei cibi.|بطاقات بيانات الأكل.
+evocativo|يستحضر مشاعر|È un nome evocativo.|اسم موحي.
+fenditura|شق|C'è una fenditura nella roccia.|فيه شق في الصخرة.
+fiumara|نهر موسمي|La fiumara è secca d'estate.|النهر ناشف في الصيف.
+guercio|أعور|Il pirata è guercio.|القرصان أعور.
+immagazzinamento|تخزين|È l'immagazzinamento delle merci.|تخزين البضايع.
+incorruttibile|لا يُرشى|È un giudice incorruttibile.|قاضي مابيترشيش.
+infrequente|نادر الحدوث|È un caso infrequente.|حالة نادرة.
+insolenza|وقاحة|Che insolenza!|إيه الوقاحة دي!
+interpretabile|يحتمل تفسير|La legge è interpretabile.|القانون يحتمل التفسير.
+interstiziale|بيني (نسيج)|È un fluido interstiziale.|سائل بين الخلايا.
+ipogeo|مقبرة تحت الأرض|È un ipogeo romano.|مقبرة رومانية تحت الأرض.
+luccichio|تلألؤ|È il luccichio delle stelle.|تلألؤ النجوم.
+megalomane|مصاب بجنون العظمة|È un megalomane.|عنده جنون عظمة.
+ortensia|هورتينسيا|L'ortensia è azzurra.|الهورتينسيا لبني.
+osteopatia|تقويم عظام يدوي|Provo l'osteopatia.|بجرّب تقويم العظام.
+parallelepipedo|متوازي مستطيلات|La scatola è un parallelepipedo.|العلبة متوازي مستطيلات.
+pochette|شنطة سهرة|La pochette è elegante.|الشنطة الصغيرة شيك.
+pomice|حجر خفاف|Uso la pietra pomice.|بستخدم حجر الخفاف.
+puledro|مُهر|Il puledro corre nel prato.|المُهر بيجري في المرج.
+quarantennale|ذكرى أربعين سنة|È il quarantennale della squadra.|عيد الفريق الأربعين.
+quattrocentesco|من القرن الـ15|È un affresco quattrocentesco.|فريسكو من القرن الـ15.
+radiologo|دكتور أشعة|Il radiologo legge la lastra.|دكتور الأشعة بيقرا الصورة.
+reminiscenza|ذكرى مبهمة|È una reminiscenza d'infanzia.|ذكرى من الطفولة.
+rompiballe|رخم أوي (لفظ نابي)|Sei un rompiballe!|إنت رخم أوي!
+rompighiaccio|كاسحة تلج|La nave è un rompighiaccio.|السفينة كاسحة تلج.
+rotula|رضفة|La rotula protegge il ginocchio.|الرضفة بتحمي الركبة.
+saccoccia|جيب (عامية)|Ho le mani in saccoccia.|إيدي في جيبي.
+salsedine|ملوحة البحر|La salsedine rovina l'auto.|ملح البحر بيبوّظ العربية.
+saracino|عربي مسلم (قديم)|È una torre contro il saracino.|برج ضد المسلمين.
+sassofonista|عازف ساكسفون|È un sassofonista jazz.|عازف ساكسفون جاز.
+sbiancamento|تبييض|È lo sbiancamento dei denti.|تبييض السنان.
+schedario|خزانة ملفات|Il documento è nello schedario.|المستند في خزانة الملفات.
+scossone|هزة قوية|Il bus dà uno scossone.|الأتوبيس بيتهز جامد.
+sdoppiamento|انشطار|È uno sdoppiamento di personalità.|انفصام شخصية.
+sillogismo|قياس منطقي|È un sillogismo di Aristotele.|قياس أرسطي.
+spassoso|مسلي|È un film spassoso.|فيلم مسلي.
+stordimento|دوخة|Provo uno stordimento.|حاسس بدوخة.
+supponenza|غطرسة|Parla con supponenza.|بيتكلم بغطرسة.
+torero|مصارع تيران|Il torero sfida il toro.|المصارع بيتحدى التور.
+truffaldino|احتيالي|È un sito truffaldino.|موقع نصب.
+ugandese|أوغندي|È un caffè ugandese.|بن أوغندي.
+uliveto|غيط زيتون|Passeggio nell'uliveto.|بتمشى في غيط الزيتون.
+valtellinese|من فالتلينا|È un piatto valtellinese.|طبق من فالتلينا.
+viuzza|حارة ضيقة|Abita in una viuzza.|ساكن في حارة.
+vizietto|عادة وحشة صغيرة|Ho un vizietto: la cioccolata.|عندي عادة: الشوكولاتة.
+accerchiamento|حصار|È una manovra di accerchiamento.|مناورة حصار.
+agonista|لاعب منافسات|È un agonista nato.|رياضي بالفطرة.
+altoatesino|من ألتو أديجي|È uno speck altoatesino.|سبيك من ألتو أديجي.
+ametista|جمشت|L'ametista è viola.|الجمشت بنفسجي.
+amniotico|أمنيوسي|È il liquido amniotico.|سائل الجنين.
+anafilattico|تحسسي مفرط|È uno shock anafilattico.|صدمة حساسية.
+andaluso|أندلسي|È un cavallo andaluso.|حصان أندلسي.
+babbeo|مغفل|Sei un babbeo!|إنت مغفل!
+barbaresco|بارباريسكو (نبيت)|Beviamo un Barbaresco.|بنشرب بارباريسكو.
+calura|قيظ|È la calura d'agosto.|حر أغسطس.
+cesoia|مقص زرع|Taglio la siepe con la cesoia.|بقص السور بالمقص.
+confettura|مربى فاخرة|È una confettura di fichi.|مربى تين.
+denutrizione|سوء تغذية|Soffre di denutrizione.|عنده سوء تغذية.
+dispnea|ضيق تنفس|Il paziente ha dispnea.|المريض عنده ضيق نفس.
+divagazione|خروج عن الموضوع|È una divagazione.|خروج عن الموضوع.
+divanetto|كنبة صغيرة|Siediti sul divanetto.|اقعد على الكنبة.
+dolcevita|هاي كول|Metto un dolcevita nero.|بلبس هاي كول أسود.
+eschimese|إسكيمو|È un cane eschimese.|كلب إسكيمو.
+foratura|بنشر|Ho avuto una foratura.|الكاوتش اتخرم.
+foresteria|دار ضيافة|Dormo nella foresteria.|بنام في دار الضيافة.
+fringuello|شرشور|Il fringuello canta.|الشرشور بيغني.
+giavellotto|رمي رمح|È campione di giavellotto.|بطل رمي الرمح.
+gringo|أجنبي أمريكاني|Lo chiamano gringo.|بيقولوله جرينجو.
+idrante|حنفية حريق|Apri l'idrante!|افتح حنفية الحريق!
+idrossido|هيدروكسيد|È idrossido di sodio.|هيدروكسيد صوديوم.
+imperituro|خالد|È un ricordo imperituro.|ذكرى خالدة.
+imprudenza|تهور|È stata un'imprudenza.|كان تهور.
+informatizzazione|حوسبة|È l'informatizzazione degli uffici.|حوسبة المكاتب.
+inoffensivo|مسالم|Il cane è inoffensivo.|الكلب مسالم.
+ipocondriaco|موسوس بالمرض|Mio zio è ipocondriaco.|عمي موسوس بالمرض.
+lanificio|مصنع صوف|È un lanificio di Biella.|مصنع صوف في بييلا.
+latteria|محل ألبان|Compro il burro in latteria.|بشتري الزبدة من محل الألبان.
+leccio|سنديان أخضر|Il leccio è sempreverde.|السنديان دايم الخضرة.
+marzapane|مرزبان|È un dolce di marzapane.|حلو مرزبان.
+mascolino|ذكوري المظهر|Ha un tratto mascolino.|ملامحه رجولية.
+melodrammatico|درامي مبالغ|Non essere melodrammatico!|ماتعملش دراما!
+menefreghista|مش فارق معاه|È un menefreghista.|مش فارق معاه حاجة.
+metanolo|ميثانول|Il metanolo è velenoso.|الميثانول سام.
+monopolista|محتكر|È un gruppo monopolista.|مجموعة محتكرة.
+mutismo|صمت مطبق|Si chiude nel mutismo.|بيقفل على نفسه ويسكت.
+oleoso|زيتي|È un liquido oleoso.|سائل زيتي.
+ovulazione|تبويض|È il periodo dell'ovulazione.|فترة التبويض.
+palustre|مستنقعي|È un uccello palustre.|طير مستنقعات.
+piranha|بيرانا|Il piranha ha denti affilati.|البيرانا سنانها حادة.
+poliedrico|متعدد المواهب|È un artista poliedrico.|فنان متعدد المواهب.
+prosperoso|مزدهر|È un commercio prosperoso.|تجارة مزدهرة.
+psicotropo|مؤثر نفسي|È un farmaco psicotropo.|دوا مؤثر نفسيًا.
+risibile|يضحّك من سخافته|È un aumento risibile.|زيادة تضحّك.
+risma|رزمة 500 ورقة|Compro una risma di carta.|بشتري رزمة ورق.
+sabba|سبت الساحرات|È il sabba delle streghe.|تجمّع الساحرات.
+saio|جلباب راهب|Il frate porta il saio.|الراهب لابس الجلباب.
+saltuario|متقطع|È un lavoro saltuario.|شغل متقطع.
+scoliosi|انحناء عمود فقري|Ho la scoliosi.|عندي انحناء في العمود الفقري.
+scricciolo|صعو / طفل ضئيل|È uno scricciolo di bimba.|بنوتة صغنونة.
+scultoreo|نحتي|È un gruppo scultoreo.|مجموعة نحتية.
+sedentario|قليل الحركة|È uno stile di vita sedentario.|حياة من غير حركة.
+separatismo|انفصالية|È il separatismo basco.|انفصالية الباسك.
+sottoprodotto|منتج ثانوي|È un sottoprodotto del latte.|منتج ثانوي للبن.
+stantio|بايت|Il pane è stantio.|العيش بايت.
+strabismo|حوَل|Ha un lieve strabismo.|عنده حول بسيط.
+tapiro|تابير|Il tapiro ha un naso lungo.|التابير مناخيره طويلة.
+tomografia|أشعة مقطعية|Fa una tomografia.|بيعمل أشعة مقطعية.
+treppiede|حامل كاميرا|Metti la camera sul treppiede.|حط الكاميرا على الحامل.
+urea|يوريا|L'urea è nel sangue.|اليوريا في الدم.
+vagabondaggio|تشرّد|È accusato di vagabondaggio.|متهم بالتشرّد.
+vedovo|أرمل|È vedovo da due anni.|أرمل من سنتين.
+vermiglio|قرمزي زاهي|È un labbro vermiglio.|شفة قرمزي.
+videoregistratore|فيديو كاسيت|Il videoregistratore è vecchio.|جهاز الفيديو قديم.
+vischio|دبق (نبات)|Ci baciamo sotto il vischio.|بنبوس بعض تحت الدبق.
+afrodisiaco|مثير شهوة|Il cioccolato è afrodisiaco.|الشوكولاتة مثيرة.
+alopecia|صلع مرضي|Soffre di alopecia.|عنده صلع مرضي.
+aneddotica|حكايات طريفة|È pura aneddotica.|مجرد حكايات.
+anoressica|مريضة فقدان شهية|È una ragazza anoressica.|بنت عندها أنوركسيا.
+baretto|قهوة صغيرة|Ci vediamo al baretto.|نتقابل في القهوة الصغيرة.
+bizza|دلع وعناد|Il bimbo fa una bizza.|الطفل بيتدلع.
+bloccaggio|تثبيت وقفل|È un sistema di bloccaggio.|نظام قفل.
+caimano|كايمان|Il caimano è un piccolo coccodrillo.|الكايمان تمساح صغير.
+campionessa|بطلة|È campionessa del mondo.|بطلة العالم.
+cassettone|درج شيفونيرة قديمة|La biancheria è nel cassettone.|الهدوم في الدرج.
+costituzionalismo|دستورية|È la storia del costituzionalismo.|تاريخ الدستورية.
+criminoso|إجرامي|È un atto criminoso.|عمل إجرامي.
+cubismo|تكعيبية|Picasso e il cubismo.|بيكاسو والتكعيبية.
+cubista|تكعيبي / راقصة ديسكو|È un quadro cubista.|لوحة تكعيبية.
+diavoletto|شيطون صغير|Sei un diavoletto!|إنت شيطون!
+digeribile|سهل الهضم|È un cibo digeribile.|أكل سهل الهضم.
+dispettoso|غلس|È un gatto dispettoso.|قط غلس.
+equino|خاص بالخيل|È un allevamento equino.|مزرعة خيل.
+esasperante|يجنن|È una lentezza esasperante.|بطء يجنن.
+felce|سرخس|La felce cresce all'ombra.|السرخس بيكبر في الضل.
+ferretto|بنسة / سلك البرا|Il ferretto mi punge.|السلك بيشكني.
+fognario|خاص بالمجاري|È l'impianto fognario.|شبكة المجاري.
+forfettario|بسعر مقطوع|È un regime forfettario.|نظام ضريبي مقطوع.
+furfante|وغد|Quel furfante è scappato.|الوغد ده هرب.
+ghianda|بلوطة|Lo scoiattolo mangia una ghianda.|السنجاب بياكل بلوطة.
+gioviale|بشوش|È un uomo gioviale.|راجل بشوش.
+giustizialismo|هوس العقاب|È puro giustizialismo.|هوس عقاب.
+gomitolo|كورة خيط|Il gatto gioca col gomitolo.|القطة بتلعب بكورة الخيط.
+gregario|مساعد (عجل)|È un gregario di Coppi.|مساعد كوبّي.
+inadempiente|مخلّ بالتزامه|Il debitore è inadempiente.|المدين مابيسددش.
+indecenza|قلة حيا|È un'indecenza!|دي قلة حيا!
+inferenza|استدلال|È un'inferenza logica.|استدلال منطقي.
+ingannatore|مخادع|È un ingannatore.|ده مخادع.
+ingratitudine|جحود|Odio l'ingratitudine.|بكره الجحود.
+insolubile|لا حل له|È un enigma insolubile.|لغز مالوش حل.
+invalicabile|لا يُعبر|È un confine invalicabile.|حد مايتعداش.
+invulnerabile|لا يُقهر|Achille era quasi invulnerabile.|أخيل كان تقريبًا لا يُقهر.
+lussemburghese|من لوكسمبورج|È un conto lussemburghese.|حساب في لوكسمبورج.
+maglieria|تريكو|È un negozio di maglieria.|محل تريكو.
+matrona|سيدة رومانية وقور|È una matrona romana.|سيدة رومانية.
+mattarello|نشّابة|Stendi la pasta col mattarello.|افرد العجين بالنشّابة.
+meretrice|بغيّ (أدبي)|Era una meretrice.|كانت بغي.
+mezzadro|مزارع بالمشاركة|Il nonno era mezzadro.|الجد كان بيزرع بالمشاركة.
+parafulmine|مانعة صواعق|C'è un parafulmine sul tetto.|فيه مانعة صواعق على السطح.
+parapendio|طيران شراعي|Provo il parapendio.|بجرّب البراجلايدينج.
+permeabile|مُنفذ|È un terreno permeabile.|تربة منفذة.
+porticina|باب صغير|C'è una porticina segreta.|فيه باب صغير سري.
+postfazione|خاتمة كتاب|Leggo la postfazione.|بقرا الخاتمة.
+proboscide|خرطوم فيل|L'elefante alza la proboscide.|الفيل بيرفع خرطومه.
+provincialismo|ضيق أفق ريفي|È puro provincialismo.|ضيق أفق.
+ripopolamento|إعادة تعمير|È il ripopolamento dei borghi.|إعادة تعمير القرى.
+siesta|قيلولة|Faccio la siesta.|باخد قيلولة.
+slealtà|غدر|È un atto di slealtà.|عمل غدر.
+sodo|مسلوق جامد / متماسك|Mangio un uovo sodo.|باكل بيضة مسلوقة.
+sottoveste|قميص تحتاني|Porta una sottoveste di seta.|لابسة قميص حرير.
+stratigrafia|علم الطبقات|È la stratigrafia del sito.|طبقات الموقع.
+subliminale|تحت الوعي|È un messaggio subliminale.|رسالة خفية.
+tastierista|عازف كيبورد|È il tastierista della band.|عازف كيبورد الفرقة.
+tendenzioso|مغرض|È un articolo tendenzioso.|مقال مغرض.
+tuttologo|أبو العرّيف|È un tuttologo.|ده أبو العرّيف.
+vaffa|(شتيمة) لفظ نابي|Gli ha detto un vaffa.|شتمه.
+adulazione|تملق|Non cedo all'adulazione.|مش بضعف قدام التملق.
+agonismo|روح منافسة|C'è molto agonismo.|فيه منافسة كبيرة.
+alligatore|تمساح أمريكي|L'alligatore vive in Florida.|التمساح عايش في فلوريدا.
+barracuda|باراكودا|Il barracuda è un pesce feroce.|الباراكودا سمكة شرسة.
+basalto|بازلت|Il basalto è una roccia nera.|البازلت صخر أسود.
+basetta|سوالف|Accorcia la basetta.|قصّر السوالف.
+bauletto|صندوق موتوسيكل|Il casco è nel bauletto.|الخوذة في الصندوق.
+benzene|بنزين (كيميا)|Il benzene è cancerogeno.|البنزين مسرطن.
+bestiario|كتاب حيوانات|È un bestiario medievale.|كتاب حيوانات من العصور الوسطى.
+branzino|قاروص|Prendo il branzino al sale.|هاخد القاروص بالملح.
+bustarella|رشوة|Ha preso una bustarella.|أخد رشوة.
+calciatrice|لاعبة كورة|È una calciatrice della Roma.|لاعبة في روما.
+caparbietà|عناد وإصرار|Vince con caparbietà.|بيكسب بإصرار.
+capatina|زيارة سريعة|Faccio una capatina dai miei.|هعدّي على أهلي.
+cecoslovacco|تشيكوسلوفاكي|È un film cecoslovacco.|فيلم تشيكوسلوفاكي.
+cernita|فرز واختيار|Fa una cernita delle foto.|بيفرز الصور.
+chiassoso|دوشجي|È un gruppo chiassoso.|جروب دوشة.
+confucianesimo|كونفوشيوسية|Studia il confucianesimo.|بيدرس الكونفوشيوسية.
+contestabile|قابل للطعن|È una scelta contestabile.|اختيار محل اعتراض.
+corruttore|راشي|Il corruttore è in carcere.|الراشي في السجن.
+decotto|مغلي أعشاب|Bevo un decotto.|بشرب مغلي أعشاب.
+differimento|تأجيل|È il differimento dell'udienza.|تأجيل الجلسة.
+dozzinale|رخيص مبتذل|È un prodotto dozzinale.|منتج رخيص.
+egualitario|مساواتي|È uno Stato egualitario.|دولة مساواة.
+elisoccorso|إسعاف طائر|Arriva l'elisoccorso.|جاي الإسعاف الطائر.
+espressionismo|تعبيرية|È l'espressionismo tedesco.|التعبيرية الألمانية.
+falsetto|صوت مستعار رفيع|Canta in falsetto.|بيغني بصوت رفيع.
+guardasigilli|وزير العدل|Parla il Guardasigilli.|بيتكلم وزير العدل.
+inesatto|غير دقيق|È un dato inesatto.|معلومة مش دقيقة.
+interdipendenza|ترابط متبادل|È l'interdipendenza tra Stati.|ترابط الدول.
+irrisolvibile|لا حل له|È un conflitto irrisolvibile.|صراع مالوش حل.
+irriverenza|وقاحة|Risponde con irriverenza.|بيرد بوقاحة.
+ittero|يرقان|Il neonato ha l'ittero.|المولود عنده صفرا.
+ivoriano|من ساحل العاج|È un centrocampista ivoriano.|لاعب وسط إيفواري.
+joule|جول (طاقة)|L'energia si misura in joule.|الطاقة بتتقاس بالجول.
+lungaggine|تطويل ممل|È una lungaggine burocratica.|تطويل روتيني.
+mantide|فرس النبي|La mantide mangia il maschio.|فرس النبي بياكل الدكر.
+milieu|وسط اجتماعي|È un milieu borghese.|وسط برجوازي.
+moresco|مغربي أندلسي|È un arco moresco.|قوس أندلسي.
+neutralizzazione|تحييد|È la neutralizzazione della minaccia.|تحييد التهديد.
+nevvero|أليس كذلك|È bello, nevvero?|حلو، مش كده؟
+oriundo|من أصل أجنبي|È un calciatore oriundo.|لاعب من أصل إيطالي.
+pagliaio|كومة تبن|Cerco un ago nel pagliaio.|بدوّر على إبرة في كومة قش.
+reatino|من رييتي|È un paese reatino.|بلد من رييتي.
+riassegnazione|إعادة تخصيص|È la riassegnazione dei seggi.|إعادة توزيع المقاعد.
+rimasuglio|بقايا|È un rimasuglio di pasta.|بقايا مكرونة.
+sconcio|بذيء|È uno scherzo sconcio.|هزار بذيء.
+scrittoio|مكتب كتابة|La penna è sullo scrittoio.|القلم على المكتب.
+siparietto|فقرة خفيفة|È un siparietto comico.|فقرة كوميدي.
+sovvertimento|قلب نظام|È un sovvertimento dell'ordine.|قلب للنظام.
+svezzamento|فطام|Inizia lo svezzamento.|بدأ الفطام.
+taglione|(legge del) العين بالعين|È la legge del taglione.|العين بالعين.
+tentatore|مغوي|È un diavolo tentatore.|شيطان بيغوي.
+tirannico|استبدادي|È un padre tirannico.|أب مستبد.
+tordo|سمنة (طير)|Il tordo vola via.|السمنة طارت.

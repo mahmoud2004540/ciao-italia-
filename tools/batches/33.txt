@@ -1,0 +1,369 @@
+@C1
+vanificare|يُضيّع هباءً|Non vanificare i nostri sforzi.|ماتضيعش مجهودنا.
+affiggere|يلصق إعلان|È vietato affiggere manifesti.|ممنوع لصق إعلانات.
+ansare|يلهث|La corsa lo fa ansare.|الجري بيخليه ينهج.
+asperità|وعورة|È l'asperità del terreno.|وعورة الأرض.
+banalizzare|يستهين بـ|Non banalizzare il problema.|ماتستهونش بالمشكلة.
+comminare|يفرض عقوبة|Il giudice può comminare una multa.|القاضي ممكن يفرض غرامة.
+intascare|يحط في جيبه|Vuole solo intascare i soldi.|عايز ياخد الفلوس وبس.
+perforare|يثقب|Il chiodo può perforare la gomma.|المسمار ممكن يخرم الكاوتش.
+politicizzare|يسيّس|Non politicizzare lo sport.|ماتسيّسش الرياضة.
+querelare|يرفع بلاغ|Ti posso querelare.|أقدر أرفع عليك قضية.
+riarmare|يعيد التسلح|Vogliono riarmare l'esercito.|عايزين يعيدوا تسليح الجيش.
+ricrescere|ينمو تاني|I capelli tornano a ricrescere.|الشعر بيطلع تاني.
+ridisegnare|يعيد رسم|Vogliono ridisegnare i confini.|عايزين يعيدوا رسم الحدود.
+romanzare|يزوّق حكاية|Ama romanzare i fatti.|بيحب يزوّق الحكاية.
+snobbare|يتجاهل بتعالي|Non mi snobbare!|ماتطنشنيش!
+spregiare|يحتقر|Non spregiare i poveri.|ماتحتقرش الفقرا.
+teatralità|مسرحية التصرف|Ha una certa teatralità.|فيه حتة مسرحية.
+ammortizzare|يمتص / يستهلك|Serve ad ammortizzare i colpi.|بيمتص الخبطات.
+avallare|يؤيد رسميًا|Non posso avallare la scelta.|مقدرش أؤيد الاختيار.
+catapultare|يقذف|Il successo lo fece catapultare in TV.|النجاح رماه في التليفزيون.
+crogiolare|(crogiolarsi) يستمتع بدفا|Mi piace crogiolare al sole.|بحب أتشمّس.
+disattendere|يخلّ بـ|Non disattendere le promesse.|ماتخلفش الوعود.
+disintegrare|يفتّت|Il laser può disintegrare la roccia.|الليزر ممكن يفتّت الصخر.
+eccepire|يعترض|Non ho nulla da eccepire.|ماعنديش اعتراض.
+imprenditorialità|ريادة أعمال|È un premio per l'imprenditorialità.|جايزة لريادة الأعمال.
+inalare|يستنشق|Non inalare il fumo.|ماتستنشقش الدخان.
+irrigare|يروي أرض|Devono irrigare i campi.|لازم يرووا الغيطان.
+mondanità|حياة السهر والمجتمع|Ama la mondanità.|بيحب حياة السهر.
+ormeggiare|يربط مركب|Devo ormeggiare la barca.|لازم أربط المركب.
+palleggiare|ينطط الكورة|Sa palleggiare bene.|بيعرف ينطط الكورة كويس.
+preziosità|نفاسة|È la preziosità del tessuto.|نفاسة القماش.
+rescindere|يفسخ عقد|Vuole rescindere il contratto.|عايز يفسخ العقد.
+ripetitività|رتابة|Mi annoia la ripetitività.|التكرار بيزهّقني.
+risistemare|يعيد ترتيب|Devo risistemare la casa.|لازم أعيد ترتيب البيت.
+sbranare|يفترس|Il leone lo può sbranare.|الأسد ممكن يفترسه.
+tergiversare|يراوغ|Smetti di tergiversare!|بطّل تلف وتدور!
+trasgredire|يخالف|Non trasgredire le regole.|ماتخالفش القواعد.
+adornare|يزيّن|Vanno ad adornare l'altare.|بيزيّنوا المدبح.
+agognare|يتوق إلى|Sembra agognare la libertà.|شكله مشتاق للحرية.
+ascrivere|ينسب إلى|Si può ascrivere a lui il merito.|الفضل ممكن يتنسبله.
+attutire|يخفّف صوت/خبطة|Il tappeto serve ad attutire i passi.|السجادة بتكتم صوت الخطوات.
+conficcare|يغرس|Devi conficcare il palo a terra.|لازم تغرس العمود في الأرض.
+malignità|خبث|Lo dice con malignità.|بيقولها بخبث.
+penare|يتعذب|Mi fai penare!|بتعذبني!
+predominare|يسود|Il verde sembra predominare.|الأخضر هو الغالب.
+rispettabilità|احترام المكانة|Tiene alla sua rispettabilità.|بيهتم باحترامه.
+slegare|يفك رباط|Devi slegare il cane.|لازم تفك الكلب.
+smembrare|يفكك|Vogliono smembrare l'azienda.|عايزين يفككوا الشركة.
+solvibilità|ملاءة مالية|Verificano la solvibilità del cliente.|بيتأكدوا من ملاءة العميل.
+temporeggiare|يماطل|Prova a temporeggiare.|بيحاول يماطل.
+vacuità|خواء|È la vacuità del dibattito.|خواء النقاش.
+addomesticare|يستأنس|È difficile addomesticare un lupo.|صعب تستأنس ديب.
+annidare|(annidarsi) يعشّش|Il pericolo si può annidare ovunque.|الخطر ممكن يستخبى في أي مكان.
+eccezionalità|استثنائية|È l'eccezionalità dell'evento.|استثنائية الحدث.
+fiaccare|يُضعف|Il caldo ci può fiaccare.|الحر ممكن يهدّنا.
+fugare|يبدّد (شك)|Vorrei fugare ogni dubbio.|عايز أبدّد أي شك.
+infertilità|عقم|È una cura per l'infertilità.|علاج للعقم.
+insospettire|يثير الشك|Il silenzio mi fa insospettire.|السكوت بيشكّكني.
+placcare|يعرقل / يطلي|Il giocatore lo riesce a placcare.|اللاعب بيقدر يعرقله.
+planare|ينزلق في الجو|Il gabbiano sa planare.|النورس بيعرف ينزلق في الهوا.
+progressività|تصاعدية|È la progressività delle imposte.|تصاعدية الضرايب.
+riaffiorare|يظهر من جديد|I ricordi tornano a riaffiorare.|الذكريات بترجع.
+rinegoziare|يعيد التفاوض|Voglio rinegoziare il mutuo.|عايز أعيد التفاوض على القرض.
+sopravvenire|يطرأ|Può sopravvenire un ostacolo.|ممكن تطرأ عقبة.
+ustionare|يحرق جلد|L'olio ti può ustionare.|الزيت ممكن يحرقك.
+aizzare|يحرّض|Volle aizzare il cane contro di me.|حب يسلّط الكلب عليا.
+demonizzare|يشيطن|Non demonizzare gli avversari.|ماتشيطنش خصومك.
+idealizzare|ينظر بمثالية|Tendi a idealizzare le persone.|بتشوف الناس مثاليين زيادة.
+impreziosire|يزيد قيمة وجمال|Una perla può impreziosire l'abito.|لولي ممكن يحلّي الفستان.
+infittire|(infittirsi) يتكثف|Il mistero si fa infittire.|اللغز بيزيد.
+inglobare|يضم داخله|Vuole inglobare le piccole aziende.|عايز يبلع الشركات الصغيرة.
+reiterare|يكرر|Non reiterare l'errore.|ماتكررش الغلطة.
+riconsegnare|يعيد تسليم|Devo riconsegnare le chiavi.|لازم أسلّم المفاتيح.
+scaraventare|يرمي بعنف|Voleva scaraventare tutto a terra.|كان عايز يرمي كله على الأرض.
+spergiurare|يحلف زور|Non spergiurare!|ماتحلفش زور!
+subappaltare|يعهد من الباطن|Vogliono subappaltare i lavori.|عايزين يدّوا الشغل من الباطن.
+tratteggiare|يرسم خطوطًا عامة|Sa tratteggiare i personaggi.|بيعرف يرسم الشخصيات.
+adattabilità|قدرة على التكيف|Ha una grande adattabilità.|بيتكيّف كويس.
+asservire|يستعبد|Vogliono asservire la stampa.|عايزين يسيطروا على الصحافة.
+calibrare|يضبط بدقة|Devo calibrare la bilancia.|لازم أظبط الميزان.
+circoscrivere|يحصر|Devono circoscrivere l'incendio.|لازم يحاصروا الحريق.
+dinamicità|حيوية|È un'azienda di grande dinamicità.|شركة حيوية.
+immatricolare|يسجّل عربية/طالب|Devo immatricolare l'auto.|لازم أرخّص العربية.
+impicciare|(impicciarsi) يتدخل|Non ti impicciare!|ماتتحشرش!
+intrufolare|(intrufolarsi) يتسلل|Si volle intrufolare alla festa.|حب يتسلل للحفلة.
+mozzare|يبتر|La vista fa mozzare il fiato.|المنظر يخطف النفس.
+redimere|يخلّص من خطيئة|Si vuole redimere.|عايز يكفّر عن ذنبه.
+rimbambire|يخرّف / يتوّه|La TV ti fa rimbambire.|التليفزيون بيتوّهك.
+sfoderare|يستل / يُظهر|Seppe sfoderare un sorriso.|عرف يطلّع ابتسامة.
+snellire|ينحّف / يبسّط|Vogliono snellire le procedure.|عايزين يبسّطوا الإجراءات.
+spulciare|ينبش في تفاصيل|Devo spulciare i documenti.|لازم أفتّش في المستندات.
+aridità|جفاف وقحولة|È l'aridità del deserto.|جفاف الصحرا.
+detonare|ينفجر|La bomba sta per detonare.|القنبلة هتنفجر.
+fiancheggiare|يحاذي / يساند|Gli alberi vanno a fiancheggiare il viale.|الشجر ماشي جنب الشارع.
+incisività|حدة تأثير|Manca di incisività.|ناقصه تأثير.
+morbosità|هوس مرضي|C'è troppa morbosità sul caso.|فيه هوس بالقضية.
+rifinire|يشطّب|Devo rifinire il lavoro.|لازم أشطّب الشغل.
+rincuorare|يشجّع ويواسي|Voglio rincuorare la squadra.|عايز أرفع معنويات الفريق.
+staticità|سكون|È la staticità della scena.|سكون المشهد.
+suggellare|يختم اتفاق|Una stretta di mano per suggellare l'accordo.|سلام بالإيد لتأكيد الاتفاق.
+travisare|يحرّف معنى|Non travisare le mie parole.|ماتحرّفش كلامي.
+trivellare|يحفر آبار|Vogliono trivellare il mare.|عايزين يحفروا في البحر.
+capitalizzare|يستثمر / يرسمل|Devi capitalizzare il vantaggio.|لازم تستغل تقدمك.
+deferire|يحيل لجهة|Lo vogliono deferire al consiglio.|عايزين يحيلوه للمجلس.
+depistare|يضلّل|Vuole depistare le indagini.|عايز يضلّل التحقيق.
+dissimulare|يخفي مشاعره|Non sa dissimulare la rabbia.|مابيعرفش يخبي غضبه.
+districare|يفك تشابك|Provo a districare il nodo.|بحاول أفك العقدة.
+impulsività|اندفاع|Controlla la tua impulsività.|تحكم في اندفاعك.
+iperattività|فرط حركة|Soffre di iperattività.|عنده فرط حركة.
+palpare|يتحسس|Il medico deve palpare l'addome.|الدكتور لازم يتحسس البطن.
+parteggiare|ينحاز لـ|Non voglio parteggiare per nessuno.|مش عايز أنحاز لحد.
+raschiare|يكشط|Devo raschiare la vernice.|لازم أكشط البوية.
+richiudere|يقفل تاني|Devi richiudere il barattolo.|لازم تقفل البرطمان تاني.
+romanità|روح روما|È un simbolo della romanità.|رمز لروح روما.
+scalfire|يخدش|Niente lo può scalfire.|مافيش حاجة تأثر فيه.
+scalzare|يزيح من منصب|Vuole scalzare il direttore.|عايز يزيح المدير.
+scorrazzare|يجري هنا وهناك|I bimbi amano scorrazzare.|العيال بيحبوا يجروا.
+sgozzare|يدبح|Lo volevano sgozzare.|كانوا عايزين يدبحوه.
+svettare|يرتفع شامخًا|Vedo svettare il campanile.|شايف برج الجرس عالي.
+tributare|يقدّم (تكريم)|Vogliono tributare un omaggio.|عايزين يقدّموا تكريم.
+volteggiare|يحوم ويدور|Vedo volteggiare un falco.|شايف صقر بيحوم.
+accollare|(accollarsi) يتحمل عبء|Mi devo accollare le spese.|لازم أتحمل المصاريف.
+arbitrare|يحكّم مباراة|Deve arbitrare la finale.|لازم يحكّم النهائي.
+degenere|منحط|È un figlio degenere.|ابن عاق.
+demandare|يحيل مهمة|Vogliono demandare la scelta al capo.|عايزين يسيبوا القرار للمدير.
+enumerare|يعدّد|Può enumerare tutti i motivi.|يقدر يعدّد كل الأسباب.
+espugnare|يقتحم حصن|Vollero espugnare il castello.|حبوا يقتحموا القلعة.
+gongolare|يطير من الفرحة|La notizia mi fa gongolare.|الخبر مفرّحني أوي.
+imbastire|يسرّج خياطة / يجهّز|Devo imbastire l'orlo.|لازم أسرّج الكفّة.
+imbottigliare|يعبّي إزايز|È ora di imbottigliare il vino.|وقت نعبّي النبيت.
+monopolizzare|يحتكر|Vuole monopolizzare la conversazione.|عايز يحتكر الكلام.
+naturalità|طبيعية|È la naturalità del gesto.|طبيعية الحركة.
+nobilitare|يُعلي شأن|Il lavoro può nobilitare l'uomo.|الشغل بيرفع الإنسان.
+piovosità|معدل مطر|La piovosità è alta.|معدل المطر عالي.
+proferire|ينطق|Non riesce a proferire parola.|مش قادر ينطق كلمة.
+selettività|انتقائية|È la selettività del test.|انتقائية الاختبار.
+agibilità|صلاحية مبنى|Manca il certificato di agibilità.|ناقص شهادة صلاحية.
+gradualità|تدرّج|Procedi con gradualità.|امشي بالتدريج.
+imballare|يعبّي للشحن|Devo imballare i piatti.|لازم أغلّف الأطباق.
+riavvicinare|يقرّب من جديد|Voglio riavvicinare i due fratelli.|عايز أقرّب الأخين.
+simpatizzare|يتعاطف سياسيًا|Sembra simpatizzare per la sinistra.|شكله ميّال لليسار.
+sloggiare|يطرد من مكان|Lo vogliono sloggiare.|عايزين يطلّعوه.
+sovvenzionare|يدعم ماليًا|Lo Stato deve sovvenzionare il teatro.|الدولة لازم تدعم المسرح.
+amputare|يبتر|Devono amputare il piede.|لازم يبتروا القدم.
+concavità|تقعّر|È la concavità dello specchio.|تقعّر المراية.
+contiguità|تجاور|È la contiguità dei due uffici.|تجاور المكتبين.
+decentralizzare|يلغي المركزية|Vogliono decentralizzare i servizi.|عايزين يوزّعوا الخدمات.
+deglutire|يبلع|Fatica a deglutire.|بيبلع بالعافية.
+disquisire|يناقش باستفاضة|Ama disquisire di arte.|بيحب يتناقش في الفن.
+emancipare|يحرّر|Si vuole emancipare dai genitori.|عايز يستقل عن أهله.
+fruibilità|سهولة الاستفادة|È la fruibilità del museo.|سهولة زيارة المتحف.
+istituzionalizzare|يجعله مؤسسيًا|Vogliono istituzionalizzare l'evento.|عايزين يخلوا الحدث رسمي.
+linciare|يقتل شعبيًا|La folla lo voleva linciare.|الناس كانت عايزة تموّته.
+materialità|مادية|È la materialità del corpo.|مادية الجسد.
+rifiorire|يزدهر من جديد|La città torna a rifiorire.|المدينة بتزدهر تاني.
+rimboccare|يشمّر / يغطي طفل|Ci dobbiamo rimboccare le maniche.|لازم نشمّر.
+ringiovanire|يصغّر في السن|L'amore fa ringiovanire.|الحب بيصغّر.
+ripopolare|يعمّر من جديد|Vogliono ripopolare il borgo.|عايزين يعمّروا القرية.
+salinità|ملوحة|È la salinità del mare.|ملوحة البحر.
+schiattare|يفرقع (غيظ/ضحك)|Mi fai schiattare dalle risate.|بتموّتني من الضحك.
+soprassedere|يتغاضى|Meglio soprassedere.|الأحسن نتغاضى.
+affrancare|يعتق / يلصق طابع|Devo affrancare la lettera.|لازم ألزق طابع على الجواب.
+attentare|يعتدي على حياة|Vollero attentare alla vita del re.|حبوا يغتالوا الملك.
+criminalizzare|يجرّم|Non criminalizzare i giovani.|ماتجرّمش الشباب.
+globalità|شمولية|Valuta il problema nella sua globalità.|بص للمشكلة ككل.
+implodere|ينهار لجوه|Il sistema può implodere.|النظام ممكن ينهار من جواه.
+incrinare|يشرخ (علاقة)|Un dubbio può incrinare l'amicizia.|شك ممكن يشرخ الصداقة.
+ingigantire|يضخّم|Non ingigantire il problema.|ماتكبّرش المشكلة.
+logorare|يستنزف|L'attesa ci fa logorare.|الانتظار بيستنزفنا.
+materializzare|(materializzarsi) يتجسد|Il sogno si può materializzare.|الحلم ممكن يتجسد.
+predeterminare|يحدد مسبقًا|Non si può predeterminare l'esito.|مانقدرش نحدد النتيجة قبلها.
+rastrellare|يجمع بالشوكة / يمشّط|Devo rastrellare le foglie.|لازم ألم ورق الشجر.
+scorporare|يفصل (شركة)|Vogliono scorporare il settore.|عايزين يفصلوا القطاع.
+stappare|يفتح إزازة|È ora di stappare lo spumante.|وقت نفتح السبومانتي.
+temprare|يقوّي ويصقل|Le difficoltà sanno temprare il carattere.|الصعوبات بتقوّي الشخصية.
+tollerabilità|إمكانية التحمل|È la tollerabilità del farmaco.|تحمّل الدوا.
+zuccherare|يسكّر|Non zuccherare il caffè.|ماتحطش سكر في القهوة.
+affibbiare|يلصق لقب|Gli vollero affibbiare un soprannome.|لزقوله لقب.
+alterità|غيرية|È il concetto di alterità.|مفهوم الآخر.
+ammiccare|يغمز|Lo vidi ammiccare.|شفته بيغمز.
+capillarità|انتشار واسع|È la capillarità della rete.|انتشار الشبكة.
+compatire|يشفق على|Non mi compatire.|ماتصعبش عليك.
+disumanità|لا إنسانية|È la disumanità della guerra.|وحشية الحرب.
+golosità|حب الحلو|È un peccato di golosità.|ذنبي حب الأكل.
+propagandare|يروّج|Vuole propagandare le sue idee.|عايز يروّج لأفكاره.
+rimbombare|يدوّي|Sento rimbombare il tuono.|سامع الرعد بيدوّي.
+rinsaldare|يوطّد|Vogliono rinsaldare l'alleanza.|عايزين يوطّدوا التحالف.
+arrancare|يمشي بصعوبة|Lo vedo arrancare in salita.|شايفه طالع بالعافية.
+bighellonare|يتسكع|Passa il giorno a bighellonare.|بيقضي يومه يتسكع.
+cingere|يحيط|Le mura vanno a cingere la città.|الأسوار بتحيط بالمدينة.
+dilungare|(dilungarsi) يطيل|Non mi voglio dilungare.|مش عايز أطوّل.
+disidratare|يجفّف من المية|Il sole ti può disidratare.|الشمس ممكن تجفّفك.
+dispiegare|ينشر قوات|Vogliono dispiegare le truppe.|عايزين ينشروا القوات.
+glorificare|يمجّد|Vengono a glorificare Dio.|جايين يمجّدوا ربنا.
+importunare|يضايق|Non importunare la signora!|ماتضايقش المدام!
+intramuscolare|في العضل|È un'iniezione intramuscolare.|حقنة عضل.
+reimpiegare|يعيد استخدام|Puoi reimpiegare il vetro.|تقدر تستخدم الإزاز تاني.
+sfrecciare|يمرق|Vedo sfrecciare una moto.|شايف موتوسيكل بيمرق.
+trasbordare|ينقل من مركب لمركب|Devono trasbordare i passeggeri.|لازم ينقلوا الركاب.
+vivibilità|صلاحية للعيش|È la vivibilità della città.|جودة الحياة في المدينة.
+ammaliare|يفتن|Il suo canto sa ammaliare.|غناها بيفتن.
+brandire|يلوّح بسلاح|Lo vidi brandire un coltello.|شفته بيلوّح بسكينة.
+eterosessualità|ميل للجنس الآخر|Il saggio parla di eterosessualità.|المقال عن الميل للجنس الآخر.
+impalare|يخوزق|Vlad faceva impalare i nemici.|فلاد كان بيخوزق أعداءه.
+ondeggiare|يتموّج|Vedo ondeggiare il grano.|شايف القمح بيتموّج.
+ricopiare|ينسخ بالإيد|Devo ricopiare gli appunti.|لازم أنقل الملاحظات.
+saziare|يشبع|Un panino non mi può saziare.|ساندوتش مش هيشبعني.
+similarità|تشابه|C'è una similarità tra i due.|فيه تشابه بينهم.
+sottostimare|يقلل من التقدير|Non sottostimare il rischio.|ماتقللش من الخطر.
+ammucchiare|يكوّم|Non ammucchiare i vestiti.|ماتكوّمش الهدوم.
+assottigliare|يرقّق|Devi assottigliare l'impasto.|لازم ترقّق العجينة.
+attecchire|يتجذّر|La pianta sembra attecchire.|الزرعة شكلها مسكت.
+bersagliare|يمطر بـ (أسئلة/ضرب)|Lo vogliono bersagliare di domande.|عايزين يمطروه أسئلة.
+intenzionalità|قصدية|Va provata l'intenzionalità.|لازم يتثبت القصد.
+perversità|انحراف وخبث|È la perversità del sistema.|خبث النظام.
+procacciare|يدبّر (رزق)|Deve procacciare il cibo.|لازم يدبّر الأكل.
+ringhiare|يزمجر (كلب)|Sento ringhiare il cane.|سامع الكلب بيزمجر.
+rivaleggiare|ينافس|Può rivaleggiare coi migliori.|يقدر ينافس الأحسن.
+sgarrare|يغلط في القواعد|Non puoi sgarrare.|ماينفعش تغلط.
+snaturare|يفقده طبيعته|Non voglio snaturare il testo.|مش عايز أغيّر روح النص.
+storpiare|يشوّه كلمة|Non storpiare il mio nome!|ماتنطقش اسمي غلط!
+adocchiare|يلمح باهتمام|Stava ad adocchiare la torta.|كان حاطط عينه على التورتة.
+anelare|يتوق|Sembra anelare alla pace.|شكله مشتاق للسلام.
+burlare|(burlarsi) يسخر من|Non ti burlare di me.|ماتسخرش مني.
+defecare|يتبرّز|Il cane deve defecare.|الكلب لازم يعمل حمام.
+dissacrare|ينزع القداسة|Ama dissacrare tutto.|بيحب يسخر من كل مقدس.
+fatturare|يصدر فاتورة|Devo fatturare il lavoro.|لازم أعمل فاتورة للشغل.
+fremere|يرتجف (غضب/حماس)|La rabbia lo fa fremere.|الغضب بيخليه يرتجف.
+incutere|يبث (خوف)|Sa incutere timore.|بيعرف يخوّف.
+numerosità|كثرة عدد|È la numerosità del campione.|حجم العينة.
+pietrificare|يحجّر|Medusa può pietrificare gli uomini.|ميدوسا بتحوّل الناس حجارة.
+sbottare|ينفجر غضبًا|Sto per sbottare!|هنفجر!
+sfavillare|يتلألأ|Vedo sfavillare i suoi occhi.|شايف عينيها بتلمع.
+silenziare|يكتم صوت|Devo silenziare il telefono.|لازم أعمل الموبايل صامت.
+traghettare|يعبر بمركب|Deve traghettare i passeggeri.|لازم يعدّي الركاب.
+veemente|عنيف (خطاب)|È un discorso veemente.|خطاب حماسي عنيف.
+arroccare|(arroccarsi) يتحصن برأيه|Non ti arroccare sulle tue idee.|ماتتمسكش بأفكارك.
+defluire|ينصرف (مية/ناس)|La folla inizia a defluire.|الناس بدأت تنصرف.
+deturpare|يشوّه منظر|Non deturpare il paesaggio!|ماتشوّهش المنظر!
+dipanare|يفك خيط / يوضّح|Riesce a dipanare la matassa.|بيقدر يفك العقدة.
+dissociare|يفصل|Mi voglio dissociare da loro.|عايز أتبرأ منهم.
+divergere|يتباعد (آراء)|Le opinioni possono divergere.|الآراء ممكن تختلف.
+ilare|ضاحك مرح|È un volto ilare.|وش ضاحك.
+liberalità|سخاء|È un atto di liberalità.|عمل سخي.
+manovrabilità|سهولة مناورة|È la manovrabilità dell'aereo.|سهولة مناورة الطيارة.
+onorabilità|شرف وسمعة|Difende la sua onorabilità.|بيدافع عن سمعته.
+pazientare|يصبر|Devi pazientare un po'.|لازم تصبر شوية.
+polverizzare|يسحق / يحطم رقم|Riesce a polverizzare il record.|بيقدر يحطم الرقم.
+sottendere|يكمن وراء|Il testo sembra sottendere altro.|النص شكله وراه حاجة تانية.
+stizzire|يغيظ|La risposta lo fece stizzire.|الرد غاظه.
+tempestare|يمطر بـ (مكالمات)|Mi vuole tempestare di messaggi.|عايز يغرقني رسايل.
+tramare|يدبّر مؤامرة|Li sento tramare qualcosa.|حاسس إنهم بيدبّروا حاجة.
+validare|يصدّق على|Devi validare il biglietto.|لازم تختم التذكرة.
+divagare|يخرج عن الموضوع|Non divagare!|ماتخرجش عن الموضوع!
+remunerare|يكافئ بأجر|Devono remunerare il lavoro.|لازم يدفعوا أجر الشغل.
+rifuggire|يتجنب|Sembra rifuggire la folla.|شكله بيهرب من الزحمة.
+rilegare|يجلّد كتاب|Devo rilegare la tesi.|لازم أجلّد الرسالة.
+rinsavire|يرجع لعقله|È ora di rinsavire!|وقت ترجع لعقلك!
+risuscitare|يُحيي من الموت|Gesù poteva risuscitare i morti.|يسوع كان بيُحيي الموتى.
+schiavizzare|يستعبد|Vollero schiavizzare gli africani.|حبوا يستعبدوا الأفارقة.
+vessare|يضطهد|Il capo ama vessare tutti.|المدير بيحب يضطهد الكل.
+accondiscendere|يوافق متساهلًا|Non accondiscendere a tutto.|ماتوافقش على كله.
+annebbiare|يغبّش (عقل)|Il vino può annebbiare la mente.|النبيت ممكن يغبّش العقل.
+gocciolare|ينقّط|Il rubinetto continua a gocciolare.|الحنفية لسه بتنقّط.
+imbalsamare|يحنّط|Gli egizi sapevano imbalsamare i morti.|المصريين القدما كانوا بيحنّطوا الموتى.
+imbrigliare|يلجم|Vuole imbrigliare la stampa.|عايز يلجم الصحافة.
+impazzare|يشتعل (موضة/كرنفال)|Il carnevale torna a impazzare.|الكرنفال راجع يولّع.
+ingegnosità|براعة ابتكار|Ammiro la tua ingegnosità.|معجب بابتكارك.
+passionalità|شغف|Suona con passionalità.|بيعزف بشغف.
+rinvigorire|ينشّط ويقوّي|Il mare fa rinvigorire.|البحر بينشّط.
+caducità|زوال|È la caducità della vita.|زوال الحياة.
+coalizzare|(coalizzarsi) يتحالف|Si vogliono coalizzare contro di noi.|عايزين يتحالفوا ضدنا.
+elidere|يحذف حرف متحرك|Puoi elidere la vocale.|تقدر تحذف الحرف المتحرك.
+frastornare|يدوّش|Il rumore ci fa frastornare.|الدوشة بتدوّخنا.
+frazionare|يجزّئ|Posso frazionare le ferie.|أقدر أقسّم الإجازة.
+gesticolare|يشاور بإيديه|Gli italiani amano gesticolare.|الطلاينة بيحبوا يشاوروا بإيديهم.
+infallibilità|عصمة|È l'infallibilità del Papa.|عصمة البابا.
+interloquire|يحاور|Provo a interloquire con lui.|بحاول أتحاور معاه.
+musicare|يلحّن نص|Vuole musicare la poesia.|عايز يلحّن القصيدة.
+pacificare|يهدّي ويصالح|Vogliono pacificare la regione.|عايزين يهدّوا المنطقة.
+sguazzare|يلعب في المية|I bimbi amano sguazzare.|العيال بيحبوا يلعبوا في المية.
+stemperare|يخفّف حدّة|Una battuta può stemperare la tensione.|نكتة ممكن تخفّف التوتر.
+stigmatizzare|يدين / يوصم|Non bisogna stigmatizzare i malati.|ماينفعش نوصم المرضى.
+svaligiare|يسطو على بيت|Vollero svaligiare la villa.|حبوا يسرقوا الفيلا.
+abbordare|يفتح كلام مع|Non so come abbordare la ragazza.|مش عارف أفتح كلام مع البنت إزاي.
+addobbare|يزيّن مكان|Dobbiamo addobbare l'albero.|لازم نزيّن الشجرة.
+beffare|يخدع ساخرًا|Riesce a beffare il portiere.|بيقدر يخدع الجون.
+corrodere|يتآكل|La ruggine può corrodere il tubo.|الصدا ممكن ياكل الماسورة.
+debilitare|يُضعف الجسم|La febbre lo fa debilitare.|السخونية بتضعفه.
+fuorviare|يضلّل|Il titolo può fuorviare.|العنوان ممكن يضلّل.
+lambire|يلامس بخفة|Le onde vanno a lambire la riva.|الموج بيلمس الشط.
+millantare|يتباهى كدب|Ama millantare amicizie importanti.|بيحب يدّعي معارف مهمة.
+perlustrare|يمشّط منطقة|Devono perlustrare il bosco.|لازم يمشّطوا الغابة.
+pungolare|يحفّز بإلحاح|Lo devo pungolare di continuo.|لازم أزقّه على طول.
+rimaneggiare|يعدّل نص|Devo rimaneggiare l'articolo.|لازم أعدّل المقال.
+sgretolare|يتفتت|Il muro si può sgretolare.|الحيطة ممكن تتفتت.
+spazialità|حس بالفراغ|È la spazialità dell'opera.|فراغية العمل.
+suffragare|يدعّم بأدلة|I dati sembrano suffragare la tesi.|البيانات بتدعّم النظرية.
+assillare|يزنّ على|Smetti di assillare tuo padre!|بطّل تزن على أبوك!
+bazzicare|يتردد على مكان|Ama bazzicare i bar.|بيحب يتردد على القهاوي.
+credulità|سذاجة التصديق|Abusa della credulità popolare.|بيستغل سذاجة الناس.
+daffare|شغل كتير|Ho un gran daffare.|عندي شغل كتير.
+dileguare|(dileguarsi) يتبخر|Si volle dileguare nella notte.|حب يختفي في الليل.
+dimorare|يقيم (أدبي)|Venne a dimorare in città.|جه يقيم في المدينة.
+divampare|يشتعل|L'incendio continua a divampare.|الحريق لسه مولّع.
+impennare|يرفع العجلة الأمامية / يقفز|Sa impennare con la moto.|بيعرف يرفع الموتوسيكل.
+inficiare|يُبطل|Un errore può inficiare il test.|غلطة ممكن تبطل الاختبار.
+insidiare|يهدد خفية|Vuole insidiare il primo posto.|عايز ينافس على المركز الأول.
+ridiscutere|يعيد مناقشة|Vogliono ridiscutere l'accordo.|عايزين يناقشوا الاتفاق تاني.
+scrollare|يهز / يمرر الشاشة|Smetti di scrollare il telefono.|بطّل تقلّب في الموبايل.
+senilità|شيخوخة|È un segno di senilità.|علامة شيخوخة.
+sopire|يهدّئ|Il tempo può sopire il dolore.|الوقت ممكن يهدّي الوجع.
+accasciare|(accasciarsi) ينهار|Lo vidi accasciare a terra.|شفته بينهار على الأرض.
+colpevolizzare|يُشعر بالذنب|Non ti colpevolizzare.|ماتلومش نفسك.
+contravvenire|يخالف قانون|Non contravvenire alle norme.|ماتخالفش القواعد.
+deragliare|يخرج عن القضبان|Il treno può deragliare.|القطر ممكن يطلع عن القضبان.
+disonorare|يلطخ الشرف|Non disonorare la famiglia.|ماتجيبش العار للعيلة.
+levitare|يطفو في الهوا|Il mago fa levitare il tavolo.|الساحر بيطيّر الترابيزة.
+nuvolosità|تغيّم|La nuvolosità aumenta.|الغيوم بتزيد.
+pignorare|يحجز على ممتلكات|Vogliono pignorare la casa.|عايزين يحجزوا على البيت.
+propinare|يبلّي بـ (كلام ممل)|Ci vuole propinare le solite bugie.|عايز يبلعنا نفس الكدب.
+saturare|يشبّع|La luce fa saturare i colori.|الضوء بيشبّع الألوان.
+sbigottire|يذهل ويفزع|La notizia ci fece sbigottire.|الخبر ذهلنا.
+scansionare|يعمل سكان|Devo scansionare il documento.|لازم أعمل سكان للمستند.
+segregare|يعزل|Vollero segregare i neri.|حبوا يعزلوا السود.
+stravincere|يكسب باكتساح|Vogliono stravincere le elezioni.|عايزين يكتسحوا الانتخابات.
+accorpare|يدمج|Vogliono accorpare le classi.|عايزين يدمجوا الفصول.
+canalizzare|يوجّه في قناة|Devi canalizzare le energie.|لازم توجّه طاقتك.
+pedinare|يراقب ويتبع|Lo fa pedinare da un detective.|بيخلي محقق يراقبه.
+rassodare|يشد العضلات|Serve a rassodare la pelle.|بيشد الجلد.
+scandagliare|يسبر أعماق|Devono scandagliare il lago.|لازم يمسحوا البحيرة.
+sottacere|يسكت عن|Non si può sottacere il fatto.|ماينفعش نسكت عن الواقعة.
+straripare|يفيض|Il fiume sta per straripare.|النهر هيفيض.
+abbisognare|يحتاج (أدبي)|Mi può abbisognare il tuo aiuto.|ممكن أحتاج مساعدتك.
+affievolire|يضعف تدريجيًا|La luce inizia ad affievolire.|النور بدأ يضعف.
+assiduità|مواظبة|Studia con assiduità.|بيذاكر بمواظبة.
+complottare|يتآمر|Li sento complottare.|سامعهم بيتآمروا.
+immischiare|يقحم|Non mi immischiare nei tuoi guai.|ماتدخلنيش في مشاكلك.
+schedare|يسجل في ملف|La polizia lo volle schedare.|الشرطة حبت تعمله ملف.
+sismicità|نشاط زلزالي|È una zona ad alta sismicità.|منطقة زلازل.
+armeggiare|يعبث بأدوات|Lo vedo armeggiare con la serratura.|شايفه بيلعب في القفل.
+arrossare|يحمّر (جلد)|Il freddo fa arrossare il naso.|البرد بيحمّر المناخير.
+assopire|(assopirsi) يغفو|Il caldo ci fa assopire.|الحر بينعّسنا.
+divaricare|يباعد (رجلين)|Devi divaricare le gambe.|لازم تفتح رجليك.
+eclissare|يطغى على|Vuole eclissare tutti.|عايز يغطي على الكل.
+pigiare|يدوس/يكبس|Devi pigiare il tasto rosso.|لازم تدوس على الزرار الأحمر.
+poltrire|يكسّل في السرير|Mi piace poltrire a letto.|بحب أكسّل في السرير.
+rannicchiare|(rannicchiarsi) يتكوّر|Si ama rannicchiare sul divano.|بيحب يتكوّر على الكنبة.
+recriminare|يعاتب ويندم|È inutile recriminare.|مافيش فايدة من العتاب.
+scontentare|يزعّل|Non voglio scontentare nessuno.|مش عايز أزعّل حد.
+sfiancare|يهدّ الحيل|La salita ci può sfiancare.|الطلوع ممكن يهدّنا.
+tramortire|يُفقد الوعي|Il colpo lo fece tramortire.|الضربة أفقدته الوعي.
+rosolare|يحمّر لحمة|Fai rosolare la carne.|حمّر اللحمة.
+schernire|يسخر من|Non schernire i deboli.|ماتسخرش من الضعفا.
+spappolare|يهرس|Il camion lo poteva spappolare.|اللوري كان ممكن يهرسه.
+travalicare|يتجاوز|Non travalicare i limiti.|ماتتجاوزش الحدود.
+annacquare|يخفف بمية|Non annacquare il vino!|ماتخففش النبيت بمية!
+imbronciare|(imbronciarsi) يبوّز|Non ti imbronciare!|ماتبوّزش!
+sfoltire|يخفّف شعر/شجر|Vorrei sfoltire i capelli.|عايز أخفّف شعري.
+sgranare|يفصّص / يبحلق|Devo sgranare i piselli.|لازم أفصّص البسلة.
+signorilità|رقي|Ha una grande signorilità.|راقي جدًا.
+sobbarcare|(sobbarcarsi) يتحمل تعب|Mi devo sobbarcare il viaggio.|لازم أستحمل السفر.
+esiguità|ضآلة|È l'esiguità dello stipendio.|ضآلة المرتب.
+infilzare|يسيّخ|Devi infilzare la carne.|لازم تسيّخ اللحمة.
+ingessare|يجبّس|Gli devono ingessare il braccio.|لازم يجبّسوا دراعه.
+nauseare|يقرّف المعدة|L'odore mi fa nauseare.|الريحة بتقلب معدتي.
+smerciare|يصرّف بضاعة|Vuole smerciare merce rubata.|عايز يصرّف بضاعة مسروقة.
+sovrintendere|يشرف على|Deve sovrintendere ai lavori.|لازم يشرف على الشغل.
