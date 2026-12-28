@@ -18,7 +18,7 @@ UNITS.forEach((u, k) => {
   u.id = `${u.level}-${u.n}`.toLowerCase();
   u.ids = u.words.map((w, i) => { const id = `u${k}-${i}`; ITEMS.set(id, { id, it: w[0], ar: w[1], s: w[2], sa: w[3], lv: u.level, unit: u }); return id; });
 });
-const RUDE = /لفظ نابي/, EXTRA = /لفظ نابي|كلمة إنجليزية|\(اسم\)|كتابة خاطئة/;
+const EXTRA = /لفظ نابي|كلمة إنجليزية|\(اسم\)|كتابة خاطئة/;
 
 /* ---------- الحفظ على الجهاز ---------- */
 const KEY = 'ciao-italia-1';
@@ -62,6 +62,30 @@ const STATE = b => !b ? 'جديدة' : b < 3 ? 'بتتعلمها' : b < MASTER ?
 const bars = ids => { const c = count(ids), n = ids.length; return `<div class="bar" role="img" aria-label="محفوظة ${c.m}، بتتعلمها ${c.a - c.m}"><i style="width:${c.m / n * 100}%"></i><i style="width:${(c.a - c.m) / n * 100}%"></i></div>`; };
 
 document.addEventListener('click', e => { const b = e.target.closest('[data-say]'); if (b) say(b.dataset.say); });
+
+/* ---------- الأفعال وتكرار الجمل ---------- */
+const VB = VERBS.map(([w, aux, ar, only3]) => { const x = ITEMS.get('w' + w); return x.vb = { id: x.id, it: x.it, ar: ar || x.ar, lv: x.lv, aux, only3 }; });
+const VBI = new Map(VB.map(v => [v.it, v]));
+const tab = v => v.t ||= Conj.table(v.it, v.aux);
+function vforms(v) {
+  if (v.f) return v.f;
+  const b = Conj.base(v.it), t = Conj.table(b, 'a'), p = Conj.participle(b);
+  return v.f = [...new Set([v.it, b, ...t.pres, ...t.impf, ...t.fut, ...t.cond, p, ...['a', 'i', 'e'].map(e => '*' + p.slice(0, -1) + e)])];
+}
+// الجملة الأصلية الأول، وبعدها كل جملة تانية فيها الكلمة (أو تصريف منها لو فعل)
+function uses(x, max = 9) {
+  const l = locate(x), own = { s: x.s, sa: x.sa, at: l, f: l ? x.s.substr(...l) : '' }, w = bare(x.it).toLowerCase();
+  if (/[^\p{L}]/u.test(w)) return [own];
+  return [own, ...Repeat.find(x.vb ? vforms(x.vb) : [w], max, !!x.vb, x.s)];
+}
+const markAt = u => u.at ? esc(u.s.slice(0, u.at[0])) + '<mark>' + esc(u.s.substr(...u.at)) + '</mark>' + esc(u.s.slice(u.at[0] + u.at[1])) : esc(u.s);
+// كل مرة الكلمة ترجع في الجلسة بناخد جملة مختلفة؛ exact = الكلمة بنفس شكلها عشان «كمّل الجملة»
+function turn(x, k, exact) {
+  const w = bare(x.it).toLowerCase(); let u = uses(x);
+  if (exact) u = u.filter(a => a.at && a.f.toLowerCase().endsWith(w) && a.s.split(' ').length > 2);
+  return u[k % u.length];
+}
+const line = u => `<div class="say">${play(u.s)}<span>${it(markAt(u), 's')}<br><span class="soft">${esc(u.sa)}</span></span></div>`;
 
 /* ---------- الرئيسية ---------- */
 function home() {
@@ -149,7 +173,7 @@ function session() {
   const { id, m } = S.q[0], x = ITEMS.get(id), pct = (S.total - S.q.length) / S.total * 100;
   const head = `<div class="pbar"><i style="width:${pct}%"></i></div><div class="row" style="justify-content:space-between;margin-bottom:12px"><span class="soft">فاضل ${S.q.length}</span><button class="btn" id="quit">إنهاء الجلسة</button></div>`;
   const ask = { mean: 'الكلمة دي معناها إيه؟', hear: 'اسمع واختار المعنى', rev: 'أنهي كلمة إيطالية معناها كده؟', cloze: 'كمّل الجملة', type: 'اكتبها بالإيطالي', dict: 'اسمع واكتب اللي سمعته', intro: 'كلمة جديدة' }[m];
-  let card, below;
+  let card, below, cz;
   if (m === 'intro') {
     card = `${it(esc(x.it), 'w')}<p class="pron">${pron(x)}</p>${play(x.it, true)}<p class="m">${esc(x.ar)}</p>${it(marked(x), 's')}<p>${esc(x.sa)}</p>${play(x.s)}`;
     below = `<div class="acts"><button class="btn main" id="next">حفظتها، اللي بعدها</button><button class="btn" id="know">عارفها من زمان</button></div>`;
@@ -159,8 +183,8 @@ function session() {
   } else if (m === 'rev') {
     card = `<p class="m">${esc(x.ar)}</p>`; below = opts(options(x, 'it'), 1);
   } else if (m === 'cloze') {
-    const l = locate(x);
-    card = `${it(esc(x.s.slice(0, l[0])) + '<mark>……</mark>' + esc(x.s.slice(l[0] + l[1])), 's')}<p>${esc(x.sa)}</p>`;
+    cz = turn(x, box(id) + 1, true); const l = cz.at;
+    card = `${it(esc(cz.s.slice(0, l[0])) + '<mark>……</mark>' + esc(cz.s.slice(l[0] + l[1])), 's')}<p>${esc(cz.sa)}</p>`;
     below = opts(options(x, 'it'), 1);
   } else {
     card = m === 'type' ? `<p class="m">${esc(x.ar)}</p><p class="soft">${esc(x.sa)}</p>` : play(x.it, true) + '<p class="soft">اضغط عشان تسمعها تاني</p>';
@@ -199,11 +223,12 @@ function session() {
     }
     const spell = good && typed && typed.trim().toLowerCase() !== x.it.toLowerCase() && typed.trim().toLowerCase() !== bare(x.it).toLowerCase();
     keepS();
+    const u = cz || turn(x, box(id) + ({ mean: 1, hear: 1, rev: 2, type: 3, dict: 4 }[m]));
     $('#fb').innerHTML = `<div class="fb"><strong class="${good ? 'ok' : 'bad'}">${good ? (spell ? 'صح، بس خد بالك من العلامة' : 'صح') : 'مش دي. هترجعلك بعد شوية'}</strong>
 <div class="say">${play(x.it)}<span>${it('<b style="font-size:24px">' + esc(x.it) + '</b>')} <span class="pron">${pron(x)}</span><br>${esc(x.ar)}</span></div>
-<div class="say">${play(x.s)}<span>${it(marked(x))}<br><span class="soft">${esc(x.sa)}</span></span></div></div><div class="acts"><button class="btn main" id="next">كمّل</button></div>`;
+${line(u)}</div><div class="acts"><button class="btn main" id="next">كمّل</button></div>`;
     $('#say').textContent = good ? 'إجابة صح' : 'إجابة غلط، الصح ' + x.it;
-    if (db.set.auto) say(m === 'cloze' ? x.s : x.it);
+    if (db.set.auto) say(cz ? cz.s : x.it);
     const n = $('#next'); n.onclick = session; n.focus({ preventScroll: true }); n.scrollIntoView({ block: 'nearest' });
   }
 }
@@ -220,18 +245,19 @@ function done() {
 /* ---------- صفحة الحفظ ---------- */
 function study() {
   const due = dueIds().length, d = db.days[dayNo()] || { n: 0 }, left = Math.max(0, db.set.goal - d.n);
-  view.innerHTML = `<section class="wrap"><h1>احفظ</h1><p class="soft">كل كلمة بتعدي عليك أربع مرات في الجلسة: تتعرف عليها، تميّزها، تحطها في جملة، وتكتبها.</p>
+  view.innerHTML = `<section class="wrap"><h1>احفظ</h1><p class="soft">كل كلمة بتعدي عليك أربع مرات في الجلسة: تتعرف عليها، تميّزها، تحطها في جملة، وتكتبها. وكل مرة بتشوفها في جملة مختلفة لو ليها أكتر من جملة.</p>
 <div class="choose"><div class="today"><h2>جلسة النهارده</h2><div class="n"><span><b>${due}</b>للمراجعة</span><span><b>${left}</b>جديدة</span></div>
 <p>لو كل كلمة إجابتها صح بترجعلك بعد يوم، وبعدين يومين، و4، و9، و20، و45. ولو نسيتها بترجع من الأول.</p>
 <div class="row">${S ? '<button class="btn gold" id="res">كمّل اللي وقفت عنده</button>' : ''}<button class="btn ${S ? '' : 'gold'}" style="${S ? 'color:#fff;background:none' : ''}" id="go">${due || left ? 'ابدأ' : 'خد كلمات زيادة'}</button></div></div>
 <div><h3>تدريب حر</h3><p class="soft" style="margin-bottom:12px">على الكلمات اللي اتعلمتها، ومن غير ما يأثر على مواعيد المراجعة.</p><div class="modes">
-${[['mean','اختيار المعنى','تشوف الكلمة وتختار معناها'],['hear','تدريب السمع','تسمع من غير ما تشوف'],['cloze','كمّل الجملة','تحط الكلمة في مكانها'],['type','الكتابة','تكتب الكلمة من دماغك'],['dict','إملاء','تسمع وتكتب']].map(([k, a, b]) => `<button data-m="${k}"><b>${a}</b><span class="soft">${b}</span></button>`).join('')}</div></div></div></section>`;
+${[['mean','اختيار المعنى','تشوف الكلمة وتختار معناها'],['hear','تدريب السمع','تسمع من غير ما تشوف'],['cloze','كمّل الجملة','تحط الكلمة في مكانها'],['type','الكتابة','تكتب الكلمة من دماغك'],['dict','إملاء','تسمع وتكتب'],['verbs','تصريف الأفعال','تختار التصريف الصح للشخص والزمن']].map(([k, a, b]) => `<button data-m="${k}"><b>${a}</b><span class="soft">${b}</span></button>`).join('')}</div></div></div></section>`;
   if ($('#res')) $('#res').onclick = () => location.hash = 'session';
   $('#go').onclick = () => start(daily());
   $$('.modes button').forEach(b => b.onclick = () => {
     let ids = Object.keys(db.p).filter(id => ITEMS.has(id));
     if (ids.length < 10) ids = fresh(freqIds).slice(0, 60);
     const m = b.dataset.m;
+    if (m === 'verbs') { location.hash = 'drill'; return; }
     const q = shuffle(ids).slice(0, 15).map(id => ({ id, m: m === 'cloze' && !canCloze(ITEMS.get(id)) ? 'rev' : m }));
     start(q); S.free = 1; keepS();
   });
@@ -261,8 +287,94 @@ function unit(id) {
 
 /* ---------- قائمة الكلمات ---------- */
 function row(id) {
-  const x = ITEMS.get(id);
-  return `<article class="item" data-id="${id}">${play(x.it)}<div>${it(esc(x.it), 'w')} <span class="pron">${pron(x)}</span><br><strong>${esc(x.ar)}</strong><br><span class="st">${x.n ? x.n + ' · ' + (x.lv === 'X' ? LNAME.X : x.lv) + ' · ' : ''}${STATE(box(id))}</span></div><div class="sen say">${play(x.s)}<span>${it(marked(x), 's')}<br><span class="soft">${esc(x.sa)}</span></span></div></article>`;
+  const x = ITEMS.get(id), n = uses(x).length - 1;
+  return `<article class="item" data-id="${id}">${play(x.it)}<div>${it(esc(x.it), 'w')} <span class="pron">${pron(x)}</span><br><strong>${esc(x.ar)}</strong><br><span class="st">${x.n ? x.n + ' · ' + (x.lv === 'X' ? LNAME.X : x.lv) + ' · ' : ''}${STATE(box(id))}</span></div><div class="sen say">${play(x.s)}<span>${it(marked(x), 's')}<br><span class="soft">${esc(x.sa)}</span></span></div>${n || x.vb ? `<div class="also">${n ? `<button data-uses="${id}" aria-expanded="false">${n > 8 ? 'جمل تانية فيها الكلمة' : n === 1 ? 'جملة تانية فيها الكلمة' : n === 2 ? 'جملتين كمان فيهم الكلمة' : n + ' جمل كمان فيها الكلمة'}</button>` : ''}${x.vb ? `<a href="#verb-${esc(x.it)}">تصريف الفعل</a>` : ''}</div>` : ''}</article>`;
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('[data-uses]'); if (!b) return;
+  const p = b.parentElement, open = p.nextElementSibling;
+  b.setAttribute('aria-expanded', !open);
+  if (open) open.remove(); else p.insertAdjacentHTML('afterend', `<div class="uses">${uses(ITEMS.get(b.dataset.uses)).slice(1).map(line).join('')}</div>`);
+});
+
+/* ---------- تصريف الأفعال ---------- */
+const WHO = [['io', 'أنا'], ['tu', 'إنت'], ['lui / lei', 'هو / هي'], ['noi', 'إحنا'], ['voi', 'إنتوا'], ['loro', 'هم']];
+const TENSE = { pres: ['Presente', 'المضارع', 'بعمل، بيحصل دلوقتي أو دايمًا'], past: ['Passato prossimo', 'الماضي', 'عملت، حاجة حصلت وخلصت'], impf: ['Imperfetto', 'الماضي المستمر', 'كنت بعمل، عادة أو وصف في الماضي'], fut: ['Futuro', 'المستقبل', 'هعمل'], cond: ['Condizionale', 'الشرطي', 'كنت هعمل، أو طلب بأدب'] };
+const KIND = v => /rsi$/.test(v.it) ? 'rif' : /are$/.test(v.it) ? 'are' : /ire$/.test(v.it) ? 'ire' : 'ere';
+const agree = (v, k, i, f) => k === 'past' && (v.aux[0] === 'e') ? f + (i > 2 ? '/e' : '/a') : f;
+const persons = v => v.only3 ? [2, 5] : [0, 1, 2, 3, 4, 5];
+const G = { q: '', k: '', n: 40 };
+function verbs() {
+  view.innerHTML = `<section class="wrap"><h1>تصريف الأفعال</h1><p class="soft">${VB.length} فعل في خمس أزمنة، بالنطق وبجمل فيها الفعل متصرّف. ابحث بأي تصريف: لو كتبت ${it('vado')} هيطلعلك ${it('andare')}.</p>
+<div class="row" style="margin-top:20px"><button class="btn main" id="dr">تدريب على التصريف</button></div>
+<div class="find" style="grid-template-columns:minmax(0,1fr)"><div><label class="sr" for="vq">بحث في الأفعال</label><input id="vq" type="search" placeholder="ابحث بالعربي أو بأي تصريف" value="${esc(G.q)}"></div></div>
+<div class="tabs" style="margin-top:0">${[['', 'الكل'], ['are', '-are'], ['ere', '-ere'], ['ire', '-ire'], ['rif', '-rsi']].map(([k, t]) => `<button data-k="${k}" aria-pressed="${G.k === k}"><bdi dir="ltr">${t}</bdi></button>`).join('')}</div>
+<div class="vlist" id="vl"></div><p style="text-align:center;margin-top:24px"><button class="btn" id="more">اعرض كمان</button></p></section>`;
+  const draw = () => {
+    const q = G.q.trim(), n = norm(q), a = plainAr(q), ital = /[a-zà-ÿ]/i.test(q);
+    let l = VB.filter(v => (!G.k || KIND(v) === G.k) && (!q || (ital ? norm(v.it).startsWith(n) || vforms(v).some(f => norm(f) === n) || Object.values(tab(v)).flat().some(f => norm(f) === n) : plainAr(v.ar).includes(a))));
+    $('#vl').innerHTML = l.slice(0, G.n).map(v => `<a href="#verb-${esc(v.it)}">${it(esc(v.it), 'w')}<strong>${esc(v.ar)}</strong><span class="soft" dir="ltr">${esc(persons(v).slice(0, 3).map(i => tab(v).pres[i]).join(', '))}</span></a>`).join('') || '<p style="padding:32px 0">مفيش فعل بالشكل ده في القايمة. جرّب المصدر أو المعنى بالعربي.</p>';
+    $('#more').hidden = l.length <= G.n;
+  };
+  $('#dr').onclick = () => location.hash = 'drill';
+  $('#vq').oninput = e => { G.q = e.target.value; G.n = 40; draw(); };
+  $('#more').onclick = () => { G.n += 80; draw(); };
+  $$('.tabs button').forEach(b => b.onclick = () => { G.k = b.dataset.k; G.n = 40; $$('.tabs button').forEach(o => o.setAttribute('aria-pressed', o === b)); draw(); });
+  draw();
+}
+function verb(name) {
+  const v = VBI.get(name); if (!v) return verbs();
+  const x = ITEMS.get(v.id), t = tab(v), stem = Conj.base(v.it).slice(0, -3), i = VB.indexOf(v), next = VB[i + 1];
+  // بنلوّن النهاية لما الجذر يفضل زي ما هو، عشان العين تلقط النمط
+  const end = (k, f) => { if (k === 'past') return f; const m = /^((?:mi|ti|si|ci|vi) )?(.*)$/.exec(f), a = m[1] || ''; return stem.length > 1 && m[2].startsWith(stem) ? esc(a + stem) + '<em>' + esc(m[2].slice(stem.length)) + '</em>' : esc(f); };
+  const aux = { a: 'في الماضي بياخد avere', e: 'في الماضي بياخد essere، وآخره بيتغير حسب المذكر والمؤنث والجمع', ae: 'في الماضي بياخد avere، وممكن essere لو مفيش مفعول', ea: 'في الماضي بياخد essere، وممكن avere لو فيه مفعول' }[v.aux];
+  // تصريف مختلف في كل جملة الأول، وبعدين نكمّل لحد 12
+  const all = uses(x, 60), fs = new Set(), u = all.filter(a => { const f = a.f.toLowerCase(); return !fs.has(f) && fs.add(f); }).slice(0, 12);
+  for (const a of all) if (u.length < 12 && !u.includes(a)) u.push(a);
+  view.innerHTML = `<section class="unit-h"><div class="wrap"><a href="#verbs">كل الأفعال</a><div class="say">${play(v.it, true)}<h1 lang="it">${esc(v.it)}</h1></div><h3>${esc(v.ar)}</h3><p>${mix(aux)}. ${v.only3 ? 'الفعل ده بييجي مع الشخص التالت بس.' : ''}${v.it === 'piacere' ? mix('مع حاجة واحدة: mi piace، ومع أكتر من حاجة: mi piacciono.') : ''}</p>
+<div class="row"><button class="btn gold" id="go">اتدرب على الفعل ده</button></div></div></section>
+<section class="wrap"><div class="tenses">${Object.entries(TENSE).map(([k, [a, b, c]]) => `<div class="tense"><div class="row" style="justify-content:space-between;flex-wrap:nowrap"><div><h2>${b}</h2>${it(a)}</div><button class="play" data-say="${esc(persons(v).map(i => t[k][i]).join(', '))}" aria-label="اسمع ${b} كله">${ICON}</button></div><p class="soft">${c}</p>
+${persons(v).map(i => `<button class="form" data-say="${esc(t[k][i])}"><span class="who">${WHO[i][1]} <bdi dir="ltr">${WHO[i][0]}</bdi></span>${it(k === 'past' ? esc(agree(v, k, i, t[k][i])) : end(k, t[k][i]))}</button>`).join('')}</div>`).join('')}</div>
+<h2 style="margin-top:44px">الفعل في جمل</h2><div class="uses">${u.map(line).join('')}</div>${next ? `<p style="margin-top:32px"><a href="#verb-${esc(next.it)}">الفعل الجاي: ${it(esc(next.it))}</a></p>` : ''}</section>`;
+  $('#go').onclick = () => { D.only = v; location.hash = 'drill'; };
+}
+const D = { only: null, k: '' };
+function drill() {
+  const only = D.only; D.only = null;
+  let n = 0, ok = 0; const N = 10, asked = new Set();
+  const known = VB.filter(v => box(v.id)), pool = only ? [only] : known.length > 9 ? known : VB.slice(0, 60);
+  const one = a => a[Math.random() * a.length | 0];
+  const ask = () => {
+    if (n === N) return fin();
+    let v, k, i, key, tries = 0;
+    do { v = one(pool); k = D.k || one(Object.keys(TENSE)); i = one(persons(v)); key = v.it + k + i; } while (asked.has(key) && tries++ < 40);
+    asked.add(key);
+    const good = tab(v)[k][i], set = new Set([good]);
+    // الاختيارات الغلط: نفس الزمن لأشخاص تانيين، وبعدين نفس الشخص في زمن تاني
+    for (const f of [...shuffle([...tab(v)[k]]).slice(0, 4), ...shuffle(Object.keys(TENSE)).map(t => tab(v)[t][i]), ...shuffle(Object.values(tab(v)).flat())]) if (set.size < 4) set.add(f);
+    view.innerHTML = `<section class="sess"><div class="pbar"><i style="width:${n / N * 100}%"></i></div><div class="row" style="justify-content:space-between;margin-bottom:12px"><span class="soft">${n + 1} من ${N}</span><a class="btn" style="text-decoration:none;color:inherit" href="${only ? '#verb-' + esc(only.it) : '#verbs'}">إنهاء التدريب</a></div>
+<div class="card"><h1 class="soft" style="font:500 16px var(--body)">اختار التصريف الصح</h1>${it(esc(v.it), 'w')}<p class="m">${esc(v.ar)}</p><p style="font-size:20px"><strong>${WHO[i][1]}</strong> ${it('(' + WHO[i][0] + ')')} · <strong>${TENSE[k][1]}</strong></p></div>
+<div class="opts">${shuffle([...set]).map(f => `<button lang="it" data-f="${esc(f)}">${esc(f)}</button>`).join('')}</div>
+<div id="fb"></div>${n ? '' : `<label style="display:grid;gap:6px;margin-top:24px">الزمن<select id="tn"><option value="">كل الأزمنة</option>${Object.entries(TENSE).map(([a, b]) => `<option value="${a}" ${D.k === a ? 'selected' : ''}>${b[1]}</option>`).join('')}</select></label>`}</section>`;
+    scrollTo(0, 0);
+    if ($('#tn')) $('#tn').onchange = e => { D.k = e.target.value; ask(); };
+    $$('.opts button').forEach(b => b.onclick = () => {
+      const right = b.dataset.f === good; if (right) ok++;
+      $$('.opts button').forEach(o => { o.disabled = true; if (o.dataset.f === good) o.classList.add('yes'); });
+      if (!right) b.classList.add('no');
+      n++; if ($('#tn')) $('#tn').parentElement.remove();
+      const u = Repeat.find([good.split(' ').pop()], 1, true)[0];
+      $('#fb').innerHTML = `<div class="fb"><strong class="${right ? 'ok' : 'bad'}">${right ? 'صح' : 'مش دي'}</strong><div class="say">${play(good)}<span>${it('<b style="font-size:24px">' + esc(good) + '</b>')}<br>${WHO[i][1]}، ${TENSE[k][1]}</span></div>${u ? line(u) : ''}</div><div class="acts"><button class="btn main" id="next">كمّل</button></div>`;
+      $('#say').textContent = right ? 'إجابة صح' : 'إجابة غلط، الصح ' + good;
+      if (db.set.auto) say(good);
+      const nx = $('#next'); nx.onclick = ask; nx.focus({ preventScroll: true }); nx.scrollIntoView({ block: 'nearest' });
+    });
+  };
+  const fin = () => {
+    view.innerHTML = `<section class="sess"><div class="card"><h1>${it(ok > 7 ? 'Bravo!' : 'Dai!')} خلصت التدريب</h1><p>إجابات صح: ${ok} من ${N}.</p></div><div class="acts"><button class="btn main" id="again">تدريب كمان</button><a class="btn" style="text-align:center;text-decoration:none" href="#verbs">كل الأفعال</a></div></section>`;
+    $('#again').onclick = () => { D.only = only; drill(); };
+  };
+  ask();
 }
 const F = { q: '', lv: '', st: '', n: 40 };
 const plainAr = s => s.replace(/[\u064b-\u0652]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي');
@@ -340,10 +452,10 @@ function progress() {
 function route() {
   Speech.stop();
   const h = location.hash.slice(1) || 'home', w = /^words-(\w+)$/.exec(h);
-  const tab = h.startsWith('unit-') ? 'lessons' : h === 'session' ? 'study' : w ? 'words' : h;
+  const tab = h.startsWith('unit-') ? 'lessons' : h.startsWith('verb-') || h === 'drill' ? 'verbs' : h === 'session' ? 'study' : w ? 'words' : h;
   $$('.top nav a').forEach(a => a.hash === '#' + tab ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   if (h === 'session') session(); else if (h === 'study') study(); else if (h === 'lessons') lessons();
-  else if (h.startsWith('unit-')) unit(h.slice(5)); else if (h === 'words') words(); else if (w) words(w[1].toUpperCase());
+  else if (h.startsWith('unit-')) unit(h.slice(5)); else if (h === 'verbs') verbs(); else if (h.startsWith('verb-')) verb(decodeURIComponent(h.slice(5))); else if (h === 'drill') drill(); else if (h === 'words') words(); else if (w) words(w[1].toUpperCase());
   else if (h === 'progress') progress(); else home();
   scrollTo(0, 0);
 }

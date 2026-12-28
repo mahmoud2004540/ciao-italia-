@@ -101,7 +101,7 @@ mark{background:none;color:var(--link);font-style:italic;font-weight:600}
 .units a{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 12px;padding:20px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none}
 .units .no{font:500 44px/1 var(--it);color:var(--brass-ink)}
 .units [lang=it]{font-size:23px;line-height:1.25;align-self:flex-start}.units a:hover [lang=it]{color:var(--link)}
-.unit-h{background:var(--wine);color:#fff}.unit-h .wrap{display:grid;gap:14px}.unit-h a{color:var(--brass)}
+.unit-h{background:var(--wine);color:#fff}.unit-h .wrap{display:grid;gap:14px}.unit-h a,.unit-h .play:not(:hover){color:var(--brass)}
 .unit-h h1{font-family:var(--it);font-weight:500;justify-self:start}
 .rule{background:var(--stone);padding:clamp(20px,3vw,32px);display:grid;gap:14px;border-top:4px solid var(--brass)}
 .rule .ex{font-size:23px;line-height:1.4}
@@ -112,6 +112,18 @@ mark{background:none;color:var(--link);font-style:italic;font-weight:600}
 .item .say{align-items:flex-start}.item .say .play{width:44px;height:44px;border-color:var(--line)}
 .item.on{background:var(--stone);box-shadow:0 0 0 12px var(--stone)}
 .item .st{font-size:14px;color:var(--soft)}
+.also{grid-column:2/-1;display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center}
+.also button{border:0;background:none;color:var(--link);text-decoration:underline;padding:8px 0;min-height:44px}.also a{padding:8px 0}
+.uses{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 40px;margin-top:16px}.item .uses{grid-column:2/-1;margin:4px 0 8px}
+.uses .s{font-size:20px;line-height:1.4}.uses .say{align-items:flex-start}
+.vlist{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 36px;margin-top:16px}
+.vlist a{display:grid;gap:2px;padding:16px 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;justify-items:start}
+.vlist .w{font-size:27px;line-height:1.2;overflow-wrap:anywhere}.vlist a:hover .w{color:var(--link)}
+.tenses{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:40px 44px}
+.tense h2{font-size:26px}.tense>p{margin:6px 0 10px;font-size:15px}
+.form{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 12px;width:100%;min-height:46px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;text-align:start}
+.form [lang=it]{font-size:21px;line-height:1.3}.form em{color:var(--link);font-style:normal;font-weight:600}.form:hover{background:var(--stone)}
+.who{color:var(--soft);font-size:15px}
 .heat{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:5px;margin-top:16px;direction:ltr}
 .heat i{aspect-ratio:1;background:var(--line)}.heat i.a{background:#c98a98}.heat i.b{background:#9c2f4b}.heat i.c{background:var(--brass)}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,72px)}
@@ -119,8 +131,9 @@ mark{background:none;color:var(--link);font-style:italic;font-weight:600}
 .big3 b{display:block;font:500 clamp(40px,8vw,72px)/1 var(--it);color:var(--link)}
 .set{display:grid;gap:18px;margin-top:18px}.set label{display:grid;gap:6px}.set label.ck{display:flex;gap:12px;align-items:center;min-height:44px}
 
+@media(max-width:1000px){.tenses,.vlist{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.hero,.day .wrap,.choose,.two{grid-template-columns:minmax(0,1fr)}.hero .art{order:-1;min-height:0;height:min(46vh,340px)}.units{grid-template-columns:minmax(0,1fr)}
 .lv{grid-template-columns:1fr 1fr}.lv a:nth-child(odd){border:0;padding-inline-start:0}.lv a:nth-child(n+3){border-top:1px solid var(--line)}}
-@media(max-width:640px){.top{flex-wrap:wrap;padding-inline:0}.logo{padding:12px 16px 0}.top nav{width:100%;margin:0;justify-content:space-between}.top nav a{flex:1;text-align:center;padding:12px 4px;font-size:15px}
+@media(max-width:640px){.tenses,.vlist,.uses{grid-template-columns:minmax(0,1fr)}.also,.item .uses{grid-column:1/-1}.top{flex-wrap:wrap;padding-inline:0}.logo{padding:12px 16px 0}.top nav{width:100%;margin:0;justify-content:space-between}.top nav a{flex:1;text-align:center;padding:12px 4px;font-size:15px}
 .item{grid-template-columns:46px minmax(0,1fr)}.item .sen{grid-column:1/-1}.find{grid-template-columns:1fr 1fr}.find :first-child{grid-column:1/-1}.hero .nums{gap:18px;justify-content:space-between}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
