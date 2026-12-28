@@ -36,7 +36,7 @@ const ART = (() => {
 <path fill="url(#sky)" d="M0 0h1600v220H0z"/><circle cx="1010" cy="84" r="38" style="fill:light-dark(#fff7cf,#f4f1de)"/>
 <path d="M820 206q90-76 176-44 60-62 150-20 130-10 210 64z" style="fill:light-dark(#7fb6dc,#27457a)"/><path d="M1180 206q120-58 230-30 90-26 190 0v30z" style="fill:light-dark(#5f9fd0,#1d3866)"/>
 <path fill="url(#sea)" d="M0 200h1600v700H0z"/>
-<path d="M900 222h210M960 238h150M1220 230h170M1290 270h120M840 440h70M860 610h90M1010 862h130M1240 850h190" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".28"/>
+<path d="M840 440h70M860 610h90M1010 862h130M1240 850h190" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".28"/>
 <path d="M0 70q110-54 190 30 96 40 120 150 120 90 190 220 90 80 150 210 90 90 130 220H0z" style="fill:light-dark(#5b9a63,#1b4a47)"/><path d="M190 100q96 40 120 150 120 90 190 220 90 80 150 210 90 90 130 220h-70Q560 640 400 440 260 300 190 100z" style="fill:light-dark(#2f7450,#123634)"/>
 ${town}
 <path d="M306 700V536h192v164z" fill="#fff"/><path d="M470 536h28v164h-28z" fill="#8c3b52" opacity=".25"/><path d="M322 536c0-70 34-112 80-112s80 42 80 112z" fill="#e9f3f2"/><g clip-path="url(#dm)">${scales}<path d="M440 424h60v120h-40q10-70-20-120z" fill="#06326f" opacity=".3"/></g><path d="M392 426v-26h20v26zM400 400v-22h4v22zM394 386h16v4h-16z" fill="#fff"/><path d="M314 532h176v8H314z" fill="#ffd83d"/><path d="${arch(382, 590, 40, 84)}" class="wl"/>
